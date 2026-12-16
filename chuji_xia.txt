@@ -1,0 +1,7634 @@
+# HEADER: helped by gemini & deepseek
+DECK_NAME:日语新起点 初级 下册
+AUTHOR: Zhenyu Wang <zhenyuw.linux@gmail.com>
+DESCRIPTION:
+
+---
+SUBDECK:第01课
+---
+FRONT: 眠い  
+BACK: (ねむい⓪②) [い形] (发)困，想睡觉
+[sound:01-01.mp3]  
+---  
+FRONT: 面倒臭い  
+BACK: (めんどうくさい⑥/めんどくさい⑤) [い形] 非常麻烦
+[sound:01-02.mp3]  
+---  
+FRONT: 無駄  
+BACK: (むだ⓪) [な形/名] 徒劳，白费，没用
+[sound:01-03.mp3]  
+---  
+FRONT: 成績  
+BACK: (せいせき⓪) [名] 成績，成果
+[sound:01-04.mp3]  
+---  
+FRONT: 性格  
+BACK: (せいかく⓪) [名] 性格；特质
+[sound:01-05.mp3]  
+---  
+FRONT: 誘う  
+BACK: (さそう⓪) [他动1] 邀请，约；引起
+[sound:01-06.mp3]  
+---  
+FRONT: チーズ①  
+BACK: [名] 奶酪 (cheese)
+[sound:01-07.mp3]  
+---  
+FRONT: 大～  
+BACK: (だい～) [前缀] 非常，很，极度
+[sound:01-08.mp3]  
+---  
+FRONT: やつ①  
+BACK: [名] 对人或物的蔑称，随意的称呼；[代] 那家伙
+[sound:01-09.mp3]  
+---  
+FRONT: 並ぶ  
+BACK: (ならぶ⓪) [自动1] 排列，排队；伦比，匹敌
+[sound:01-10.mp3]  
+---  
+FRONT: 初恋  
+BACK: (はつこい⓪) [名] 初恋
+[sound:01-11.mp3]  
+---  
+FRONT: うまい② 
+BACK: [い形] 美味；巧妙；顺利
+[sound:01-12.mp3]  
+---  
+FRONT: こんなに⓪  
+BACK: [副] 这样地，这么地
+[sound:01-13.mp3]  
+---  
+FRONT: そんなに⓪  
+BACK: [副] 那样地，那么地
+[sound:01-14.mp3]  
+---  
+FRONT: あんなに⓪  
+BACK: [副] 那样地，那么地
+[sound:01-15.mp3]  
+---  
+FRONT: どんなに①  
+BACK: [副] 多么地
+[sound:01-16.mp3]  
+---  
+FRONT: 記念  
+BACK: (きねん⓪) [名/他动3] 纪念，留念
+[sound:01-17.mp3]  
+---  
+FRONT: スマートフォン④/スマホ⓪  
+BACK: [名] 智能手机 (smartphone)
+[sound:01-18.mp3]  
+---  
+FRONT: 動物  
+BACK: (どうぶつ⓪) [名] 动物
+[sound:01-19.mp3]  
+---  
+FRONT: 枝豆  
+BACK: (えだまめ⓪) [名] 毛豆
+[sound:01-20.mp3]  
+---  
+FRONT: 昔  
+BACK: (むかし⓪) [名] 过去，以前
+[sound:01-21.mp3]  
+---  
+FRONT: 汚す  
+BACK: (よごす⓪) [他动1] 弄脏
+[sound:01-22.mp3]  
+---  
+FRONT: 珍しい  
+BACK: (めずらしい④) [い形] 少见，稀罕
+[sound:01-23.mp3]  
+---  
+FRONT: 弾く  
+BACK: (ひく⓪) [他动1] 弹奏
+[sound:01-24.mp3]  
+---  
+FRONT: 未满  
+BACK: (みまん①) [名] 不足，不满
+[sound:01-25.mp3]  
+---  
+FRONT: 未成年  
+BACK: (みせいねん②) [名] 未成年
+[sound:01-26.mp3]  
+---  
+FRONT: たっぷり③  
+BACK: [副] 充足，充裕
+[sound:01-27.mp3]  
+---  
+FRONT: 言葉  
+BACK: (ことば③) [名] 语言，词语
+[sound:01-28.mp3]  
+---  
+FRONT: 力  
+BACK: (ちから③) [名] 力量，力气；能力，作用
+[sound:01-29.mp3]  
+---  
+FRONT: 深い  
+BACK: (ふかい②) [い形] 深；程度深，浓重
+[sound:01-30.mp3]  
+---  
+FRONT: 実験  
+BACK: (じっけん⓪) [名/他动3] 实验
+[sound:01-31.mp3]  
+---  
+FRONT: 漢字  
+BACK: (かんじ⓪) [名] 汉字
+[sound:01-32.mp3]  
+---  
+FRONT: 作品  
+BACK: (さくひん⓪) [名] 作品
+[sound:01-33.mp3]  
+---  
+FRONT: カメ①
+BACK: (亀) [名] 龟
+[sound:01-34.mp3]  
+---  
+FRONT: ～室  
+BACK: (～しつ) [后缀] ……房间，……室
+[sound:01-35.mp3]  
+---  
+FRONT: 体操  
+BACK: (たいそう⓪) [名/自动3] 体操
+[sound:01-36.mp3]  
+---
+SUBDECK:第02课
+---
+FRONT: 楽しむ  
+BACK: (たのしむ③) [他动1] 享受，观赏；期待
+[sound:02-01.mp3]  
+---  
+FRONT: 変  
+BACK: (へん①) [な形] 奇怪，古怪
+[sound:02-02.mp3]  
+---  
+FRONT: 形  
+BACK: (かたち⓪) [名] 形（状），样子；形式，外形
+[sound:02-03.mp3]  
+---  
+FRONT: 被る  
+BACK: (かぶる②) [他动1] (头)戴，盖；蒙受
+[sound:02-04.mp3]  
+---  
+FRONT: はく⓪  
+BACK: [他动1] 穿（表示"穿鞋袜"时可写作"履く"）
+[sound:02-05.mp3]  
+---  
+FRONT: 名  
+BACK: (な⓪) [名] 名称，姓名；名声；名义
+[sound:02-06.mp3]  
+---  
+FRONT: 眺める  
+BACK: (ながめる③) [他动2] 眺望；注视
+[sound:02-07.mp3]  
+---  
+FRONT: 小さな  
+BACK: (ちいさな①) [连体] 小的
+[sound:02-08.mp3]  
+---  
+FRONT: 池  
+BACK: (いけ②) [名] 水池，池塘
+[sound:02-09.mp3]  
+---  
+FRONT: 噴水  
+BACK: (ふんすい⓪) [名] 喷泉，喷水池
+[sound:02-10.mp3]  
+---  
+FRONT: 鳴く  
+BACK: (なく⓪) [自动1] 鸣叫
+[sound:02-11.mp3]  
+---  
+FRONT: 咲く  
+BACK: (さく⓪) [自动1] (花)开
+[sound:02-12.mp3]  
+---  
+FRONT: ツバキ①  
+BACK: (椿) [名] 山茶花
+[sound:02-13.mp3]  
+---  
+FRONT: 朝顔  
+BACK: (あさがお②) [名] 牵牛花
+[sound:02-14.mp3]  
+---  
+FRONT: 紅葉  
+BACK: (もみじ①) [名] 红叶；枫叶
+[sound:02-15.mp3]  
+---  
+FRONT: 晴れる  
+BACK: (はれる②) [自动2] (放)晴；消散；畅快
+[sound:02-16.mp3]  
+---  
+FRONT: スケッチ② 
+BACK: [名/他动3] 素描，写生 (sketch)
+[sound:02-17.mp3]  
+---  
+FRONT: 描く  
+BACK: (えがく②) [他动1] 画，描绘；想象
+[sound:02-18.mp3]  
+---  
+FRONT: 書道  
+BACK: (しょどう①) [名] 书法
+[sound:02-19.mp3]  
+---  
+FRONT: 踊り  
+BACK: (おどり⓪) [名] 舞蹈
+[sound:02-20.mp3]  
+---  
+FRONT: 踊る  
+BACK: (おどる⓪) [自他动1] 跳舞
+[sound:02-21.mp3]  
+---  
+FRONT: 砂  
+BACK: (すな⓪) [名] 沙子
+[sound:02-22.mp3]  
+---  
+FRONT: 撮影  
+BACK: (さつえい⓪) [名/他动3] 摄影，拍照
+[sound:02-23.mp3]  
+---  
+FRONT: 新婚  
+BACK: (しんこん⓪) [名/自动3] 新婚
+[sound:02-24.mp3]  
+---  
+FRONT: 夫婦  
+BACK: (ふうふ①) [名] 夫妻，夫妇
+[sound:02-25.mp3]  
+---  
+FRONT: サラリーマン③  
+BACK: [名] 上班族，公司职员 (salaried man)
+[sound:02-26.mp3]  
+---  
+FRONT: にこにこ①  
+BACK: [副] 笑嘻嘻，笑眯眯
+[sound:02-27.mp3]  
+---  
+FRONT: 想像  
+BACK: (そうぞう⓪) [名/他动3] 想象
+[sound:02-28.mp3]  
+---  
+FRONT: 間  
+BACK: (あいだ⓪) [名] 空间，期间，之间
+[sound:02-29.mp3]  
+---  
+FRONT: 日々  
+BACK: (ひび①) [名] 天天，每天
+[sound:02-30.mp3]  
+---  
+FRONT: 景色  
+BACK: (けしき①) [名] 景色，风景，风光
+[sound:02-31.mp3]  
+---  
+FRONT: 大きな  
+BACK: (おおきな①) [连体] 大的
+[sound:02-32.mp3]  
+---  
+FRONT: 生活  
+BACK: (せいかつ⓪) [名/自动3] 生活
+[sound:02-33.mp3]  
+---  
+FRONT: 楽しみ  
+BACK: (たのしみ③④⓪) [名] 乐趣，爱好；期待
+[sound:02-34.mp3]  
+---  
+FRONT: 次回  
+BACK: (じかい①) [名] 下次，下回
+[sound:02-35.mp3]  
+---  
+FRONT: 図  
+BACK: (ず⓪) [名] 图，图表，绘图
+[sound:02-36.mp3]  
+---  
+FRONT: 心理  
+BACK: (しんり①) [名] 心理
+[sound:02-37.mp3]  
+---  
+FRONT: 遊び  
+BACK: (あそび⓪) [名] 游戏，玩耍
+[sound:02-38.mp3]  
+---  
+FRONT: 最近  
+BACK: (さいきん⓪) [名] 最近，近来
+[sound:02-47.mp3]  
+---  
+FRONT: 先  
+BACK: (さき⓪) [名] 尖端；前头；前方；未来；先，早，预先
+[sound:02-39.mp3]  
+---  
+FRONT: 文化  
+BACK: (ぶんか①) [名] 文化
+[sound:02-40.mp3]  
+---  
+FRONT: 違い  
+BACK: (ちがい⓪) [名] 不同，差异；错误
+[sound:02-41.mp3]  
+---  
+FRONT: 生徒  
+BACK: (せいと①) [名] 学生
+[sound:02-42.mp3]  
+---  
+FRONT: 流行る  
+BACK: (はやる②) [自动1] 流行，时髦；兴旺
+[sound:02-43.mp3]  
+---  
+FRONT: 字  
+BACK: (じ①) [名] 字，文字
+[sound:02-44.mp3]  
+---  
+FRONT: 今回  
+BACK: (こんかい①) [名] 这次，这回
+[sound:02-45.mp3]  
+---  
+FRONT: 中学校  
+BACK: (ちゅうがっこう③) [名] 初中
+[sound:02-46.mp3]  
+---
+SUBDECK:第03课
+---
+FRONT: 絵本  
+BACK: (えほん②) [名] 绘本，图画书  
+[sound:03-01.mp3]  
+---  
+FRONT: 許す  
+BACK: (ゆるす②) [他动1] 允许，许可；原谅；容许  
+[sound:03-02.mp3]  
+---  
+FRONT: 認める  
+BACK: (みとめる⓪) [他动2] 认为；承认，赏识；许可，批准  
+[sound:03-03.mp3]  
+---  
+FRONT: 餌  
+BACK: (えさ②⓪) [名] 饵食，饵料；诱饵  
+[sound:03-04.mp3]  
+---  
+FRONT: 褒める  
+BACK: (ほめる②) [他动2] 夸奖，称赞  
+[sound:03-05.mp3]  
+---  
+FRONT: 叶える  
+BACK: (かなえる③) [他动2] 实现，满足愿望  
+[sound:03-06.mp3]  
+---  
+FRONT: 原因  
+BACK: (げんいん⓪) [名] 原因  
+[sound:03-07.mp3]  
+---  
+FRONT: キャンプ①  
+BACK: [名/自动3] 露营，野营；集训 (camp)  
+[sound:03-08.mp3]  
+---
+FRONT:（お）知らせ
+BACK:（＜お＞しらせ⓪）[名] 通知；消息；预兆
+[sound:03-09.mp3]
+---
+FRONT:パパ①
+BACK:[名] 爸爸（papa）
+[sound:03-10.mp3]
+---
+FRONT: 過ぎる  
+BACK: (すぎる②) [自动2] 经过，通过；过去，逝去；超过，过度  
+[sound:03-11.mp3]  
+---  
+FRONT: 角  
+BACK: (かど①) [名] 角落；角；拐角  
+[sound:03-12.mp3]  
+---  
+FRONT: 人違い  
+BACK: (ひとちがい③) [名/自动3] 认错人  
+[sound:03-13.mp3]  
+---  
+FRONT: ハムスター②①  
+BACK: [名] 仓鼠 (hamster)  
+[sound:03-14.mp3]  
+---  
+FRONT: （お）世話  
+BACK: (＜お＞せわ②) [名/他动3] 照顾，帮忙；中介  
+[sound:03-15.mp3]  
+---  
+FRONT: ほか⓪ 
+BACK: (外、他) [名] 别处；别的，其他；除……以外  
+[sound:03-16.mp3]  
+---  
+FRONT: 美少女  
+BACK: (びしょうじょ②) [名] 美少女  
+[sound:03-17.mp3]  
+---  
+FRONT: そっくり③  
+BACK: [副] 全（部），所有；[な形] 极像  
+[sound:03-18.mp3]  
+---  
+FRONT: 何から何まで  
+BACK: (なにからなにまで①－①) [词组] 全部，全都  
+[sound:03-19.mp3]  
+---  
+FRONT: もしかして①  
+BACK: [副] 也许，或许，可能  
+[sound:03-20.mp3]  
+---  
+FRONT: 当たり  
+BACK: (あたり⓪) [名] 打中，命中；中奖，猜中，成功  
+[sound:03-21.mp3]  
+---  
+FRONT: 妻  
+BACK: (つま①) [名] 妻子，老婆  
+[sound:03-22.mp3]  
+---  
+FRONT: ハーフ①  
+BACK: [名] 半；混血 (half blood)  
+[sound:03-23.mp3]  
+---  
+FRONT: 当たる  
+BACK: (あたる⓪) [自动1] 碰，撞，命中；中奖，猜中，成功  
+[sound:03-24.mp3]  
+---  
+FRONT: 宝くじ 
+BACK: (たからくじ③④) [名] 彩票  
+[sound:03-25.mp3]  
+---  
+FRONT: けが②  
+BACK: (怪我)
+[名] 伤；过错，过失；[他动3] 受伤  
+[sound:03-26.mp3]  
+---  
+FRONT: ジャスミン①  
+BACK: [名] 茉莉花 (jasmine)  
+[sound:03-27.mp3]  
+---  
+FRONT: 信じる  
+BACK: (しんじる③) [他动2] 信，相信；信仰  
+[sound:03-28.mp3]  
+---  
+FRONT: 情報  
+BACK: (じょうほう⓪) [名] 信息，消息，情报  
+[sound:03-29.mp3]  
+---  
+FRONT: 集める  
+BACK: (あつめる③) [他动2] 集合，召集；收集，汇集  
+[sound:03-30.mp3]  
+---  
+FRONT: （お）金持ち  
+BACK: (＜お＞かねもち③) [名] 有钱人，富豪，大款  
+[sound:03-31.mp3]  
+---  
+FRONT: 作文  
+BACK: (さくぶん⓪) [名/自动3] 作文，文章；空谈  
+[sound:03-32.mp3]  
+---  
+FRONT: 点数  
+BACK: (てんすう③) [名] 分数，得分；（商品）件数  
+[sound:03-33.mp3]  
+---  
+FRONT: ミニスカート④  
+BACK: [名] 超短裙 (miniskirt)  
+[sound:03-34.mp3]  
+---  
+FRONT: 喉  
+BACK: (のど①) [名] 咽喉，嗓子；嗓音  
+[sound:03-35.mp3]  
+---  
+FRONT: 渇く／乾く  
+BACK: (かわく②) [自动1] 渴，干渴，渴望；干，干燥  
+[sound:03-36.mp3]  
+---
+SUBDECK:第04课
+---
+FRONT: 別れ  
+BACK: (わかれ③)
+[名] 分別，离别  
+[sound:04-01.mp3]  
+---  
+FRONT: 専門家
+BACK: (せんもんか⓪) [名] 专家  
+[sound:04-02.mp3]  
+---  
+FRONT: 事件  
+BACK: (じけん①) [名] 事件，案件  
+[sound:04-03.mp3]  
+---  
+FRONT: 結果  
+BACK: (けっか⓪) [名] 结果，结局；成果  
+[sound:04-04.mp3]  
+---  
+FRONT: 多分  
+BACK: (たぶん①) [副] 大概，大约，多半，可能  
+[sound:04-05.mp3]  
+---  
+FRONT: 駅員  
+BACK: (えきいん②⓪) [名] 车站工作人员，站务员  
+[sound:04-06.mp3]  
+---  
+FRONT: 経済  
+BACK: (けいざい①) [名] 经济  
+[sound:04-07.mp3]  
+---  
+FRONT: 天気予報  
+BACK: (てんきよほう④) [名] 天气预报  
+[sound:04-08.mp3]  
+---  
+FRONT: 一部  
+BACK: (いちぶ②) [名] 一部分；（书籍）一册，一部  
+[sound:04-09.mp3]  
+---  
+FRONT: 地域  
+BACK: (ちいき①) [名] 地域，地区  
+[sound:04-10.mp3]  
+---  
+FRONT: 息子  
+BACK: (むすこ⓪) [名] 儿子  
+[sound:04-11.mp3]  
+---  
+FRONT: 話題  
+BACK: (わだい⓪) [名] 话题  
+[sound:04-12.mp3]  
+---  
+FRONT: チャレンジ  
+BACK: (チャレンジ②①) [名/自动3] 挑战 (challenge)  
+[sound:04-13.mp3]  
+---  
+FRONT: ペろペろ  
+BACK: (ペろペろ①) [副] 舔  
+[sound:04-14.mp3]  
+---  
+FRONT: 分ける  
+BACK: (わける②) [他动2] 分（开）；划分；分派  
+[sound:04-15.mp3]  
+---  
+FRONT: お返し  
+BACK: (おかえし⓪) [名] 回礼，答谢；报复，回击；找零  
+[sound:04-16.mp3]  
+---  
+FRONT: ベンチ  
+BACK: (ベンチ①) [名] 长凳，长椅 (bench)  
+[sound:04-17.mp3]  
+---  
+FRONT: 語り合う  
+BACK: (かたりあう④) [他动1] 聊天，交谈  
+[sound:04-18.mp3]  
+---  
+FRONT: あっという間  
+BACK: (あっというま⓪①) [名] 一瞬间  
+[sound:04-19.mp3]  
+---  
+FRONT: 思い出す  
+BACK: (おもいだす④) [他动1] 想起，回忆起  
+[sound:04-20.mp3]  
+---  
+FRONT: 半分  
+BACK: (はんぶん③) [名] 一半，二分之一  
+[sound:04-21.mp3]  
+---  
+FRONT: 久しぶり  
+BACK: (ひさしぶり⓪⑤) [名/な形] 时隔很久  
+[sound:04-22.mp3]  
+---  
+FRONT: シェア①
+BACK: [名] 份额，市场占有率；[他动3] 分享 (share)  
+[sound:04-23.mp3]  
+---  
+FRONT: 星空  
+BACK: (ほしぞら③⓪) [名] 星空  
+[sound:04-24.mp3]  
+---  
+FRONT: 見上げる  
+BACK: (みあげる⓪③) [他动2] 向上看，仰视；敬仰  
+[sound:04-25.mp3]  
+---  
+FRONT: ショートケーキ④  
+BACK: [名] 花边蛋糕 (shortcake)  
+[sound:04-26.mp3]  
+---  
+FRONT: 用意  
+BACK: (ようい①) [名/他动3] 准备，预备  
+[sound:04-27.mp3]  
+---  
+FRONT: （お）餅  
+BACK: (＜お＞もち⓪) [名] 年糕  
+[sound:04-28.mp3]  
+---  
+FRONT: 話し合う  
+BACK: (はなしあう④⓪) [自动1] 交谈，对话；商量，谈判  
+[sound:04-29.mp3]  
+---  
+FRONT: 語る  
+BACK: (かたる⓪) [他动1] 谈，讲，讲述  
+[sound:04-30.mp3]  
+---  
+FRONT: 付く  
+BACK: (つく①②) [自动1] 附着，附上，沾，粘；跟随，陪同，随从；设有，附带；染上，印上  
+[sound:04-31.mp3]  
+---  
+FRONT: 付き合う  
+BACK: (つきあう③) [自动1] 交往，打交道；陪伴  
+[sound:04-32.mp3]  
+---  
+FRONT: 似合う  
+BACK: (にあう②) [自动1] 相称，合适，般配  
+[sound:04-33.mp3]  
+---  
+FRONT: 間に合う  
+BACK: (まにあう③) [自动1] 赶得上，来得及；够用  
+[sound:04-34.mp3]  
+---  
+FRONT: ぴったり③  
+BACK: [副/な形/自动3] 紧，紧密；恰好，合适；准  
+[sound:04-35.mp3]  
+---  
+FRONT: 噂  
+BACK: (うわさ⓪) [名/他动3] 传闻，风言风语，流言蜚语  
+[sound:04-36.mp3]  
+---  
+FRONT: 通勤  
+BACK: (つうきん⓪) [名/自动3] 通勤；去上班  
+[sound:04-37.mp3]  
+---  
+FRONT: 作り方  
+BACK: (つくりかた⑤④) [名] 制作方法  
+[sound:04-38.mp3]  
+---  
+FRONT: やり方  
+BACK: (やりかた⓪) [名] 做法，手段  
+[sound:04-39.mp3]  
+---  
+FRONT: 考え方  
+BACK: (かんがえかた⑤⓪) [名] 想法，看法；主意，观点  
+[sound:04-40.mp3]  
+---  
+FRONT: 楽  
+BACK: (らく②) [名/な形] 轻松，舒适；（经济）宽裕；轻易  
+[sound:04-41.mp3]  
+---  
+FRONT: 止む  
+BACK: (やむ⓪) [自动1] 休，止，停止，中止  
+[sound:04-42.mp3]  
+---  
+FRONT: 嫌  
+BACK: (いや②) [な形] 不愿意，讨厌，嫌弃  
+[sound:04-43.mp3]  
+---  
+FRONT: 厚い  
+BACK: (あつい⓪) [い形] 厚；深厚，优厚  
+[sound:04-44.mp3]  
+---  
+FRONT: 小雨  
+BACK: (こさめ⓪) [名] 小雨，细雨  
+[sound:04-45.mp3]  
+---
+SUBDECK:第05课
+---
+FRONT: 失う  
+BACK: (うしなう⓪)
+[他动1] 丢失，失去；错过  
+[sound:05-01.mp3]  
+---  
+FRONT: 単語  
+BACK: (たんご⓪)
+[名] 词汇，单词  
+[sound:05-02.mp3]  
+---  
+FRONT: 覚える  
+BACK: (おぼえる③)
+[他动2] 记，记住；学会，掌握；感觉，觉得  
+[sound:05-03.mp3]  
+---  
+FRONT: 再会  
+BACK: (さいかい⓪)
+[名/自动3] 再会，再见，重逢  
+[sound:05-04.mp3]  
+---  
+FRONT: 知らせる  
+BACK: (しらせる⓪)
+[他动2] 通知，告诉  
+[sound:05-05.mp3]  
+---  
+FRONT: 伝える  
+BACK: (つたえる⓪③)
+[他动2] 传，传达，转告；传授，传给，传来  
+[sound:05-06.mp3]  
+---  
+FRONT: 同僚  
+BACK: (どうりょう⓪)
+[名] 同事，同僚  
+[sound:05-07.mp3]  
+---  
+FRONT: 変わる  
+BACK: (かわる⓪)
+[自动1] 变化，不同，变动  
+[sound:05-08.mp3]  
+---  
+FRONT: 感じる  
+BACK: (かんじる⓪)
+[自他动2] 感觉，觉得，感到  
+[sound:05-09.mp3]  
+---  
+FRONT: 手伝う  
+BACK: (てつだう③)
+[他动1] 帮，帮忙，帮助  
+[sound:05-10.mp3]  
+---  
+FRONT: 暮れる  
+BACK: (くれる⓪)
+[自动2] 日暮，天黑；即将过去；茫然失措  
+[sound:05-11.mp3]  
+---  
+FRONT: 動かす  
+BACK: (うごかす③)
+[他动1] 动，移动，挪动；开动，启动，操纵；推动  
+[sound:05-12.mp3]  
+---  
+FRONT: 不安  
+BACK: (ふあん⓪)
+[名/な形] 不安，担心  
+[sound:05-13.mp3]  
+---  
+FRONT: カロリー①  
+BACK: [名] 卡，卡路里，热量 (calorie)  
+[sound:05-14.mp3]  
+---  
+FRONT: 後悔  
+BACK: (こうかい①)
+[名/自他动3] 后悔  
+[sound:05-15.mp3]  
+---  
+FRONT: 正しい  
+BACK: (ただしい③)
+[い形] 正确，对；正当  
+[sound:05-16.mp3]  
+---  
+FRONT: 泊まる  
+BACK: (とまる⓪)
+[自动1] 投宿，住宿；停泊  
+[sound:05-17.mp3]  
+---  
+FRONT: 仲  
+BACK: (なか①)
+[名] 关系，交通，交情  
+[sound:05-18.mp3]  
+---  
+FRONT: 旅  
+BACK: (たび②)
+[名] 旅行，旅游  
+[sound:05-19.mp3]  
+---  
+FRONT: 色んな  
+BACK: (いろんな⓪)
+[连体] 各种各样的，形形色色的  
+[sound:05-20.mp3]  
+---  
+FRONT: 回る  
+BACK: (まわる⓪)
+[自动1] 转，旋转；周游；传到，蔓延；超过（某个时间）  
+[sound:05-21.mp3]  
+---  
+FRONT: ハム①  
+BACK: [名] 火腿 (ham)  
+[sound:05-22.mp3]  
+---  
+FRONT: おかしい③  
+BACK: [い形] 可笑；奇怪，反常，可疑  
+[sound:05-23.mp3]  
+---  
+FRONT: 吐く  
+BACK: (はく①)
+[他动1] 吐，吐出，呕吐；吐露；冒出  
+[sound:05-24.mp3]  
+---  
+FRONT: 廊下  
+BACK: (ろうか⓪) [名] 走廊  
+[sound:05-25.mp3]  
+---  
+FRONT: いじる②  
+BACK: [他动1] 摆弄，玩弄  
+[sound:05-26.mp3]  
+---  
+FRONT: 二次会  
+BACK: (にじかい⓪②)
+[名] （首场宴会结束之后的）第二场宴会  
+[sound:05-27.mp3]  
+---  
+FRONT: 困る  
+BACK: (こまる②)
+[自动1] 困难，为难，苦恼；穷困，窘  
+[sound:05-28.mp3]  
+---  
+FRONT: 倒れる  
+BACK: (たおれる③)
+[自动2] 倒，倒塌；病倒；倒闭，垮台  
+[sound:05-29.mp3]  
+---  
+FRONT: 事故  
+BACK: (じこ①)
+[名] 事故  
+[sound:05-30.mp3]  
+---  
+FRONT: 通る  
+BACK: (とおる①)
+[自动1] 通，通过，走过；通行，开通  
+[sound:05-31.mp3]  
+
+---  
+FRONT: 滑る  
+BACK: (すべる②)
+[自动1] 滑，滑行，打滑；落榜，失言  
+[sound:05-32.mp3]  
+---  
+FRONT: 転ぶ  
+BACK: (ころぶ⓪)
+[自动1] 摔，跌，栽，倒，滚动  
+[sound:05-33.mp3]  
+---  
+FRONT: 放課  
+BACK: (ほうか⓪)
+[名] 下课，放学  
+[sound:05-34.mp3]  
+---  
+FRONT: 針  
+BACK: (はり①)
+[名] 针，刺  
+[sound:05-35.mp3]  
+---  
+FRONT: 物語  
+BACK: (ものがたり③)
+[名] 故事，传说  
+[sound:05-36.mp3]  
+---  
+FRONT: 別れる  
+BACK: (わかれる③)
+[自动2] 离别，分手；分开  
+[sound:05-37.mp3]  
+---  
+FRONT: 近づく  
+BACK: (ちかづく③)
+[自动1] 靠近，临近；接近；相近  
+[sound:05-38.mp3]  
+---  
+FRONT: 将来  
+BACK: (しょうらい①)
+[名] 将来，未来  
+[sound:05-39.mp3]  
+---  
+FRONT: 立派  
+BACK: (りっぱ⓪)
+[な形] 优秀，宏伟，出色，出众  
+[sound:05-40.mp3]  
+---
+SUBDECK:第06课
+---
+FRONT: 挨拶  
+BACK: (あいさつ①)
+[名/他动3] 寒暄，问候，打招呼；致辞  
+[sound:06-01.mp3]  
+---  
+FRONT: ～ほど  
+BACK: [助] ……左右；（程度）这么/那么  
+[sound:06-02.mp3]  
+---  
+FRONT: メロン①  
+BACK: [名] 蜜瓜，甜瓜 (melon)  
+[sound:06-03.mp3]  
+---  
+FRONT: ～部  
+BACK: (～ぶ)
+[量] （书籍等）部、本、册，（报纸文件等）份  
+[sound:06-04.mp3]  
+---  
+FRONT: ～分  
+BACK: (ぶん)
+[量] 份儿  
+[sound:06-05.mp3]  
+---  
+FRONT: プリント⓪  
+BACK: [名/他动3] 印刷，印刷品 (print)  
+[sound:06-06.mp3]  
+---  
+FRONT: これほど⓪
+BACK: [副] 这种程度，这么  
+[sound:06-07.mp3]  
+---  
+FRONT: それほど⓪  
+BACK: [副] 那种程度，那么  
+[sound:06-08.mp3]  
+---  
+FRONT: 胸  
+BACK: (むね②) [名] 胸（部）；心（脏），心胸  
+[sound:06-09.mp3]  
+---  
+FRONT: どきどき①  
+BACK: [副/自动3] （因运动、兴奋、紧张、不安等）心怦怦跳  
+[sound:06-10.mp3]  
+---  
+FRONT: わくわく①  
+BACK: [副/自动3] （因兴奋、期待等）心怦怦跳  
+[sound:06-11.mp3]  
+---  
+FRONT: さらさら①  
+BACK: [副/自动3] （树叶）簌簌，（水声）潺潺；干爽  
+[sound:06-12.mp3]  
+---  
+FRONT: ざらざら①⓪  
+BACK: [副/自动3]① [な形]⓪ 粗糙，不光滑  
+[sound:06-13.mp3]
+---  
+FRONT: べらべら①  
+BACK: [副] 说话喋喋不休的样子  
+[sound:06-14.mp3]  
+---  
+FRONT: はらはら①  
+BACK: [副/自动3] 轻盈飘落，扑簌簌落下；捏一把汗  
+[sound:06-15.mp3]  
+---  
+FRONT: ぱらぱら①
+BACK: [副] （少量的细小颗粒物落下/翻书）哗啦哗啦  
+[sound:06-16.mp3]  
+---  
+FRONT: 散る  
+BACK: (ちる⓪)
+[自动1] （花/叶）落；散，分散；零乱；涣散  
+[sound:06-17.mp3]  
+---  
+FRONT: ごろごろ①  
+BACK: [副/自动3] 闲待，无所事事  
+[sound:06-18.mp3]  
+---  
+FRONT: うろうろ①  
+BACK: [副/自动3] 徘徊，转来转去  
+[sound:06-19.mp3]  
+---  
+FRONT: いらいら①  
+BACK: [副/自动3] 急躁，焦躁，心烦  
+[sound:06-20.mp3]  
+---  
+FRONT: 就職  
+BACK: (しゅうしょく⓪)
+[名/自动3] 就职，就业  
+[sound:06-21.mp3]  
+---  
+FRONT: ほっと⓪  
+BACK: [副/自动3] 叹气；放心，松了一口气  
+[sound:06-22.mp3]  
+---  
+FRONT: ぼうっと⓪  
+BACK: [副/自动3] 朦胧，模糊；发呆，出神  
+[sound:06-23.mp3]  
+---  
+FRONT: ばらばら⓪  
+BACK: [な形] 分散，凌乱  
+[sound:06-24.mp3]  
+---  
+FRONT: ぴかぴか⓪①
+BACK: [な形]⓪ [副/自动3]①
+闪闪发光  
+[sound:06-25.mp3]  
+---  
+FRONT: 磨く  
+BACK: (みがく⓪)
+[他动1] 磨光，擦亮；琢磨，磨炼  
+[sound:06-26.mp3]  
+---  
+FRONT: 影響  
+BACK: (えいきょう⓪)
+[名/自动3] 影响  
+[sound:06-27.mp3]  
+---  
+FRONT: がらがら⓪  
+BACK: [な形] 人很少，空空荡荡；声音嘶哑  
+[sound:06-28.mp3]  
+---  
+FRONT: 歯  
+BACK: (は①)
+[名] 牙，齿，牙齿；（工具的）齿  
+[sound:06-29.mp3]  
+---  
+FRONT: 腕  
+BACK: (うで②)
+[名] 胳膊，手臂；本领，技能  
+[sound:06-30.mp3]  
+---  
+FRONT: 玄関  
+BACK: (げんかん①)
+[名] 玄关，门口  
+[sound:06-31.mp3]  
+---  
+FRONT: 温もり
+BACK: (ぬくもり⓪④)
+
+[名] 温暖，温和  
+[sound:06-32.mp3]  
+---  
+FRONT: リビング①  
+BACK: [名] 客厅，起居室 (living room)  
+[sound:06-33.mp3]  
+---  
+FRONT: 潰す  
+BACK: (つぶす⓪)
+[他动1] 弄碎，毁坏；打发，消磨  
+[sound:06-34.mp3]  
+---  
+FRONT: 寝室  
+BACK: (しんしつ⓪)
+[名] 寝室，卧室  
+[sound:06-35.mp3]  
+---  
+FRONT: とにかく①  
+BACK: [副] 无论如何，总之，反正  
+[sound:06-36.mp3]  
+---  
+FRONT: 揃える  
+BACK: (そろえる③)
+[他动2] 使……一致；对齐，排列；齐全，具备  
+[sound:06-37.mp3]  
+---  
+FRONT: 手荷物  
+BACK: (てにもつ②)
+[名] 随身物品，手提行李  
+[sound:06-38.mp3]  
+---  
+FRONT: 整理  
+BACK: (せいり①)
+[名/他动3] 整理，清理  
+[sound:06-39.mp3]  
+---  
+FRONT: 見送り  
+BACK: (みおくり⓪)
+[名] 送行，送别；观望  
+[sound:06-40.mp3]  
+---  
+FRONT: 瞬間  
+BACK: (しゅんかん⓪)
+[名] 瞬间，转眼  
+[sound:06-41.mp3]  
+---  
+FRONT: お世辞  
+BACK: (おせじ⓪)
+[名] 客套话，恭维话，奉承话  
+[sound:06-42.mp3]  
+---  
+FRONT: 切り替える
+BACK: (きりかえる④③⓪)
+[他动2] 切换，转换  
+[sound:06-43.mp3]  
+---  
+FRONT: 思い出  
+BACK: (おもいで⓪)
+[名] 回忆，回想  
+[sound:06-44.mp3]  
+---  
+FRONT: 場所  
+BACK: (ばしょ⓪) [名] 地方，场所，地址  
+[sound:06-45.mp3]  
+---  
+FRONT: 調べる  
+BACK: (しらべる③)
+[他动2] 查，调查，检查  
+[sound:06-46.mp3]  
+---  
+FRONT: ラーメン①  
+BACK: [名] 拉面  
+[sound:06-47.mp3]  
+---  
+FRONT: コロナ①  
+BACK: [专] 新冠病毒  
+[sound:06-48.mp3]  
+---  
+FRONT: コロナウイルス⑤  
+BACK: [名] 冠状病毒  
+[sound:06-49.mp3]  
+---
+SUBDECK:第07课
+---
+FRONT: 計画  
+BACK: (けいかく⓪)
+[名/他动3] 计划，规划  
+[sound:07-01.mp3]  
+---  
+FRONT: 立てる  
+BACK: (たてる②)
+[他动2] 立，竖；起；制定（表示"建立，建造"时可写为"建てる"）  
+[sound:07-02.mp3]  
+---  
+FRONT: 進む  
+BACK: (すすむ⓪)
+[自动1] 进，前进；进步，先进；进展，发展  
+[sound:07-03.mp3]  
+---  
+FRONT: お年寄り  
+BACK: (おとしより⓪)
+[名] 老年人  
+[sound:07-04.mp3]  
+---  
+FRONT: 譲る  
+BACK: (ゆずる⓪)
+[他动1] 让给，转让；让步；出让  
+[sound:07-05.mp3]  
+---  
+FRONT: バイオリン⓪  
+BACK: [名] 小提琴 (violin)  
+[sound:07-06.mp3]  
+---  
+FRONT: 変える  
+BACK: (かえる⓪)
+[他动2] 改变，变更  
+[sound:07-07.mp3]  
+---  
+FRONT: 村田  
+BACK: (むらた⓪)
+[专] 村田  
+[sound:07-48.mp3]  
+---  
+FRONT: エベレスト③
+BACK: [专]珠穆朗玛峰(Everest)
+[sound:07-49.mp3]
+---
+FRONT: 揭示板  
+BACK: (けいじばん⓪)
+[名] 告示牌，布告栏  
+[sound:07-08.mp3]  
+---  
+FRONT: 渡す  
+BACK: (わたす⓪)
+[他动1] 渡；交付，交给  
+[sound:07-09.mp3]  
+---  
+FRONT: コンテスト①  
+BACK: [名] 竞赛，比赛 (contest)  
+[sound:07-10.mp3]  
+---  
+FRONT: 星  
+BACK: (ほし⓪) [名] 星星；明星  
+[sound:07-11.mp3]  
+---  
+FRONT: 募集  
+BACK: (ぼしゅう⓪)
+[名/他动3] 募集，招募，征募  
+[sound:07-12.mp3]  
+---  
+FRONT: 未来  
+BACK: (みらい①)
+[名] 未来，将来  
+[sound:07-13.mp3]  
+---  
+FRONT: 感動  
+BACK: (かんどう⓪)
+[名/自动3] 感动  
+[sound:07-14.mp3]  
+---  
+FRONT: 水臭い  
+BACK: (みずくさい④⓪)
+[い形] 水分多，味道淡；见外，生分，客套  
+[sound:07-15.mp3]  
+---  
+FRONT: 当たり前  
+BACK: (あたりまえ⓪)
+[名/な形] 当然，应该；正常，普通  
+[sound:07-16.mp3]  
+---  
+FRONT: 参加  
+BACK: (さんか⓪)
+[名/自动3] 参加，加入  
+[sound:07-17.mp3]  
+---  
+FRONT: 目指す  
+BACK: (めざす②)
+[他动1] 以……为目标  
+[sound:07-18.mp3]  
+---  
+FRONT: 新人  
+BACK: (しんじん⓪)
+[名] 新人，新手，新成员  
+[sound:07-19.mp3]  
+---  
+FRONT: 業界  
+BACK: (ぎょうかい⓪)
+[名] 业界，行业  
+[sound:07-20.mp3]  
+---  
+FRONT: 規模  
+BACK: (きぼ①)
+[名] 规模，范围  
+[sound:07-21.mp3]  
+---  
+FRONT: 応募  
+BACK: (おうぼ⓪)
+[名/自动3] 应募，应征，认购  
+[sound:07-22.mp3]  
+---  
+FRONT: なかなか⓪  
+BACK: [副] 很，相当，非常；轻易（不），总是（不）  
+[sound:07-23.mp3]  
+---  
+FRONT: それに⓪  
+BACK: [连] 而且，再加上，更兼  
+[sound:07-24.mp3]  
+---  
+FRONT: 締め切り  
+BACK: (しめきり⓪)
+[名] 截止（期限），届满  
+[sound:07-25.mp3]  
+---  
+FRONT: あと①
+BACK: (後) [副] 再……；然后，此外（用于补充）  
+[sound:07-26.mp3]  
+---  
+FRONT: 活用  
+BACK: (かつよう⓪)
+[名/他动3] 有效利用，活用  
+[sound:07-27.mp3]  
+---  
+FRONT: 論文  
+BACK: (ろんぶん⓪)
+[名] 论文  
+[sound:07-28.mp3]  
+---  
+FRONT: たった⓪  
+BACK: [副] 只，仅  
+[sound:07-29.mp3]  
+---  
+FRONT: 卒業論文(卒論)  
+BACK: (そつぎょうろんぶん⑤＜そつろん⓪＞)
+[名] 毕业论文  
+[sound:07-30.mp3]  
+---  
+FRONT: 尊敬  
+BACK: (そんけい⓪)
+[名/他动3] 尊敬，敬仰  
+[sound:07-31.mp3]  
+---  
+FRONT: （お）互い  
+BACK: (＜お＞たがい⓪)
+[名] 相互，彼此  
+[sound:07-32.mp3]  
+---  
+FRONT: 励まし  
+BACK: (はげまし⓪)
+[名] 鼓励，激励，勉励  
+[sound:07-33.mp3]  
+---  
+FRONT: 励ます  
+BACK: (はげます③)
+[他动1] 鼓励，激励，勉励  
+[sound:07-34.mp3]  
+---  
+FRONT: 自己満足  
+BACK: (じこまんぞく③)
+[名] 自我满足，自满  
+[sound:07-35.mp3]  
+---  
+FRONT: 暮らし  
+BACK: (くらし⓪)
+[名] 生活，度日；生计，家道  
+[sound:07-36.mp3]  
+---  
+FRONT: 富士山  
+BACK: (ふじさん①)
+[专] 富士山  
+[sound:07-37.mp3]  
+---  
+FRONT: 目標  
+BACK: (もくひょう⓪)
+[名] 目标  
+[sound:07-38.mp3]  
+---  
+FRONT: もう~⓪
+BACK: [副] 再……，还……  
+[sound:07-39.mp3]  
+---  
+FRONT: 迷惑  
+BACK: (めいわく①)
+[名/な形] 麻烦，困着，打搅  
+[sound:07-40.mp3]  
+---  
+FRONT: 話し掛ける  
+BACK: (はなしかける⑤)
+[自动2] 攀谈，搭话；开始说  
+[sound:07-41.mp3]  
+---  
+FRONT: ～料  
+BACK: (～りょう) [名] 費用，代价  
+[sound:07-42.mp3]  
+---  
+FRONT: 牡丹
+BACK: (ボタン①) [名] 牡丹  
+[sound:07-43.mp3]  
+---  
+FRONT: クロワッサン③  
+BACK: [名] 牛角包，羊角面包 (croissan（法）)  
+[sound:07-44.mp3]  
+---  
+FRONT: 売り切れ  
+BACK: (うりきれ⓪)
+[名] 售罄，卖完  
+[sound:07-45.mp3]  
+---  
+FRONT: オムライス③  
+BACK: [名] 蛋包饭 (omelette rice)  
+[sound:07-46.mp3]  
+---  
+FRONT: アルバイト③/バイト⓪
+BACK: [名/自动3] 打工，工读 (Arbeit（德）)  
+[sound:07-47.mp3]  
+---  
+SUBDECK:第08课
+---
+FRONT: 届ける  
+BACK: (とどける③)
+[他动2] 送，送到，送去；报告，登记  
+[sound:08-01.mp3]  
+---  
+FRONT: テキスト①②  
+BACK: [名] 原文；教科书，课本 (text)  
+[sound:08-02.mp3]  
+---  
+FRONT: 家事  
+BACK: (かじ①)
+[名] 家务事，家政  
+[sound:08-03.mp3]  
+---  
+FRONT: 反省  
+BACK: (はんせい⓪)
+[名/他动3] 反省  
+[sound:08-04.mp3]  
+---  
+FRONT: 責任  
+BACK: (せきにん⓪)
+[名] 責任，职责  
+[sound:08-05.mp3]  
+---  
+FRONT: 探す  
+BACK: (さがす⓪)
+[他动1] 找，寻找  
+[sound:08-06.mp3]  
+---  
+FRONT: 理解  
+BACK: (りかい①)
+[名/他动3] 理解，了解；谅解  
+[sound:08-07.mp3]  
+---  
+FRONT: いつまでも①  
+BACK: [副] 永远，始终，无论到何时  
+[sound:08-08.mp3]  
+---  
+FRONT: 行動  
+BACK: (こうどう⓪)
+[名/自动3] 行动，行为  
+[sound:08-09.mp3]  
+---  
+FRONT: 上司  
+BACK: (じょうし①)
+[名] 上司，上级  
+[sound:08-10.mp3]  
+---  
+FRONT: 全て  
+BACK: (すべて①)
+[名/副] 一切，全部  
+[sound:08-11.mp3]  
+---  
+FRONT: 失敗  
+BACK: (しっぱい⓪) [名/自动3] 失败  
+[sound:08-12.mp3]  
+---  
+FRONT: 賛成  
+BACK: (さんせい⓪)
+[名/自动3] 赞成，同意  
+[sound:08-13.mp3]  
+---  
+FRONT: 金魚  
+BACK: (きんぎょ①)
+[名] 金鱼  
+[sound:08-14.mp3]  
+---  
+FRONT: 勝手  
+BACK: (かって⓪)
+[な形] 任意，任性，随便  
+[sound:08-15.mp3]  
+---  
+FRONT: おもちゃ②  
+BACK: [名] 玩具  
+[sound:08-16.mp3]  
+---  
+FRONT: 続ける  
+BACK: (つづける⓪)
+[他动2] 继续，连续，接着做  
+[sound:08-17.mp3]  
+---  
+FRONT: 守る  
+BACK: (まもる②)
+[他动1] 保护，遵守，保持  
+[sound:08-18.mp3]  
+---  
+FRONT: こう⓪  
+BACK: [副] 这样，这么，如此  
+[sound:08-19.mp3]  
+---  
+FRONT: ああ⓪
+BACK: [副] 那样，那么  
+[sound:08-20.mp3]  
+---  
+FRONT: 任せる  
+BACK: (まかせる③)
+[他动2] 委托，托付；任凭，听凭  
+[sound:08-21.mp3]  
+---  
+FRONT: 続く  
+BACK: (つづく⓪)
+[自动1] 继续，连续，接着；次于  
+[sound:08-22.mp3]  
+---  
+FRONT: 負担  
+BACK: (ふたん⓪)
+[名/他动3] 承担，负担  
+[sound:08-23.mp3]  
+---  
+FRONT: 信用  
+BACK: (しんよう⓪)
+[名/他动3] 相信，信任；信用，信誉  
+[sound:08-24.mp3]  
+---  
+FRONT: 夜中  
+BACK: (よなか③)
+[名] 半夜，深夜，午夜  
+[sound:08-25.mp3]  
+---  
+FRONT: 反対
+BACK: (はんたい⓪)
+[名] 相反，反；[名/自动3] 反对  
+[sound:08-26.mp3]  
+---  
+FRONT: 禁煙  
+BACK: (きんえん⓪)
+[名/自动3] 禁烟；戒烟  
+[sound:08-27.mp3]  
+---  
+FRONT: 意見  
+BACK: (いけん①)
+[名] 意见，见解  
+[sound:08-28.mp3]  
+---  
+FRONT: 気温  
+BACK: (きおん⓪)
+[名] 气温  
+[sound:08-29.mp3]  
+---  
+FRONT: 咳  
+BACK: (せき②)
+[名] 咳嗽  
+[sound:08-30.mp3]  
+---  
+FRONT: 努力  
+BACK: (どりょく①)
+[名/自动3] 努力  
+[sound:08-31.mp3]  
+---  
+FRONT: 研究  
+BACK: (けんきゅう⓪)
+[名/他动3] 研究，钻研  
+[sound:08-32.mp3]  
+---  
+FRONT: ママ①  
+BACK: [名] （幼儿语）妈妈，（丈夫语）孩子妈；女老板，女掌柜 (mama)  
+[sound:08-33.mp3]  
+---  
+FRONT: 仲間  
+BACK: (なかま③)
+[名] 朋友，伙伴，同志，同类  
+[sound:08-34.mp3]  
+---  
+FRONT: 薄い  
+BACK: (うすい⓪)
+[い形] 薄，淡；浅，少  
+[sound:08-35.mp3]  
+---  
+FRONT: ルール①  
+BACK: [名] 规则，规定 (rule)  
+[sound:08-36.mp3]  
+---  
+FRONT: 運ぶ  
+BACK: (はこぶ⓪)
+[他动1] 搬运；[自动1] 进展  
+[sound:08-37.mp3]  
+---  
+FRONT: 濃い  
+BACK: (こい①)
+[い形] 浓，深，稠；密切  
+[sound:08-38.mp3]  
+---  
+FRONT: ウェブ⓪①/ウェブサイト③
+BACK: [名] 互联网 (web site)  
+[sound:08-39.mp3]  
+---  
+FRONT: メイク①  
+BACK: [名/自他动3] 化妆 (make up)  
+[sound:08-40.mp3]  
+---
+SUBDECK:第09课
+---
+FRONT: 進学  
+BACK: (しんがく⓪)
+[名/自动3] 升学，考学  
+[sound:09-01.mp3]  
+---  
+FRONT: 積もる  
+BACK: (つもる②)
+[自动1] 堆积；积累，积攒  
+[sound:09-02.mp3]  
+---  
+FRONT: 喧嘩  
+BACK: (けんか⓪)
+[名/自动3] 吵架，打架  
+[sound:09-03.mp3]  
+---  
+FRONT: つく①②  
+BACK: (吐く) [他动1] 呼吸，出气；撒（谎）  
+[sound:09-04.mp3]  
+---  
+FRONT: 塾  
+BACK: (じゅく①)
+[名] 私塾，补习班  
+[sound:09-05.mp3]  
+---  
+FRONT: 通う  
+BACK: (かよう⓪)
+[自动1] （多次往返）上学，上班；通行  
+[sound:09-06.mp3]  
+---  
+FRONT: 謝る  
+BACK: (あやまる③)
+[他动1] 道歉，谢罪，认错  
+[sound:09-07.mp3]  
+---  
+FRONT: 手続き  
+BACK: (てつづき②)
+[名/他动3] 手续  
+[sound:09-08.mp3]  
+---  
+FRONT: 完璧  
+BACK: (かんペき⓪)
+[名/な形] 完美，完善，十全十美  
+[sound:09-09.mp3]  
+---  
+FRONT: 留年  
+BACK: (りゅうねん⓪)
+[名/自动3] 留级，延期毕业  
+[sound:09-10.mp3]  
+---  
+FRONT: 予定  
+BACK: (よてい⓪)
+[名/他动3] 预定，预计，计划  
+[sound:09-11.mp3]  
+---  
+FRONT: 長崎  
+BACK: (ながさき②)
+[专] 长崎  
+[sound:09-12.mp3]  
+---  
+FRONT: 航空券  
+BACK: (こうくうけん③)
+[名] （飞）机票  
+[sound:09-13.mp3]  
+---  
+FRONT: 空席  
+BACK: (くうせき⓪)
+[名] 空位，空座；缺额  
+[sound:09-14.mp3]  
+---  
+FRONT: 諦める  
+BACK: (あきらめる④)
+[他动2] 断念，死心，放弃  
+[sound:09-15.mp3]  
+---  
+FRONT: 今のところ  
+BACK: (いまのところ⓪)
+[名/副] 目前，现阶段  
+[sound:09-16.mp3]  
+---  
+FRONT: 観光  
+BACK: (かんこう⓪)
+[名/他动3] 观光，游览，旅游  
+[sound:09-17.mp3]  
+---  
+FRONT: スポット②  
+BACK: [名] 斑点，污渍；地点 (spot)  
+[sound:09-18.mp3]  
+---  
+FRONT: 一昨年
+BACK: (おととし②) [名] 前年  
+[sound:09-19.mp3]  
+---  
+FRONT: ジム①  
+BACK: [名] 健身房，训练场 (gym)  
+[sound:09-20.mp3]  
+---  
+FRONT: 鍛える  
+BACK: (きたえる③)
+[他动2] 锻炼，锤炼，磨炼  
+[sound:09-21.mp3]  
+---  
+FRONT: こそ  
+BACK: [助] 正是，就是；才是  
+[sound:09-22.mp3]  
+---  
+FRONT: 本気  
+BACK: (ほんき⓪)
+[名/な形] 真心，真实，认真  
+[sound:09-23.mp3]  
+---  
+FRONT: 期待  
+BACK: (きたい⓪)
+[名/他动3] 期待，期望  
+[sound:09-24.mp3]  
+---  
+FRONT: 外れる  
+BACK: (はずれる⓪)
+[自动2] 脱落，偏离，落空  
+[sound:09-25.mp3]  
+---  
+FRONT: ショック①  
+BACK: [名] 冲击，打击，震惊；休克 (shock)  
+[sound:09-26.mp3]  
+---  
+FRONT: 受ける  
+BACK: (うける②)
+[他动2] 接；受，承蒙；接受；遭受  
+[sound:09-27.mp3]  
+---  
+FRONT: 用事  
+BACK: (ようじ⓪)
+[名] （应做的）事，事情  
+[sound:09-28.mp3]  
+---  
+FRONT: 行列  
+BACK: (ぎょうれつ⓪)
+[名] 行列，队伍；[自动3] 列队，排队  
+[sound:09-29.mp3]  
+---  
+FRONT: 裸  
+BACK: (はだか⓪)
+[名] 裸体；身无分文；坦诚  
+[sound:09-30.mp3]  
+---  
+FRONT: 砂糖  
+BACK: (さとう②)
+[名] 白糖，砂糖  
+[sound:09-31.mp3]  
+---  
+FRONT: 牛乳  
+BACK: (ぎゅうにゅう⓪)
+[名] 牛奶  
+[sound:09-32.mp3]  
+---  
+FRONT: 醤油  
+BACK: (しょうゆ⓪)
+[名] 酱油  
+[sound:09-33.mp3]  
+---  
+FRONT: ワサビ①  
+BACK: [名] 芥末；山葵  
+[sound:09-34.mp3]  
+---  
+FRONT: 成功  
+BACK: (せいこう⓪)
+[名/自动3] 成功  
+[sound:09-35.mp3]  
+---  
+FRONT: 外れ  
+BACK: (はずれ⓪)
+[名] 未中，落空  
+[sound:09-36.mp3]  
+---  
+FRONT: 予想  
+BACK: (よそう⓪)
+[名/他动3] 预想，预测，预计  
+[sound:09-37.mp3]  
+---  
+FRONT: インク⓪
+BACK: [名] 墨水，油墨 (ink)  
+[sound:09-38.mp3]  
+---  
+FRONT: 北京ダック  
+BACK: (ペキンダック④)
+[名] 北京烤鸭 (Peking duck)  
+[sound:09-39.mp3]  
+---  
+FRONT: 傷つく  
+BACK: (きずつく③)
+[自动1] 受伤，负伤；有瑕疵，受损害  
+[sound:09-40.mp3]  
+---  
+FRONT: 傷つける  
+BACK: (きずつける④)
+[他动2] 弄伤；弄出瑕疵；伤害，败坏  
+[sound:09-41.mp3]  
+---  
+FRONT: 傷  
+BACK: (きず⓪)
+[名] 伤，创伤；瑕疵；缺陷  
+[sound:09-42.mp3]  
+---  
+FRONT: データ①⓪  
+BACK: [名] 资料，数据 (data)  
+[sound:09-43.mp3]  
+---  
+FRONT: 保存  
+BACK: (ほぞん⓪)
+[名/他动3] 保存，储存  
+[sound:09-44.mp3]  
+---  
+FRONT: ビジネス①  
+BACK: [名] 工作；商务，生意 (business)  
+[sound:09-45.mp3]  
+---  
+FRONT: 治る  
+BACK: (なおる②)
+[自动1] 病愈，痊愈  
+[sound:09-46.mp3]  
+---  
+FRONT: 予報  
+BACK: (よほう⓪)
+[名/他动3] 预报  
+[sound:09-47.mp3]  
+---  
+FRONT: 予習  
+BACK: (よしゅう⓪)
+[名/他动3] 预习  
+[sound:09-48.mp3]  
+---  
+FRONT: 受験  
+BACK: (じゅけん⓪)
+[名/他动3] 报考，应试，应考  
+[sound:09-49.mp3]  
+---  
+FRONT: 決まる  
+BACK: (きまる⓪)
+[自动1] 定，决定；规定，确定  
+[sound:09-50.mp3]  
+---  
+FRONT: 春休み  
+BACK: (はるやすみ③)
+[名] 春假  
+[sound:09-51.mp3]  
+---
+SUBDECK:第09课后第一单元小测
+---
+FRONT: 商事  
+BACK: (しょうじ①)
+[名] 商务，商业  
+[sound:test-01-01.mp3]  
+---  
+FRONT: 集まる  
+BACK: (あつまる③)
+[自动1] 集合，聚集；汇集  
+[sound:test-01-02.mp3]  
+---  
+FRONT: 健康  
+BACK: (けんこう⓪)
+[名/な形] 健康，健全  
+[sound:test-01-03.mp3]  
+---  
+FRONT: 診断  
+BACK: (しんだん⓪)
+[名/他动3] 诊断，判断  
+[sound:test-01-04.mp3]  
+---  
+FRONT: 時代  
+BACK: (じだい⓪)
+[名] 时代，年代；当代  
+[sound:test-01-05.mp3]  
+---  
+FRONT: ウイルス②①  
+BACK: [名] 病毒 (Virus（拉丁）)  
+[sound:test-01-06.mp3]  
+---  
+FRONT: 再来週  
+BACK: (さらいしゅう⓪)
+[名] 下下周  
+[sound:test-01-07.mp3]  
+---  
+FRONT: セーター①  
+BACK: [名] 毛衣 (sweater)  
+[sound:test-01-08.mp3]  
+---  
+FRONT: デート①  
+BACK: [名/自动3] 约会 (date)  
+[sound:test-01-09.mp3]  
+---  
+FRONT: コンタクト①③/コンタクトレンズ⑥
+BACK: [名] 隐形眼镜 (contact / contact lens)  
+[sound:test-01-10.mp3]  
+---  
+FRONT: 準備  
+BACK: (じゅんび①) [名/他动3] 准备，预备；筹备  
+[sound:test-01-11.mp3]  
+---  
+FRONT: 口述試験  
+BACK: (こうじゅつしけん⑤⑥)
+[名] 口试  
+[sound:test-01-12.mp3]  
+---  
+FRONT: 筆記試験  
+BACK: (ひっきしけん④⑤)
+[名] 笔试  
+[sound:test-01-13.mp3]  
+---  
+FRONT: 引っ越す  
+BACK: (ひっこす③)
+[他动1] 搬家，迁居  
+[sound:test-01-14.mp3]  
+---  
+FRONT: 送別  
+BACK: (そうべつ⓪)
+[名/他动3] 送别，送行  
+[sound:test-01-15.mp3]  
+---  
+FRONT: 迷う  
+BACK: (まよう②)
+[自动1] 迷，迷失；犹豫，困惑；迷恋  
+[sound:test-01-16.mp3]  
+---  
+FRONT: サンダル⓪
+BACK: [名] 凉鞋，拖鞋 (sandal)  
+[sound:test-01-17.mp3]  
+---  
+FRONT: スーツケース④  
+BACK: [名] 行李箱，旅行箱 (suitcase)  
+[sound:test-01-18.mp3]  
+---  
+FRONT: 無くす  
+BACK: (なくす⓪)
+[他动1] 丢失，失去；消除，去掉  
+[sound:test-01-19.mp3]  
+---  
+FRONT: 電子マネー  
+BACK: (でんしマネー④)
+[名] 电子货币 (～money)  
+[sound:test-01-20.mp3]  
+---  
+FRONT: 内容  
+BACK: (ないよう⓪)
+[名] 内容  
+[sound:test-01-21.mp3]  
+---  
+FRONT: ブランド⓪
+BACK: [名] 品牌，商标 (brand)  
+[sound:test-01-22.mp3]  
+---  
+FRONT: 忘れ物  
+BACK: (わすれもの⓪)
+[名] 失物，遗失的东西  
+[sound:test-01-23.mp3]  
+---  
+FRONT: 以下  
+BACK: (いか①)
+[名] 以下；在……以下  
+[sound:test-01-24.mp3]  
+---  
+FRONT: イヤホン②③  
+BACK: [名] 耳机，听筒 (earphone)  
+[sound:test-01-25.mp3]  
+---  
+FRONT: ロッカー①  
+BACK: [名] 文件柜，带锁橱柜，寄存柜 (locker)  
+[sound:test-01-26.mp3]  
+---  
+FRONT: コーナー①  
+BACK: [名] 角落，转角；柜台；角球 (corner)  
+[sound:test-01-27.mp3]  
+---  
+FRONT: 受け付ける  
+BACK: (うけつける④⓪)
+[他动2] 受理，采纳，听取；接待  
+[sound:test-01-28.mp3]  
+---  
+FRONT: 夜行バス  
+BACK: (やこうバス④)
+[名] 夜间长途车，夜巴 (～bus)  
+[sound:test-01-29.mp3]  
+---  
+FRONT: 最終  
+BACK: (さいしゅう⓪)
+[名] 最终，最后  
+[sound:test-01-30.mp3]  
+---  
+FRONT: ～的  
+BACK: (～てき⓪)
+[后缀] ……式的/性的；在……方面  
+[sound:test-01-31.mp3]  
+---  
+FRONT: 乗り場  
+BACK: (のりば⓪)
+[名] 车站；码头；乘车乘船的地点  
+[sound:test-01-32.mp3]  
+---  
+FRONT: 乗り換える  
+BACK: (のりかえる④③)
+[他动2] 换乘，改乘；跳槽  
+[sound:test-01-33.mp3]  
+---  
+FRONT: 詳しい  
+BACK: (くわしい③)
+[い形] 详细，详密；精通，熟悉  
+[sound:test-01-34.mp3]  
+---  
+FRONT: 時刻表  
+BACK: (じこくひょう⓪)
+[名] （交通工具的）时刻表  
+[sound:test-01-35.mp3]  
+---  
+FRONT: プリントアウト⑤  
+BACK: [名/他动3] 打印；打印件，印刷品 (print out)  
+[sound:test-01-36.mp3]  
+---  
+FRONT: 夕方  
+BACK: (ゆうがた⓪)
+[名] 傍晚  
+[sound:test-01-37.mp3]  
+---  
+FRONT: 選ぶ  
+BACK: (えらぶ②)
+[他动1] 挑，选，选择  
+[sound:test-01-38.mp3]  
+---  
+FRONT: タイトル①⓪  
+BACK: [名] 题目，标题；称号，头衔；字幕 (title)  
+[sound:test-01-39.mp3]  
+---  
+FRONT: サングラス③  
+BACK: [名] 太阳镜，墨镜 (sunglasses)  
+[sound:test-01-40.mp3]  
+---  
+FRONT: カップ①  
+BACK: [名] 杯子；奖杯；罩杯 (cup)  
+[sound:test-01-41.mp3]  
+---  
+FRONT: 曇る  
+BACK: (くもる②)
+[自动1] 阴天；模糊；忧郁，发愁  
+[sound:test-01-42.mp3]  
+---
+SUBDECK:第10课
+---
+FRONT: 様子  
+BACK: (ようす⓪)
+[名] 样子，情况，姿态  
+[sound:10-01.mp3]  
+---  
+FRONT: 走る  
+BACK: (はしる②)
+[自动1] 跑；行驶；绵延  
+[sound:10-02.mp3]  
+---  
+FRONT: 連れる  
+BACK: (つれる⓪)
+[他动2] 带，领  
+[sound:10-03.mp3]  
+---  
+FRONT: 掛かる  
+BACK: (かかる②)
+[自动1] 挂，悬挂；花费；着手  
+[sound:10-04.mp3]  
+---  
+FRONT: 姿  
+BACK: (すがた①)
+[名] 外形，样子；穿着，身影  
+[sound:10-05.mp3]  
+---  
+FRONT: 空く  
+BACK: (すく⓪)
+[自动1] 空荡，稀疏  
+[sound:10-06.mp3]  
+---  
+FRONT: 急  
+BACK: (きゅう⓪)
+[名/な形] 急，紧急；突然；陡；急剧  
+[sound:10-07.mp3]  
+---  
+FRONT: せっかく⓪  
+BACK: [副] 特意，难得，好不容易；珍贵  
+[sound:10-08.mp3]  
+---  
+FRONT: 泡  
+BACK: (あわ②)
+[名] 泡沫，水花  
+[sound:10-09.mp3]  
+---  
+FRONT: 花粉症  
+BACK: (かふんしょう⓪)
+[名] 花粉症  
+[sound:10-10.mp3]  
+---  
+FRONT: 痒い  
+BACK: (かゆい②)
+[い形] 痒，发痒  
+[sound:10-11.mp3]  
+---  
+FRONT: 鼻水  
+BACK: (はなみず⓪③)
+[名] 鼻涕  
+[sound:10-12.mp3]  
+---  
+FRONT: くしゃみ②  
+BACK: [名] 喷嚏  
+[sound:10-13.mp3]  
+---  
+FRONT: 花粉  
+BACK: (かふん⓪)
+[名] 花粉  
+[sound:10-14.mp3]  
+---  
+FRONT: あちこち②③(あちらこちら④)
+BACK: [代] 这边那边，到处  
+[sound:10-15.mp3]  
+---  
+FRONT: 刺激  
+BACK: (しげき⓪)
+[名/他动3] 刺激  
+[sound:10-16.mp3]  
+---  
+FRONT: アレルギー②③  
+BACK: [名] 过敏，过敏性 (allergie)  
+[sound:10-17.mp3]  
+---  
+FRONT: 起こす  
+BACK: (おこす②)
+[他动1] 立起；叫醒；发起，引起  
+[sound:10-18.mp3]  
+---  
+FRONT: 調査  
+BACK: (ちょうさ①)
+[名/他动3] 调查  
+[sound:10-19.mp3]  
+---  
+FRONT: ～分の～  
+BACK: (～ぶんの～)
+……分之……  
+[sound:10-20.mp3]  
+---  
+FRONT: 以上  
+BACK: (いじょう①)
+[名/连] 以上，超出；上述，完毕；既然  
+[sound:10-21.mp3]  
+---  
+FRONT: 医学  
+BACK: (いがく①)
+[名] 医学  
+[sound:10-22.mp3]  
+---  
+FRONT: 完全  
+BACK: (かんぜん⓪)
+[名/な形] 完全，完美，完整  
+[sound:10-23.mp3]  
+---  
+FRONT: 治す  
+BACK: (なおす②)
+[他动1] 治愈，医治，治理  
+[sound:10-24.mp3]  
+---  
+FRONT: 日頃  
+BACK: (ひごろ⓪)
+[名] 平时，素日，平常  
+[sound:10-25.mp3]  
+---  
+FRONT: マスク①  
+BACK: [名] 面具，假面；口罩 (mask)  
+[sound:10-26.mp3]  
+---  
+FRONT: 払う  
+BACK: (はらう②)
+[他动1] 支付；摔，拂去；倾注  
+[sound:10-27.mp3]  
+---  
+FRONT: かく①  
+BACK: [他动1] 搔，挠；削，刨；揽拌  
+[sound:10-28.mp3]  
+---  
+FRONT: 我慢  
+BACK: (がまん①)
+[名/他动3] 忍受，抑制  
+[sound:10-29.mp3]  
+---  
+FRONT: クリニック②  
+BACK: [名] 诊所 (clinic)  
+[sound:10-30.mp3]  
+---  
+FRONT: 習慣  
+BACK: (しゅうかん⓪)
+[名] 习惯，风俗，习俗  
+[sound:10-31.mp3]  
+---  
+FRONT: 身  
+BACK: (み⓪)
+[名] 身体；亲身；身份，立场  
+[sound:10-32.mp3]  
+---  
+FRONT: 快適  
+BACK: (かいてき⓪)
+[名/な形] 畅快，舒适  
+[sound:10-33.mp3]  
+---  
+FRONT: 過ごす  
+BACK: (すごす②)
+[他动1] 度过；生活；过度  
+[sound:10-34.mp3]  
+---  
+FRONT: 起こる  
+BACK: (おこる②)
+[自动1] 发生，产生；发作  
+[sound:10-35.mp3]  
+---  
+FRONT: スピーチ②  
+BACK: [名] 演讲，致辞 (speech)  
+[sound:10-36.mp3]  
+---  
+FRONT: 気づく  
+BACK: (きづく②)
+[自动1] 注意到，意识到；恢复意识  
+[sound:10-37.mp3]  
+---  
+FRONT: 悩み  
+BACK: (なやみ③)
+[名] 烦恼，苦恼  
+[sound:10-38.mp3]  
+---  
+FRONT: 埃  
+BACK: (ほこり⓪)
+[名] 尘埃，尘土  
+[sound:10-39.mp3]  
+---  
+FRONT: 注意  
+BACK: (ちゅうい①)
+[名/自他动3] 小心，留神；提醒，警告；防备  
+[sound:10-40.mp3]  
+---  
+FRONT: 片付ける  
+BACK: (かたづける④)
+[他动2] 整理，收拾；处理；消灭  
+[sound:10-41.mp3]  
+---
+SUBDECK:第11课
+---
+FRONT: タイプ①  
+BACK: [名/他动3] 型，款式；打字 (type)  
+[sound:11-01.mp3]  
+---  
+FRONT: 当てる  
+BACK: (あてる⓪)
+[他动2] 碰，撞；猜；指定，安排  
+[sound:11-02.mp3]  
+---  
+FRONT: 確認  
+BACK: (かくにん⓪)
+[名/他动3] 确认，证实  
+[sound:11-03.mp3]  
+---  
+FRONT: しまう⓪  
+BACK: [自动1] 完成，做完；[他动1] 收拾，存放  
+[sound:11-04.mp3]  
+---  
+FRONT: サボる②  
+BACK: [他动1] 怠工；偷懒，逃课，缺勤  
+[sound:11-05.mp3]  
+---  
+FRONT: うっかり③  
+BACK: [副/自动3] 不留神，粗心；漫不经心  
+[sound:11-06.mp3]  
+---  
+FRONT: 落とす  
+BACK: (おとす②)
+[他动1] 落下，遗失，丧失；弄掉；落选  
+[sound:11-07.mp3]  
+---  
+FRONT: 消える  
+BACK: (きえる⓪)
+[自动2] 消失；熄灭，破灭  
+[sound:11-08.mp3]  
+---  
+FRONT: スピード⓪  
+BACK: [名] 速度；迅速，快速 (speed)  
+[sound:11-09.mp3]  
+---  
+FRONT: (お)鍋  
+BACK: (なべ①/おなべ②⓪)
+[名] 锅；火锅  
+[sound:11-10.mp3]  
+---  
+FRONT: 落ち着く  
+BACK: (おちつく⓪)
+[自动1] 沉着，稳重；平静下来；安顿  
+[sound:11-11.mp3]  
+---  
+FRONT: 足りる  
+BACK: (たりる⓪)
+[自动2] 够，充足；值得  
+[sound:11-12.mp3]  
+---  
+FRONT: むしろ①  
+BACK:  [副] 宁可，（与其……）还不如……  
+[sound:11-13.mp3]  
+---  
+FRONT: 頼む  
+BACK: (たのむ②)
+[他动1] 恳求，托付;订, 下单；依靠  
+[sound:11-14.mp3]  
+---  
+FRONT: 助かる  
+BACK: (たすかる③)
+[自动1] 得救，脱险；有帮助，帮大忙  
+[sound:11-15.mp3]  
+---  
+FRONT: やばい②  
+BACK: [い形] 不妙，糟糕  
+[sound:11-16.mp3]  
+---  
+FRONT: 海老 
+BACK: (エビ⓪)
+[名] 虾  
+[sound:11-17.mp3]  
+---  
+FRONT: ステーキ②  
+BACK: [名] 牛排 (steak)  
+[sound:11-18.mp3]  
+---  
+FRONT: 解凍  
+BACK: (かいとう⓪)
+[名/他动3] 解冻；解压  
+[sound:11-19.mp3]  
+---  
+FRONT: 慌てる  
+BACK: (あわてる⓪) [自动2] 慌，惊慌，慌张  
+[sound:11-20.mp3]  
+---  
+FRONT: 間違える  
+BACK: (まちがえる④③)
+[他动2] 弄错  
+[sound:11-21.mp3]  
+---  
+FRONT: 味見  
+BACK: (あじみ⓪③)
+[名/他动3] 尝味道，尝咸淡  
+[sound:11-22.mp3]  
+---  
+FRONT: 空く  
+BACK: (あく⓪)
+[自动1] 开，有空隙；空，空闲；空缺  
+[sound:11-23.mp3]  
+---  
+FRONT: 洗濯  
+BACK: (せんたく⓪) [名/他动3] 洗涤，清洗  
+[sound:11-24.mp3]  
+---  
+FRONT: ロシア①  
+BACK: [专] 俄罗斯 (Russia)  
+[sound:11-25.mp3]  
+---
+FRONT:機械
+BACK:（きかい②①）
+[名] 机器，仪器，器具
+[sound:11-26.mp3]  
+---
+FRONT: コーチ①
+BACK: [名] 教练，指导员(coach)
+[sound:11-27.mp3]  
+---
+FRONT: 倒産  
+BACK: (とうさん⓪)
+[名/自动3] 破产，倒闭  
+[sound:11-28.mp3]  
+---  
+FRONT: 面倒  
+BACK: (めんどう③)
+[名/な形] 麻烦，费劲；照料，照顾  
+[sound:11-29.mp3]  
+---  
+FRONT: オーダー⓪①
+BACK: [名/他动3] 顺序；预订，订购 (order)  
+[sound:11-30.mp3]  
+---  
+FRONT: 乘客  
+BACK: (じょうきゃく⓪) [名] 乘客  
+[sound:11-31.mp3]  
+---  
+FRONT: 最終電車(終電)  
+BACK: (さいしゅうでんしゃ⑤＜しゅうでん⓪＞) [名] 末班车  
+[sound:11-32.mp3]  
+---  
+FRONT: シーズン①  
+BACK: [名] 季节；时节，旺季 (season)  
+[sound:11-33.mp3]  
+---  
+FRONT: 観光客  
+BACK: (かんこうきゃく③)
+[名] 游客  
+[sound:11-34.mp3]  
+---  
+FRONT: 学ぶ  
+BACK: (まなぶ⓪)
+[他动1] 学，学习；学到，掌握  
+[sound:11-35.mp3]  
+---  
+FRONT: 以降  
+BACK: (いこう①)
+[名] 以后，之后  
+[sound:11-36.mp3]  
+---  
+FRONT: 面接  
+BACK: (めんせつ⓪)
+[名/自动3] 面试，面谈  
+[sound:11-37.mp3]
+---  
+FRONT: 番組  
+BACK: (ばんぐみ⓪)
+[名] 节目  
+[sound:11-38.mp3]  
+---  
+FRONT: アプリ①  
+BACK: [名] 应用程序 (application software)  
+[sound:11-39.mp3]  
+---  
+FRONT: 最高  
+BACK: (さいこう⓪)
+[名/な形] 最高，最好  
+[sound:11-40.mp3]  
+---
+SUBDECK:第12课
+---
+FRONT: もし①  
+BACK: [副] 倘若，假如，万一  
+[sound:12-01.mp3]  
+---  
+FRONT: 出会う  
+BACK: (であう②)
+[自动1] 遇到，碰上，相逢  
+[sound:12-02.mp3]  
+---  
+FRONT: お前  
+BACK: (おまえ⓪)
+[代] 你（较为粗鲁）  
+[sound:12-03.mp3]  
+---  
+FRONT: 精一杯  
+BACK: (せいいっぱい③①)
+[名/副] 竭尽全力，尽量  
+[sound:12-04.mp3]  
+---  
+FRONT: 夕日  
+BACK: (ゆうひ⓪)
+[名] 夕阳，落日  
+[sound:12-05.mp3]  
+---  
+FRONT: 穴  
+BACK: (あな②)
+[名] 洞，穴，墓穴；漏洞；亏空  
+[sound:12-06.mp3]  
+---  
+FRONT: 延期  
+BACK: (えんき⓪)
+[名/他动3] 延期，宽限  
+[sound:12-07.mp3]  
+---  
+FRONT: 後回し  
+BACK: (あとまわし③)
+[名] 推迟，延缓  
+[sound:12-08.mp3]  
+---  
+FRONT: 警察(官)  
+BACK: (けいさつ⓪)(かん③)
+[名] 警察  
+[sound:12-09.mp3]  
+---  
+FRONT: よろしい③  
+BACK: [い形] 好的，行，可以（比“よい”郑重一点儿）  
+[sound:12-10.mp3]  
+---  
+FRONT: (ご)都合  
+BACK: (＜ご＞つごう⓪)
+[名/他动3] 情况；方便情况，适合与否，顺利与否  
+[sound:12-11.mp3]  
+---  
+FRONT: 一口  
+BACK: (ひとくち②)
+[名] 一口；一言，一句话  
+[sound:12-12.mp3]  
+---  
+FRONT: ばれる②  
+BACK: [自动2] 暴露，败露  
+[sound:12-13.mp3]  
+---  
+FRONT: 試合  
+BACK: (しあい⓪)
+[名/自动3] 比赛  
+[sound:12-14.mp3]  
+---  
+FRONT: 社会  
+BACK: (しゃかい①)
+[名] 社会，世间  
+[sound:12-15.mp3]  
+---  
+FRONT: 取材  
+BACK: (しゅざい⓪)
+[名/他动3]
+取材，采访  
+[sound:12-16.mp3]  
+---  
+FRONT: デザイナー②⓪  
+BACK: [名] 设计师 (designer)  
+[sound:12-17.mp3]  
+---  
+FRONT: オン①  
+BACK: [名/自他动3] 开，接通 (on)  
+[sound:12-18.mp3]  
+---  
+FRONT: オフ①  
+BACK: [名/自他动3] 关，关闭；淡季；休假；折扣 (off)  
+[sound:12-19.mp3]  
+---  
+FRONT: 受け入れる  
+BACK: (うけいれる④⓪)
+[他动2] 收进；接纳，接收，采纳  
+[sound:12-20.mp3]  
+---  
+FRONT: バー①  
+BACK: [名] 酒吧 (bar)  
+[sound:12-21.mp3]  
+---  
+FRONT: アイデア①③  
+BACK: [名] 想法，思路，主意 (idea)  
+[sound:12-22.mp3]  
+---  
+FRONT: 湧く  
+BACK: (わく⓪)
+[自动1] 涌出，冒出；涌现，产生  
+[sound:12-23.mp3]  
+---  
+FRONT: 浮かぶ  
+BACK: (うかぶ⓪)
+[自动1] 浮，漂；浮现，露出；想起  
+[sound:12-24.mp3]  
+---  
+FRONT: デザイン②  
+BACK: [名/他动3] 设计 (design)  
+[sound:12-25.mp3]  
+---  
+FRONT: ただ①  
+BACK: [副] 唯，仅，只  
+[sound:12-26.mp3]  
+---  
+FRONT: 記事  
+BACK: (きじ①)
+[名] 记事，消息，报道  
+[sound:12-27.mp3]  
+---  
+FRONT: 高級  
+BACK: (こうきゅう⓪)
+[名/な形] 高级，上等  
+[sound:12-28.mp3]  
+---  
+FRONT: 理由  
+BACK: (りゆう⓪)
+[名] 理由，缘故；借口  
+[sound:12-29.mp3]  
+---  
+FRONT: ～費  
+BACK: (～ひ) [后缀] 费，费用  
+[sound:12-30.mp3]  
+---  
+FRONT: ただ今/たった今
+BACK: (ただいま②/たったいま④)
+[名/副] 刚刚，刚才；马上，立刻  
+[sound:12-31.mp3]  
+---  
+FRONT: 勤める  
+BACK: (つとめる③)
+[自他动3] 工作，任职  
+[sound:12-32.mp3]  
+---  
+FRONT: 八百屋  
+BACK: (やおや⓪)
+[名] 果蔬店  
+[sound:12-33.mp3]  
+---  
+FRONT: 娘  
+BACK: (むすめ③)
+[名] 女儿，女孩儿，姑娘，少女  
+[sound:12-34.mp3]  
+---  
+FRONT: 大手  
+BACK: (おおて①)
+[名] 前门，正门；大企业，大公司  
+[sound:12-35.mp3]  
+---  
+FRONT: 喜ぶ  
+BACK: (よろこぶ③)
+[自他动1] 高兴；因……而高兴  
+[sound:12-36.mp3]  
+---  
+FRONT: アイドル①  
+BACK: [名] 偶像 (idol)  
+[sound:12-37.mp3]  
+---  
+FRONT: 運動会  
+BACK: (うんどうかい③)
+[名] 运动会  
+[sound:12-38.mp3]  
+---  
+FRONT: 自動販売機  
+BACK: (じどうはんばいき⑥)
+[名] 自动售货机  
+[sound:12-39.mp3]  
+---
+FRONT: 鄭
+BACK: (てい①)
+[专] 郑 
+[sound:12-40.mp3]  
+---  
+SUBDECK:第13课
+---
+FRONT: 逃げる  
+BACK: (にげる②)
+[自动2] 逃走，逃脱，逃避  
+[sound:13-01.mp3]  
+---  
+FRONT: もったいない⑤  
+BACK: [い形] 可惜，浪费；不胜感激  
+[sound:13-02.mp3]  
+---  
+FRONT: 海外  
+BACK: (かいがい①)
+[名] 海外，国外  
+[sound:13-03.mp3]  
+---  
+FRONT: 香港  
+BACK: (ホンコン①)
+[专] 香港 (Hong Kong)  
+[sound:13-04.mp3]  
+---  
+FRONT: 教授  
+BACK: (きょうじゅ⓪)
+[名] 教授  
+[sound:13-05.mp3]  
+---  
+FRONT: 講座  
+BACK: (こうざ⓪)
+[名] 讲座；讲义  
+[sound:13-06.mp3]  
+---  
+FRONT: 聞こえる  
+BACK: (きこえる⓪)
+[自动2] 能听见，听得见；听起来  
+[sound:13-07.mp3]  
+---  
+FRONT: 見える  
+BACK: (みえる②)
+[自动2] 映入眼帘，看得见；看上去  
+[sound:13-08.mp3]  
+---  
+FRONT: 九州  
+BACK: (きゅうしゅう①)
+[专] 九州  
+[sound:13-09.mp3]  
+---  
+FRONT: 名物  
+BACK: (めいぶつ①)
+[名] 名产品，土特产  
+[sound:13-10.mp3]  
+---  
+FRONT: ちゃんぽん①  
+BACK: [名] 掺杂，混合；烩菜面条  
+[sound:13-11.mp3]  
+---  
+FRONT: 山奥  
+BACK: (やまおく③)
+[名] 深山里  
+[sound:13-12.mp3]  
+---  
+FRONT: 旅館  
+BACK: (りょかん⓪)
+[名] 旅馆，旅店  
+[sound:13-13.mp3]  
+---  
+FRONT: 露天風呂  
+BACK: (ろてんぶろ④⓪)
+[名] 露天浴场  
+[sound:13-14.mp3]  
+---  
+FRONT: 露天  
+BACK: (ろてん⓪)
+[名] 露天，室外  
+[sound:13-15.mp3]  
+---  
+FRONT: なんか①  
+BACK: [副] 有点，好像，似乎  
+[sound:13-16.mp3]  
+---  
+FRONT: 鳴き声  
+BACK: (なきごえ③⓪)
+[名] 鸣声，啼声  
+[sound:13-17.mp3]  
+---  
+FRONT: 取れる  
+BACK: (とれる②)
+[自动2] 脱落；消除；能取得，能获得  
+[sound:13-18.mp3]  
+---  
+FRONT: 紫陽花
+BACK: (アジサイ⓪②)
+[名] 绣球花  
+[sound:13-19.mp3]  
+---  
+FRONT: 祭り  
+BACK: (まつり⓪)
+[名] 祭日，节日  
+[sound:13-20.mp3]  
+---  
+FRONT: ゴールデンウィーク⑦  
+BACK: [名] 黄金周 (golden week)  
+[sound:13-21.mp3]  
+---  
+FRONT: 見頃  
+BACK: (みごろ⓪③)
+[名] 正好看时，最佳观赏期  
+[sound:13-22.mp3]  
+---  
+FRONT: 寄る  
+BACK: (よる⓪)
+[自动1] 靠近，接近；聚集；顺便去  
+[sound:13-23.mp3]  
+---  
+FRONT: 何だか  
+BACK: (なんだか①)
+[副] 总觉得，不由得  
+[sound:13-24.mp3]  
+---  
+FRONT: ゴール①  
+BACK: [名] 终点；（奋斗）目标 (goal)  
+[sound:13-25.mp3]  
+---  
+FRONT: 泣き声  
+BACK: (なきごえ③⓪)
+[名] 哭声  
+[sound:13-26.mp3]  
+---  
+FRONT: 診る  
+BACK: (みる①)
+[他动2] 诊察，（医生）看（病）  
+[sound:13-27.mp3]  
+---  
+FRONT: 憧れ  
+BACK: (あこがれ⓪)
+[名] 憧憬，向往  
+[sound:13-28.mp3]  
+---  
+FRONT: コメント⓪  
+BACK: [名/自动3] 评论，解说 (comment)  
+[sound:13-29.mp3]  
+---  
+FRONT: 欄  
+BACK: (らん①)
+[名] 栏，专栏  
+[sound:13-30.mp3]  
+---  
+FRONT: 気分転換  
+BACK: (きぶんてんかん④)
+[名] 换心情  
+[sound:13-31.mp3]  
+---  
+FRONT: やっと⓪③  
+BACK: [副] 好不容易，总算，勉勉强强  
+[sound:13-32.mp3]  
+---  
+FRONT: 一生  
+BACK: (いっしょう⓪)
+[名] 一生，终身，毕生  
+[sound:13-33.mp3]  
+---  
+FRONT: コンサート①  
+BACK: [名] 音乐会，演奏会 (concert)  
+[sound:13-34.mp3]  
+---  
+FRONT: 包装  
+BACK: (ほうそう⓪)
+[名/他动3] 包装  
+[sound:13-35.mp3]  
+---  
+FRONT: 包装紙  
+BACK: (ほうそうし③)
+[名] 包装纸  
+[sound:13-36.mp3]  
+---  
+FRONT: リボン①  
+BACK: [名] 丝带，发带；蝴蝶结 (ribbon)  
+[sound:13-37.mp3]  
+---  
+FRONT: ハンコ(判子)  
+BACK: (はんこ③) [名] 印章，图章  
+[sound:13-38.mp3]  
+---  
+FRONT: 書類  
+BACK: (しょるい⓪) [名] 文件，资料  
+[sound:13-39.mp3]  
+---
+SUBDECK:第14课
+---
+FRONT: 吠える  
+BACK: (ほえる②)
+[自动2] 吠，吼，叫；咆哮  
+[sound:14-01.mp3]  
+---  
+FRONT: 涙  
+BACK: (なみだ①)
+[名] 泪，眼泪  
+[sound:14-02.mp3]  
+---  
+FRONT: 流す  
+BACK: (ながす②)
+[他动1] 冲走，洗掉；使……漂/流；散布  
+[sound:14-03.mp3]  
+---  
+FRONT: こもる②  
+BACK: [自动1] 闭门不出；停滞，闷着，憋在  
+[sound:14-04.mp3]  
+---  
+FRONT: 地元  
+BACK: (じもと⓪)
+[名] 当地，本地  
+[sound:14-05.mp3]  
+---  
+FRONT: 生きる  
+BACK: (いきる②)
+[自动2] 生存；生活；有效，起作用  
+[sound:14-06.mp3]  
+---  
+FRONT: 目覚める  
+BACK: (めざめる③)
+[自动2] 睡醒，觉醒  
+[sound:14-07.mp3]  
+---  
+FRONT: メッセージ①  
+BACK: [名] 留言；声明；通讯，信息 (message)  
+[sound:14-08.mp3]  
+---  
+FRONT: 返事  
+BACK: (へんじ③)
+[名/自动3] 回复，答复；回信  
+[sound:14-09.mp3]  
+---  
+FRONT: 元カレ  
+BACK: (もとかれ⓪)
+[名] 前男友  
+[sound:14-10.mp3]  
+---  
+FRONT: 上着  
+BACK: (うわぎ⓪)
+[名] 外衣；上衣  
+[sound:14-11.mp3]  
+---  
+FRONT: 黙る  
+BACK: (だまる②)
+[自动1] 沉默，不作声  
+[sound:14-12.mp3]  
+---  
+FRONT: 枕  
+BACK: (まくら①)
+[名] 枕头  
+[sound:14-13.mp3]  
+---  
+FRONT: 触れる  
+BACK: (ふれる⓪)
+[自他动2] 触，触摸；触动；触及；触犯  
+[sound:14-14.mp3]  
+---  
+FRONT: 元  
+BACK: (もと)
+[名]⓪ 元本，以前，根本；[前缀]① 原……，前……  
+[sound:14-15.mp3]  
+---  
+FRONT: 職場  
+BACK: (しょくば⓪③)
+[名] 职场，工作单位，岗位  
+[sound:14-16.mp3]  
+---  
+FRONT: 大統領  
+BACK: (だいとうりょう③)
+[名] 总统  
+[sound:14-17.mp3]  
+---  
+FRONT: 元カノ  
+BACK: (もとかの⓪) [名] 前女友  
+[sound:14-18.mp3]  
+---  
+FRONT: 前～  
+BACK: (ぜん～①)
+[前缀] 前……  
+[sound:14-19.mp3]  
+---  
+FRONT: 地震  
+BACK: (じしん⓪)
+[名] 地震  
+[sound:14-20.mp3]  
+---  
+FRONT: エレベーター③  
+BACK: [名] 电梯，升降机 (elevator)  
+[sound:14-21.mp3]  
+---  
+FRONT: 突然  
+BACK: (とつぜん⓪)
+[副/な形] 突然  
+[sound:14-22.mp3]  
+---  
+FRONT: それとも③  
+BACK: [连] 还是  
+[sound:14-23.mp3]  
+---  
+FRONT: 階段  
+BACK: (かいだん⓪)
+[名] 楼梯，台阶  
+[sound:14-24.mp3]  
+---  
+FRONT: 下りる  
+BACK: (おりる②)
+[自动2] 下，降，下来；卸下；卸任，退出  
+[sound:14-25.mp3]  
+---  
+FRONT: 潜る  
+BACK: (もぐる②)
+[自动1] 潜，钻入，潜入  
+[sound:14-26.mp3]  
+---  
+FRONT: 火  
+BACK: (ひ①)
+[名] 火，火焰  
+[sound:14-27.mp3]  
+---  
+FRONT: ガス①  
+BACK: [名] 气体，燃气；毒气 (gas)  
+[sound:14-28.mp3]  
+---  
+FRONT: 危険  
+BACK: (きけん⓪)
+[名/な形] 危险  
+[sound:14-29.mp3]  
+---  
+FRONT: 揺れ  
+BACK: (ゆれ⓪)
+[名] 摇晃，摇摆  
+[sound:14-30.mp3]  
+---  
+FRONT: 普段  
+BACK: (ふだん①)
+[名/副] 平常，平素  
+[sound:14-31.mp3]  
+---  
+FRONT: 備えあれば憂いなし  
+BACK: (そなえ②あれば①うれい③②なし①)
+[词组] 有备无患  
+[sound:14-32.mp3]  
+---  
+FRONT: 家具  
+BACK: (かぐ①)
+[名] 家具  
+[sound:14-33.mp3]  
+---  
+FRONT: 暮らす  
+BACK: (くらす⓪)
+[自他动1] 度日；生活  
+[sound:14-34.mp3]  
+---  
+FRONT: 登る  
+BACK: (のぼる⓪)
+[自动1] 登上，攀登  
+[sound:14-35.mp3]  
+---  
+FRONT: 日中  
+BACK: (にっちゅう⓪)
+[名] 白天；日本与中国  
+[sound:14-36.mp3]  
+---  
+FRONT: コップ⓪  
+BACK: [名] 玻璃杯，杯子 (kop（荷）)  
+[sound:14-37.mp3]  
+---  
+FRONT: 糞  
+BACK: (ふん①)
+[名] 粪，尿  
+[sound:14-38.mp3]  
+---  
+FRONT: 拾う  
+BACK: (ひろう⓪)
+[他动1] 拾，捡；挑出；打（车）  
+[sound:14-39.mp3]  
+---  
+FRONT: 村  
+BACK: (むら②)
+[名] 村落，村庄，乡村  
+[sound:14-40.mp3]  
+---  
+FRONT: 布団  
+BACK: (ふとん⓪)
+[名] 被褥，被子  
+[sound:14-41.mp3]  
+---  
+FRONT: ぐっすり③  
+BACK: [副] 酣然，熟睡貌  
+[sound:14-42.mp3]  
+---  
+FRONT: 支度  
+BACK: (したく⓪) [名/自他动3] 准备，预备；装束  
+[sound:14-43.mp3]  
+---  
+FRONT: チャンス①  
+BACK: [名] 机会，良机 (chance)  
+[sound:14-44.mp3]  
+---
+SUBDECK:第15课
+---
+FRONT: 悩む  
+BACK: (なやむ②)
+[自动1] 烦恼，苦恼，困扰  
+[sound:15-01.mp3]  
+---  
+FRONT: バランス⓪
+BACK: [名] 平衡，均衡 (balance)  
+[sound:15-02.mp3]  
+---  
+FRONT: 存在  
+BACK: (そんざい⓪)
+[名/自动3] 存在  
+[sound:15-03.mp3]  
+---  
+FRONT: 確かめる  
+BACK: (たしかめる④)
+[他动2] 确认，弄清  
+[sound:15-04.mp3]  
+---  
+FRONT: 一生懸命  
+BACK: (いっしょうけんめい⑤)
+[名/な形] 拼命，尽力  
+[sound:15-05.mp3]  
+---  
+FRONT: セット①  
+BACK: [名] 一套，布景；[他动3] 调好，定好 (set)  
+[sound:15-06.mp3]  
+---  
+FRONT: ボランティア②  
+BACK: [名] 志愿者 (volunteer)  
+[sound:15-07.mp3]  
+---  
+FRONT: 外国人  
+BACK: (がいこくじん④)
+[名] 外国人  
+[sound:15-08.mp3]  
+---  
+FRONT: 歩行者  
+BACK: (ほこうしゃ②)
+[名] 行人  
+[sound:15-09.mp3]  
+---  
+FRONT: 貯金  
+BACK: (ちょきん⓪)
+[名/自他动3] 存钱；存款  
+[sound:15-10.mp3]  
+---  
+FRONT: 空き家  
+BACK: (あきや⓪)
+[名] 空房，闲房  
+[sound:15-11.mp3]  
+---  
+FRONT: 俳優  
+BACK: (はいゆう⓪)
+[名] 演员  
+[sound:15-12.mp3]  
+---  
+FRONT: 演技  
+BACK: (えんぎ①)
+[名/自动3] 演技，表演，演戏  
+[sound:15-13.mp3]  
+---  
+FRONT: 年齢  
+BACK: (ねんれい⓪)
+[名] 年龄  
+[sound:15-14.mp3]  
+---  
+FRONT: ソフト①  
+BACK: [な形/名] 温和，柔软 (soft)；软件 (software)  
+[sound:15-15.mp3]  
+---  
+FRONT: 誤解
+BACK: (ごかい⓪)
+[名/他动3] 误解，误会  
+[sound:15-16.mp3]  
+---  
+FRONT: 招く  
+BACK: (まねく②)
+[他动1] 招待；聘请；招，招致  
+[sound:15-17.mp3]  
+---  
+FRONT: はっきり③  
+BACK: [副/自动3] 清楚，明确，清醒；露骨  
+[sound:15-18.mp3]  
+---  
+FRONT: 世  
+BACK: (よ①)
+[名] 世上，人世间；时代，年代  
+[sound:15-19.mp3]  
+---  
+FRONT: 見つける  
+BACK: (みつける⓪)
+[他动2] 找到，发现  
+[sound:15-20.mp3]  
+---  
+FRONT: ありがたい④  
+BACK: [い形] 难得，可贵；感激，值得庆幸  
+[sound:15-21.mp3]  
+---  
+FRONT: 濡れる  
+BACK: (ぬれる⓪)
+[自动2] 淋湿，沾湿  
+[sound:15-22.mp3]  
+---  
+FRONT: 故障  
+BACK: (こしょう⓪)
+[名/自动3] 毛病，故障，障碍  
+[sound:15-23.mp3]  
+---  
+FRONT: まさか①  
+BACK: [名] 一旦，万一；[副] 怎会，难道  
+[sound:15-24.mp3]  
+---  
+FRONT: 地味  
+BACK: (じみ②)
+[名/な形] 朴素，素净；不显眼  
+[sound:15-25.mp3]  
+---  
+FRONT: ～章  
+BACK: (～しょう①)
+[后缀] ……章，……节  
+[sound:15-26.mp3]  
+---  
+FRONT: 外出  
+BACK: (がいしゅつ⓪)
+[名/自动3] 出门，外出  
+[sound:15-27.mp3]  
+---  
+FRONT: 伝わる  
+BACK: (つたわる⓪)
+[自动1] 传，流传，传播，传入  
+[sound:15-28.mp3]  
+---  
+FRONT: 見つかる  
+BACK: (みつかる⓪)
+[自动1] 被发现；能发现  
+[sound:15-29.mp3]  
+---  
+FRONT: 自然  
+BACK: (しぜん⓪)
+[名] 自然；[な形] 不造作；[副] 不由得  
+[sound:15-30.mp3]  
+---  
+FRONT: 解決  
+BACK: (かいけつ⓪)
+[名/自他动3] 解决  
+[sound:15-31.mp3]  
+---  
+FRONT: 方法  
+BACK: (ほうほう⓪)
+[名] 方法，办法  
+[sound:15-32.mp3]  
+---  
+FRONT: 技術  
+BACK: (ぎじゅつ①)
+[名] 技术；工艺  
+[sound:15-33.mp3]  
+---  
+FRONT: 入院  
+BACK: (にゅういん⓪)
+[名/自动3] 住院  
+[sound:15-34.mp3]  
+---  
+FRONT: 感謝  
+BACK: (かんしゃ①)
+[名/自他动3] 感谢  
+[sound:15-35.mp3]  
+---  
+FRONT: 自信  
+BACK: (じしん⓪)
+[名] 自信，信心  
+[sound:15-36.mp3]  
+---  
+FRONT: フィットネス①  
+BACK: [名] 健康，健美，健身 (fitness)  
+[sound:15-37.mp3]  
+---  
+FRONT: 美容  
+BACK: (びよう⓪) [名] 美容  
+[sound:15-38.mp3]  
+---  
+FRONT: 効果  
+BACK: (こうか①)
+[名] 效果，功效  
+[sound:15-39.mp3]  
+---  
+FRONT: トレーナー②⓪  
+BACK: [名] 教练 (trainer)  
+[sound:15-40.mp3]  
+---  
+FRONT: 徹夜  
+BACK: (てつや⓪)
+[名/自动3] 彻夜，通宵，熬夜  
+[sound:15-41.mp3]  
+---  
+FRONT: 免許  
+BACK: (めんきょ①)
+[名] 批准，许可；执照，资格证  
+[sound:15-42.mp3]  
+---
+SUBDECK:第16课
+---
+FRONT: 関係  
+BACK: (かんけい⓪)
+[名] 关系；[自动3] 关系到  
+[sound:16-01.mp3]  
+---  
+FRONT: 経つ  
+BACK: (たつ①)
+[自动1] 经过，流逝  
+[sound:16-02.mp3]  
+---  
+FRONT: 五月病  
+BACK: (ごがつびょう⓪)
+[名] 五月病，五月忧郁症  
+[sound:16-03.mp3]  
+---  
+FRONT: 大型  
+BACK: (おおがた⓪)
+[名] 大型  
+[sound:16-04.mp3]  
+---  
+FRONT: 連休  
+BACK: (れんきゅう⓪)
+[名] 连休  
+[sound:16-05.mp3]  
+---  
+FRONT: 戻る  
+BACK: (もどる②)
+[自动1] 返回，恢复；归还，退回  
+[sound:16-06.mp3]  
+---  
+FRONT: だるい②  
+BACK: [い形] 发倦，慵懒  
+[sound:16-07.mp3]  
+---  
+FRONT: なんとなく④  
+BACK: [副] 不知为何，总觉得；无意中，不自主地  
+[sound:16-08.mp3]  
+---  
+FRONT: 体調  
+BACK: (たいちょう⓪)
+[名] 身体状况  
+[sound:16-09.mp3]  
+---  
+FRONT: どうしても④①  
+BACK: [副] 务必；怎么也（不）；总会  
+[sound:16-10.mp3]  
+---  
+FRONT: やる気  
+BACK: (やるき⓪)
+[名] 干劲  
+[sound:16-11.mp3]  
+---  
+FRONT: 心身  
+BACK: (しんしん①)
+[名] 身心  
+[sound:16-12.mp3]  
+---  
+FRONT: 不調  
+BACK: (ふちょう⓪)
+[名/な形] 不成功，不顺利，不适  
+[sound:16-13.mp3]  
+---  
+FRONT: 表れる／現れる  
+BACK: (あらわれる④)
+[自动2] 显出，露出，出现  
+[sound:16-14.mp3]  
+---  
+FRONT: このよう③  
+BACK: [な形] 这样，如此  
+[sound:16-15.mp3]  
+---  
+FRONT: そのよう③  
+BACK: [な形] 那样，如此  
+[sound:16-16.mp3]  
+---  
+FRONT: あのよう③  
+BACK: [な形] 那样  
+[sound:16-17.mp3]  
+---  
+FRONT: どのよう①③
+BACK: [な形] 怎样  
+[sound:16-18.mp3]  
+---  
+FRONT: 状況  
+BACK: (じょうきょう⓪)
+[名] 情况，状况  
+[sound:16-19.mp3]  
+---  
+FRONT: 睡眠  
+BACK: (すいみん⓪)
+[名/自动3] 睡眠  
+[sound:16-20.mp3]  
+---  
+FRONT: 一晩中  
+BACK: (ひとばんじゅう⓪)
+[名] 一晚上，整晚  
+[sound:16-21.mp3]  
+---  
+FRONT: リズム①  
+BACK: [名] 律动，节奏，韵律 (rhythm)  
+[sound:16-22.mp3]  
+---  
+FRONT: 乱れる  
+BACK: (みだれる③)
+[自动2] 乱，杂乱；错乱，紊乱  
+[sound:16-23.mp3]  
+---  
+FRONT: それで⓪  
+BACK: [连] 因此；那么  
+[sound:16-24.mp3]  
+---  
+FRONT: 眠る  
+BACK: (ねむる⓪)
+[自动1] 睡觉，睡眠；沉睡，长眠；闲置  
+[sound:16-25.mp3]  
+---  
+FRONT: 障害  
+BACK: (しょうがい⓪)
+[名] 障碍，妨碍；残缺，缺陷  
+[sound:16-26.mp3]  
+---  
+FRONT: 質  
+BACK: (しつ⓪)
+[名] 质量，质地；素质，资质  
+[sound:16-27.mp3]  
+---  
+FRONT: 上げる  
+BACK: (あげる⓪)
+[他动2] 举，抬；提高；出（结果/成绩）；（表示“举手、举例、举办、举国”等时可写作“挙げる”）  
+[sound:16-28.mp3]  
+---  
+FRONT: ストレス②  
+BACK: [名] 精神压力，精神紧张 (stress)  
+[sound:16-29.mp3]  
+---  
+FRONT: 溜める  
+BACK: (ためる⓪)
+[他动2] 积；积攒；拖欠；积压（表示“攒钱”时写作“貯める”）  
+[sound:16-30.mp3]  
+---  
+FRONT: 解消法  
+BACK: (かいしょうほう⓪)
+[名] 消解法  
+[sound:16-31.mp3]  
+---  
+FRONT: 解消  
+BACK: (かいしょう⓪)
+[名/他动3] 解除，取消  
+[sound:16-32.mp3]  
+---  
+FRONT: 必要  
+BACK: (ひつよう⓪)
+[名/な形] 必要，必需  
+[sound:16-33.mp3]  
+---  
+FRONT: 新入  
+BACK: (しんにゅう⓪)
+[名] 新加入，新来（者）  
+[sound:16-34.mp3]  
+---  
+FRONT: 転校生  
+BACK: (てんこうせい③)
+[名] 转校生  
+[sound:16-35.mp3]  
+---  
+FRONT: 転校  
+BACK: (てんこう⓪)
+[名/自动3] 转校  
+[sound:16-36.mp3]  
+---  
+FRONT: 環境  
+BACK: (かんきょう⓪)
+[名] 环境  
+[sound:16-37.mp3]  
+---  
+FRONT: 慣れる  
+BACK: (なれる②)
+[自动2] 习惯，适应；熟练  
+[sound:16-38.mp3]  
+---  
+FRONT: 調子  
+BACK: (ちょうし⓪)
+[名] 调子，语调；状况，情况；势头，劲头  
+[sound:16-39.mp3]  
+---  
+FRONT: 悪口  
+BACK: (わるぐち／わるくち②)
+[名] 坏话，诽谤  
+[sound:16-40.mp3]  
+---  
+FRONT: (お)礼  
+BACK: (＜お＞れい⓪)
+[名] 礼，礼貌；谢意，谢礼，酬谢  
+[sound:16-41.mp3]  
+---  
+FRONT: 文句  
+BACK: (もんく①)
+[名] 意见，牢骚  
+[sound:16-42.mp3]  
+---  
+FRONT: 安全  
+BACK: (あんぜん⓪)
+[名/な形] 安全  
+[sound:16-43.mp3]  
+---  
+FRONT: 第一  
+BACK: (だいいち①)
+[名/副] 第一，首先，首要  
+[sound:16-44.mp3]  
+---  
+FRONT: ポイント⓪
+BACK: [名] 点；要点；分数；小数点，百分点 (point)  
+[sound:16-45.mp3]  
+---  
+FRONT: 出発  
+BACK: (しゅっぱつ⓪)
+[名/自动3] 出发  
+[sound:16-46.mp3]  
+---  
+FRONT: ～制  
+BACK: (～せい⓪)
+[后缀] ……制度，……规定  
+[sound:16-47.mp3]  
+---
+SUBDECK:第17课
+---
+FRONT: 動く
+BACK: (うごく②) 
+[自动1] 动，发动，活动，行动
+[sound:17-01.mp3]
+---
+FRONT: マーク
+BACK: (マーク①) 
+[名/他动3] 记号，标记，记录 (mark)
+[sound:17-02.mp3]
+---
+FRONT: 禁止
+BACK: (きんし⓪) 
+[名/他动3] 禁止
+[sound:17-03.mp3]
+---
+FRONT: 印
+BACK: (しるし⓪) 
+[名] 记号，标记；标志，象征，征兆
+[sound:17-04.mp3]
+---
+FRONT: 肺
+BACK: (はい⓪) 
+[名] 肺
+[sound:17-05.mp3]
+---
+FRONT: 癌
+BACK: (がん①) 
+[名] 癌；症结，祸根
+[sound:17-06.mp3]
+---
+FRONT: 看板
+BACK: (かんばん⓪) 
+[名] 招牌，广告牌；外观，面子
+[sound:17-07.mp3]
+---
+FRONT: 人型
+BACK: (ひとがた⓪) 
+[名] 偶人；纸人
+[sound:17-08.mp3]
+---
+FRONT: ロボット
+BACK: (ロボット①②) 
+[名] 机器人；自动装置 (robot)
+[sound:17-09.mp3]
+---
+FRONT: 科学者
+BACK: (かがくしゃ②) 
+[名] 科学家
+[sound:17-10.mp3]
+---
+FRONT: 恋愛
+BACK: (れんあい⓪) 
+[名／自动3] 恋爱
+[sound:17-11.mp3]
+---
+FRONT: 断る
+BACK: (ことわる③) 
+[他动1] 拒绝；事先说好，提前告知
+[sound:17-12.mp3]
+---
+FRONT: 生き生き
+BACK: (いきいき③②) 
+[副／自动3] 栩栩如生；生机勃勃
+[sound:17-13.mp3]
+---
+FRONT: 科学
+BACK: (かがく①) 
+[名] 科学
+[sound:17-14.mp3]
+---
+FRONT: 発展
+BACK: (はってん⓪) 
+[名／自动3] 发展
+[sound:17-15.mp3]
+---
+FRONT: 首
+BACK: (くび⓪) 
+[名] 脖子；头，脑袋；饭碗，解雇
+[sound:17-16.mp3]
+---
+FRONT: (QR)コード
+BACK: (キューアール⓪コード①) 
+[名] (二维)码 (Quick Response Code)
+[sound:17-17.mp3]
+---
+FRONT: スキャン
+BACK: (スキャン②) 
+[名／他动3] 扫描 (scan)
+[sound:17-18.mp3]
+---
+FRONT: 研究所
+BACK: (けんきゅうしょ／けんきゅうじょ⓪) 
+[名] 研究所
+[sound:17-19.mp3]
+---
+FRONT: ホームページ
+BACK: (ホームページ④) 
+[名] 主页 (homepage)
+[sound:17-20.mp3]
+---
+FRONT: アクセス
+BACK: (アクセス①) 
+[名／自动3] 访问，存取；通道，接近 (access)
+[sound:17-21.mp3]
+---
+FRONT: 嫁
+BACK: (よめ⓪) 
+[名] 儿媳妇；媳妇，妻
+[sound:17-22.mp3]
+---
+FRONT: コンピューター
+BACK: (コンピューター③) 
+[名] 电脑，计算机 (computer)
+[sound:17-23.mp3]
+---
+FRONT: びしょ濡れ
+BACK: (びしょぬれ⓪) 
+[名] 湿透，湿淋淋
+[sound:17-24.mp3]
+---
+FRONT: 雨宿り
+BACK: (あまやどり③) 
+[名／自动3] 避雨，躲雨
+[sound:17-25.mp3]
+---
+FRONT: 前回
+BACK: (ぜんかい①) 
+[名] 上次，前回
+[sound:17-26.mp3]
+---
+FRONT: 続き
+BACK: (つづき⓪) 
+[名] 续，继续，连续
+[sound:17-27.mp3]
+---
+FRONT: おしまい
+BACK: (おしまい⓪) 
+[名] 完了，结束；完蛋
+[sound:17-28.mp3]
+---
+FRONT: 誇り
+BACK: (ほこり⓪③) 
+[名] 骄傲，自豪；荣誉
+[sound:17-29.mp3]
+---
+FRONT: 接続
+BACK: (せつぞく⓪) 
+[名／自他动3] 连接，接续
+[sound:17-30.mp3]
+---
+FRONT: 空港
+BACK: (くうこう⓪) 
+[名] 机场
+[sound:17-31.mp3]
+---
+FRONT: 交通
+BACK: (こうつう⓪) 
+[名] 交通
+[sound:17-32.mp3]
+---
+FRONT: 勝つ
+BACK: (かつ①) 
+[自动1] 胜，赢；超过，克服
+[sound:17-33.mp3]
+---
+FRONT: どうも
+BACK: (どうも①) 
+[副] 怎么也（不）；似乎，好像
+[sound:17-34.mp3]
+---
+FRONT: 暫く
+BACK: (しばらく②) 
+[副] 暂时，不久，片刻；许久，好久
+[sound:17-35.mp3]
+---
+FRONT: ～満々
+BACK: (～まんまん⓪③) 
+[接尾] 满满，充满
+[sound:17-36.mp3]
+---
+FRONT: 卓球
+BACK: (たっきゅう⓪) 
+[名] 乒乓球
+[sound:17-37.mp3]
+---
+FRONT: 怒る
+BACK: (おこる②) 
+[自动1] 发怒，生气，发火
+[sound:17-38.mp3]
+---
+FRONT: ハイキング
+BACK: (ハイキング①) 
+[名] 郊游，远足 (hiking)
+[sound:17-39.mp3]
+---
+FRONT: サンプル
+BACK: (サンプル①) 
+[名] 样品，样本 (sample)
+[sound:17-40.mp3]
+---
+FRONT: イノシシ(猪)
+BACK: (イノシシ③②) 
+[名] 野猪
+[sound:17-41.mp3]
+---
+SUBDECK:第18课
+---
+FRONT: 納得
+BACK: (なっとく⓪)
+[名／他动３] 理解，领会，接受
+[sound:18-01.mp3]
+---
+FRONT: まるで
+BACK: (まるで⓪)
+[副] 好像，宛如；完全（不），全然（不）
+[sound:18-02.mp3]
+---
+FRONT: 湖
+BACK: (みずうみ③②)
+[名] 湖
+[sound:18-03.mp3]
+---
+FRONT: 台詞
+BACK: (せりふ⓪②)
+[名] 台词；说辞，套话
+[sound:18-04.mp3]
+---
+FRONT: 高速
+BACK: (こうそく⓪)
+[名] 高速
+[sound:18-05.mp3]
+---
+FRONT: 道路
+BACK: (どうろ①)
+[名] 道路，公路
+[sound:18-06.mp3]
+---
+FRONT: 渋滞
+BACK: (じゅうたい⓪)
+[名／自动３] 堵车，拥堵；停滞
+[sound:18-07.mp3]
+---
+FRONT: 詩
+BACK: (し⓪)
+[名] 诗，诗歌
+[sound:18-08.mp3]
+---
+FRONT: ヒマワリ
+BACK: 向日葵 (ヒマワリ②)
+[名] 向日葵
+[sound:18-09.mp3]
+---
+FRONT: 工事
+BACK: (こうじ①)
+[名／自动3] 工程，施工
+[sound:18-10.mp3]
+---
+FRONT: 出席
+BACK: (しゅっせき⓪)
+[名／自动3] 出席，参加
+[sound:18-11.mp3]
+---
+FRONT: 売れる
+BACK: (うれる⓪)
+[自动2] 畅销，驰名，走红
+[sound:18-12.mp3]
+---
+FRONT: そのため
+BACK: (そのため⓪)
+[连] 为此，因此
+[sound:18-13.mp3]
+---
+FRONT: 島国
+BACK: (しまぐに②)
+[名] 岛国
+[sound:18-14.mp3]
+---
+FRONT: 本州
+BACK: (ほんしゅう①)
+[专] 本州
+[sound:18-15.mp3]
+---
+FRONT: 四国
+BACK: (しこく②①)
+[专] 四国
+[sound:18-16.mp3]
+---
+FRONT: 島
+BACK: (しま②)
+[名] 岛，岛屿
+[sound:18-17.mp3]
+---
+FRONT: ラベンダー
+BACK: (ラベンダー②)
+[名] 薰衣草 (lavender)
+[sound:18-18.mp3]
+---
+FRONT: 満開
+BACK: (まんかい⓪)
+[名／自动3] 盛开，满开
+[sound:18-19.mp3]
+---
+FRONT: そよ風
+BACK: (そよかぜ②)
+[名] 微风
+[sound:18-20.mp3]
+---
+FRONT: 共に
+BACK: (ともに⓪)
+[副] 一起，全都，随着，同时
+[sound:18-21.mp3]
+---
+FRONT: ゆらゆら
+BACK: (ゆらゆら①)
+[副／自动3] 晃动，摇荡
+[sound:18-22.mp3]
+---
+FRONT: 摇れる
+BACK: (ゆれる⓪)
+[自动2] 摇动，摇晃，摇摆
+[sound:18-23.mp3]
+---
+FRONT: 紫(色)
+BACK: (むらさき②＜いろ⓪＞)
+[名] 紫色
+[sound:18-24.mp3]
+---
+FRONT: 波
+BACK: (なみ②)
+[名] 波，浪，波涛；浪潮
+[sound:18-25.mp3]
+---
+FRONT: 打つ
+BACK: (うつ①)
+[他动1] 打，击，拍；扎入；打动
+[sound:18-26.mp3]
+---
+FRONT: 香り
+BACK: (かおり⓪)
+[名] 香气，芳香
+[sound:18-27.mp3]
+---
+FRONT: 下がる
+BACK: (さがる②)
+[自动1] 下降，降低；退下
+[sound:18-28.mp3]
+---
+FRONT: 天国
+BACK: (てんごく①)
+[名] 天堂，天国；理想世界
+[sound:18-29.mp3]
+---
+FRONT: スキー場
+BACK: (スキーじょう⓪)
+[名] 滑雪场 (ski～)
+[sound:18-30.mp3]
+---
+FRONT: (お)釣り
+BACK: (＜お＞つり⓪)
+[名] 钓鱼；零钱
+[sound:18-31.mp3]
+---
+FRONT: (お)勧め
+BACK: (＜お＞すすめ⓪)
+[名] 劝诱，劝告；推荐
+[sound:18-32.mp3]
+---
+FRONT: 釣る
+BACK: (つる⓪)
+[他动1] 钓鱼；诱骗，引诱
+[sound:18-33.mp3]
+---
+FRONT: 鯨
+BACK: (クジラ⓪)
+[名] 鲸鱼
+[sound:18-34.mp3]
+---
+FRONT: 海辺
+BACK: (うみべ⓪③)
+[名] 海边，海滨
+[sound:18-35.mp3]
+---
+FRONT: 夕焼け
+BACK: (ゆうやけ⓪)
+[名] 晚霞，火烧云
+[sound:18-36.mp3]
+---
+FRONT: 豊か
+BACK: (ゆたか①)
+[な形] 丰富，富裕，丰满
+[sound:18-37.mp3]
+---
+FRONT: 満喫
+BACK: (まんきつ⓪)
+[名／他动3] 吃足，饱尝；领略
+[sound:18-38.mp3]
+---
+FRONT: 味
+BACK: (あじ⓪)
+[名] 味道，滋味；趣味，妙处
+[sound:18-39.mp3]
+---
+FRONT: 匂い
+BACK: (におい②)
+[名] 气味；气息
+[sound:18-40.mp3]
+---
+FRONT: 自由
+BACK: (じゆう②)
+[名／な形] 自由，自如
+[sound:18-41.mp3]
+---
+FRONT: ブランコ
+BACK: (ブランコ②①)
+[名] 秋千 (balance（葡）)
+[sound:18-42.mp3]
+---
+FRONT: 種類
+BACK: (しゅるい①)
+[名] 种类
+[sound:18-43.mp3]
+---
+FRONT: 臭い
+BACK: (くさい②)
+[い形] 臭，难闻
+[sound:18-44.mp3]
+---
+SUBDECK:第18课后第二单元小测
+---
+FRONT: 辺り
+BACK: (あたり①)
+[名] 周围，附近；大约，差不多
+[sound:test-02-01.mp3]
+---
+FRONT: 一位
+BACK: (いちい②)
+[名] 第一，首位
+[sound:test-02-02.mp3]
+---
+FRONT: 修学旅行
+BACK: (しゅうがくりょこう⑤)
+[名] 修学旅行
+[sound:test-02-03.mp3]
+---
+FRONT: 定年
+BACK: (ていねん⓪)
+[名] 退休年龄
+[sound:test-02-04.mp3]
+---
+FRONT: 退職
+BACK: (たいしょく⓪)
+[名／自动３] 退职，退休，离休
+[sound:test-02-05.mp3]
+---
+FRONT: 田舍
+BACK: (いなか⓪)
+[名] 乡下，农村，田园；故乡
+[sound:test-02-06.mp3]
+---
+FRONT: のんびり
+BACK: (のんびり③)
+[副／自动３] 悠闲自在，悠然自得
+[sound:test-02-07.mp3]
+---
+FRONT: 負ける
+BACK: (まける⓪)
+[自动２] 输，比不上；敌不过，屈服；降价
+[sound:test-02-08.mp3]
+---
+FRONT: 靴下
+BACK: (くつした②④)
+[名] 袜子
+[sound:test-02-09.mp3]
+---
+FRONT: ハンカチ
+BACK: (ハンカチ③⓪)
+[名] 手绢，手帕 (handkerchief)
+[sound:test-02-10.mp3]
+---
+FRONT: 経営
+BACK: (けいえい⓪)
+[名／他动３] 经营
+[sound:test-02-11.mp3]
+---
+FRONT: 親友
+BACK: (しんゆう⓪)
+[名] 挚友，死党，亲密的朋友
+[sound:test-02-12.mp3]
+---
+FRONT: 貿易
+BACK: (ぼうえき⓪)
+[名／自动３] 贸易，对外贸易
+[sound:test-02-13.mp3]
+---
+FRONT: 家庭
+BACK: (かてい⓪)
+[名] 家庭
+[sound:test-02-14.mp3]
+---
+FRONT: 起業
+BACK: (きぎょう⓪)
+[名／自他动３] 创业
+[sound:test-02-15.mp3]
+---
+FRONT: 最初
+BACK: (さいしょ⓪)
+[名] 最先，最初，开头
+[sound:test-02-16.mp3]
+---
+FRONT: チャット
+BACK: (チャット⓪)
+[名／自动３] 网上聊天，网聊 (chat)
+[sound:test-02-17.mp3]
+---
+FRONT: 翻訳
+BACK: (ほんやく⓪)
+[名／他动３] 翻译，笔译
+[sound:test-02-18.mp3]
+---
+FRONT: 外国語
+BACK: (がいこくご⓪)
+[名] 外语
+[sound:test-02-19.mp3]
+---
+FRONT: 場
+BACK: (ば⓪)
+[名] 场地，场所；场面；机会
+[sound:test-02-20.mp3]
+---
+FRONT: 帰り
+BACK: (かえり③)
+[名] 回来，回去，归
+[sound:test-02-21.mp3]
+---
+FRONT: 利用
+BACK: (りよう⓪)
+[名／他动３] 利用
+[sound:test-02-22.mp3]
+---
+FRONT: 優先席
+BACK: (ゆうせんせき③)
+[名] 身体不便者优先座席
+[sound:test-02-23.mp3]
+---
+FRONT: 不自由
+BACK: (ふじゆう①②③)
+[名／な形／自动３] 不好使，有残疾；不方便，不自由
+[sound:test-02-24.mp3]
+---
+FRONT: 年配
+BACK: (ねんぱい⓪)
+[名] 年纪大，老年，中年
+[sound:test-02-25.mp3]
+---
+FRONT: 空ける
+BACK: (あける⓪)
+[他动２] 空出，腾出；不在（家）
+[sound:test-02-26.mp3]
+---
+FRONT: 期末
+BACK: (きまつ⓪)
+[名] 期末
+[sound:test-02-27.mp3]
+---
+FRONT: 緊張
+BACK: (きんちょう⓪)
+[名／自动３] 紧张
+[sound:test-02-28.mp3]
+---
+FRONT: 中間
+BACK: (ちゅうかん⓪)
+[名] 中间；中途，中期
+[sound:test-02-29.mp3]
+---
+FRONT: のち
+BACK: 後 (のち②⓪)
+[名] 后，之后，以后；将来，后世
+[sound:test-02-30.mp3]
+---
+FRONT: こいつ
+BACK: (こいつ⓪)
+[代] 这个家伙；这个东西
+[sound:test-02-31.mp3]
+---
+FRONT: そいつ
+BACK: (そいつ⓪)
+[代] 那个家伙；那个东西
+[sound:test-02-32.mp3]
+---
+FRONT: あいつ
+BACK: (あいつ⓪)
+[代] 那个家伙，那小子；那个东西
+[sound:test-02-33.mp3]
+---
+FRONT: どいつ
+BACK: (どいつ①)
+[疑] 哪个家伙；哪个东西
+[sound:test-02-34.mp3]
+---
+FRONT: いよいよ
+BACK: (いよいよ②)
+[副] 更加，愈发；终于，到底
+[sound:test-02-35.mp3]
+---
+FRONT: 気になる
+BACK: (き⓪になる①)
+[词组] 担心，挂念；在意，有好感
+[sound:test-02-36.mp3]
+---
+FRONT: すると
+BACK: (すると⓪)
+[连] 此时，紧接着；于是，立即
+[sound:test-02-37.mp3]
+---
+FRONT: 不合格
+BACK: (ふごうかく②)
+[名] 不合格
+[sound:test-02-38.mp3]
+---
+FRONT: かなり
+BACK: (かなり①)
+[副／な形] 颇，颇为，相当
+[sound:test-02-39.mp3]
+---
+FRONT: 七夕
+BACK: (たなばた⓪)
+[专] 七夕，乞巧节
+[sound:test-02-40.mp3]
+---
+FRONT: 引っ越し
+BACK: (ひっこし⓪)
+[名 / 自动 3] 搬家，迁居，搬迁
+[sound:test-02-41.mp3]
+---
+FRONT: なので
+BACK: (なので①)
+[连] 因为，因此
+[sound:test-02-42.mp3]
+---
+FRONT: 体育
+BACK: (たいいく①)
+[名] 体育
+[sound:test-02-43.mp3]
+---
+FRONT: 不思議
+BACK: (ふしぎ⓪)
+[名 / な形] 奇怪，奇异；难以想象，不可思议
+[sound:test-02-44.mp3]
+---
+SUBDECK:第19课
+---
+FRONT: 飾る
+BACK: (かざる⓪)
+[他动1] 装饰，装潢；修饰
+[sound:19-01.mp3]
+---
+FRONT: 閉まる
+BACK: (しまる②)
+[自动1] 闭，关闭
+[sound:19-02.mp3]
+---
+FRONT: カレンダー
+BACK: (カレンダー②)
+[名] 日历，挂历 (calendar)
+[sound:19-03.mp3]
+---
+FRONT: きちんと
+BACK: (きちんと②)
+[副] 整齐，干净；恰当，准确
+[sound:19-04.mp3]
+---
+FRONT: 並べる
+BACK: (ならべる⓪)
+[他动2] 排列，摆列；列举；比较
+[sound:19-05.mp3]
+---
+FRONT: 建つ
+BACK: (たつ①)
+[自动1] 建成，盖成
+[sound:19-06.mp3]
+---
+FRONT: ポスター
+BACK: (ポスター①)
+[名] 海报，宣传画 (poster)
+[sound:19-07.mp3]
+---
+FRONT: 壊す
+BACK: (こわす②)
+[他动1] 弄坏，毁坏，损害，破坏
+[sound:19-08.mp3]
+---
+FRONT: 倒す
+BACK: (たおす②)
+[他动1] 弄倒，推倒，打倒
+[sound:19-09.mp3]
+---
+FRONT: 無くなる
+BACK: (なくなる⓪)
+[自动1] 丢失，遗失，消失
+[sound:19-10.mp3]
+---
+FRONT: 冷える
+BACK: (ひえる②)
+[自动2] 凉，冷；变冷淡
+[sound:19-11.mp3]
+---
+FRONT: 冷やす
+BACK: (ひやす②)
+[他动1] 使……变凉；使……冷静
+[sound:19-12.mp3]
+---
+FRONT: 割れる
+BACK: (われる⓪)
+[自动2] 裂，碎，破裂
+[sound:19-13.mp3]
+---
+FRONT: 割る
+BACK: (わる⓪)
+[他动1] 切，割；打坏，弄碎
+[sound:19-14.mp3]
+---
+FRONT: 画面
+BACK: (がめん①⓪)
+[名] 画面，屏幕，镜头
+[sound:19-15.mp3]
+---
+FRONT: 修理
+BACK: (しゅうり①)
+[名/他动3] 修理，修缮
+[sound:19-16.mp3]
+---
+FRONT: 絵の具
+BACK: (えのぐ⓪)
+[名] 颜料
+[sound:19-17.mp3]
+---
+FRONT: 塗る
+BACK: (ぬる⓪)
+[他动1] 涂，擦，刷，抹
+[sound:19-18.mp3]
+---
+FRONT: 煮る
+BACK: (にる⓪)
+[他动2] 煮，炖，熬
+[sound:19-19.mp3]
+---
+FRONT: ハサミ
+BACK: (ハサミ③②)
+[名] 剪刀，剪子
+[sound:19-20.mp3]
+---
+FRONT: 亡くなる
+BACK: (なくなる⓪)
+[自动1] 去世，逝世
+[sound:19-21.mp3]
+---
+FRONT: 記憶
+BACK: (きおく⓪)
+[名/他动3] 记忆
+[sound:19-22.mp3]
+---
+FRONT: 残す
+BACK: (のこす②)
+[他动1] 留下，存留
+[sound:19-23.mp3]
+---
+FRONT: 間違う
+BACK: (まちがう③)
+[自他动1] 弄错，搞错；错
+[sound:19-24.mp3]
+---
+FRONT: 平仮名
+BACK: (ひらがな③⓪④)
+[名] 平假名
+[sound:19-25.mp3]
+---
+FRONT: 片仮名
+BACK: (かたかな③)
+[名] 片假名
+[sound:19-26.mp3]
+---
+FRONT: 点
+BACK: (てん⓪)
+[名] 点，标点；分数；[量]表示件数
+[sound:19-27.mp3]
+---
+FRONT: 油断大敵
+BACK: (ゆだん - たいてき⓪-⓪)
+[词组] 切勿粗心大意
+[sound:19-28.mp3]
+---
+FRONT: こういう
+BACK: (こういう⓪)
+[连体] 这种，这样
+[sound:19-29.mp3]
+---
+FRONT: そういう
+BACK: (そういう⓪)
+[连体] 那样，那种
+[sound:19-30.mp3]
+---
+FRONT: ああいう
+BACK: (ああいう⓪)
+[连体] 那样，那种
+[sound:19-31.mp3]
+---
+FRONT: どういう
+BACK: (どういう①)
+[连体] 什么样的，怎样的
+[sound:19-32.mp3]
+---
+FRONT: 油断
+BACK: (ゆだん⓪)
+[名/自动3] 麻痹，疏忽大意
+[sound:19-33.mp3]
+---
+FRONT: 文
+BACK: (ぶん①)
+[名] 文，文章；句，句子
+[sound:19-34.mp3]
+---
+FRONT: 女心
+BACK: (おんなごころ④)
+[名] 女人心，女性柔肠
+[sound:19-35.mp3]
+---
+FRONT: 役
+BACK: (やく②)
+[名] 任务，职务；角色
+[sound:19-36.mp3]
+---
+FRONT: 役立つ
+BACK: (やくだつ③)
+[自动1] 有益，有用，起作用
+[sound:19-37.mp3]
+---
+FRONT: 名刺
+BACK: (めいし⓪)
+[名] 名片
+[sound:19-38.mp3]
+---
+FRONT: 袋
+BACK: (ふくろ③)
+[名] 袋，口袋
+[sound:19-39.mp3]
+---
+FRONT: 立ち入り
+BACK: (たちいり⓪)
+[名] 入内，进入
+[sound:19-40.mp3]
+---
+FRONT: 眺め
+BACK: (ながめ③)
+[名] 眺望；景观，景色
+[sound:19-41.mp3]
+---
+FRONT: 瓶
+BACK: (びん①)
+[名] 瓶子
+[sound:19-42.mp3]
+---
+FRONT: 蓋
+BACK: (ふた⓪)
+[名] 盖儿，盖子
+[sound:19-43.mp3]
+---
+SUBDECK:第20课
+---
+FRONT: 到着
+BACK: (とうちゃく⓪)
+[名/自动3] 到，到达，抵达
+[sound:20-01.mp3]
+---
+FRONT: カナダ
+BACK: (カナダ①)
+[专] 加拿大 (Canada)
+[sound:20-02.mp3]
+---
+FRONT: 滞在
+BACK: (たいざい⓪)
+[名/自动3] 逗留，停留，待
+[sound:20-03.mp3]
+---
+FRONT: 退屈
+BACK: (たいくつ⓪)
+[名/な形/自动3] 无聊，闷，厌倦
+[sound:20-04.mp3]
+---
+FRONT: 人生
+BACK: (じんせい①)
+[名] 人生
+[sound:20-05.mp3]
+---
+FRONT: 最後
+BACK: (さいご①)
+[名] 最后
+[sound:20-06.mp3]
+---
+FRONT: 和菓子
+BACK: (わがし②)
+[名] 日本（式）点心
+[sound:20-07.mp3]
+---
+FRONT: 開く
+BACK: (ひらく②)
+[自他动1] 开，打开；开张；召开
+[sound:20-08.mp3]
+---
+FRONT: 近所
+BACK: (きんじょ①)
+[名] 近处，附近；近邻，邻居
+[sound:20-09.mp3]
+---
+FRONT: 離れる
+BACK: (はなれる③)
+[自动2] 离，分离；离开；相距，相隔
+[sound:20-10.mp3]
+---
+FRONT: わざわざ
+BACK: (わざわざ①)
+[副] 特地，特意
+[sound:20-11.mp3]
+---
+FRONT: 売れ残る
+BACK: (うれのこる④)
+[自动1] 卖剩下
+[sound:20-12.mp3]
+---
+FRONT: 持ち帰る
+BACK: (もちかえる③⓪)
+[他动1] 拿回，带回
+[sound:20-13.mp3]
+---
+FRONT: 虫歯
+BACK: (むしば⓪)
+[名] 龋齿，蛀牙
+[sound:20-14.mp3]
+---
+FRONT: なぜ
+BACK: (なぜ①) (何故)
+[疑] 为何，为什么，何故
+[sound:20-15.mp3]
+---
+FRONT: なぜか (何故か)
+BACK: (なぜか①)
+[副] 不知为何，不由得
+[sound:20-16.mp3]
+---
+FRONT: 残る
+BACK: (のこる②)
+[自动1] 留，留下，剩下；遗留
+[sound:20-17.mp3]
+---
+FRONT: ラッキー
+BACK: (ラッキー①)
+[名/な形] 幸运，走运 (lucky)
+[sound:20-18.mp3]
+---
+FRONT: 開く
+BACK: (あく⓪)
+[自动1] 开，开着；开张
+[sound:20-19.mp3]
+---
+FRONT: カーテン
+BACK: (カーテン①)
+[名] 幕；窗帘，帘子 (curtain)
+[sound:20-20.mp3]
+---
+FRONT: 封筒
+BACK: (ふうとう⓪)
+[名] 信封，封皮
+[sound:20-21.mp3]
+---
+FRONT: ファイル
+BACK: (ファイル①)
+[名] 文件，文档；文件夹 (file)
+[sound:20-22.mp3]
+---
+FRONT: わざと
+BACK: (わざと①)
+[副] 存心，故意
+[sound:20-23.mp3]
+---
+FRONT: (お)見舞い
+BACK: (＜お＞みまい⓪)
+[名/な形] 探望，看望，慰问
+[sound:20-24.mp3]
+---
+FRONT: 奈良
+BACK: (なら①)
+[专] 奈良
+[sound:20-25.mp3]
+---
+FRONT: 白居易
+BACK: (はくきょい③)
+[专] 白居易
+[sound:20-26.mp3]
+---
+FRONT: 美恵子
+BACK: (みえこ①)
+[sound:20-27.mp3]
+---
+SUBDECK:第21课
+---
+FRONT: 二度と
+BACK: (にどと②)
+[副] 再也（不）
+[sound:21-01.mp3]
+---
+FRONT: サイト
+BACK: (サイト⓪①)
+[名] 网站 (site)
+[sound:21-02.mp3]
+---
+FRONT: 登録
+BACK: (とうろく⓪)
+[名/他动3] 登录，登记，注册
+[sound:21-03.mp3]
+---
+FRONT: 閲覧
+BACK: (えつらん⓪)
+[名/他动3] 阅览
+[sound:21-04.mp3]
+---
+FRONT: 新年
+BACK: (しんねん①)
+[名] 新年
+[sound:21-05.mp3]
+---
+FRONT: 明ける
+BACK: (あける⓪)
+[自动2] 天亮；过年；期满
+[sound:21-06.mp3]
+---
+FRONT: おみくじ
+BACK: (おみくじ⓪)
+[名] 签，神签
+[sound:21-07.mp3]
+---
+FRONT: 小吉
+BACK: (しょうきち⓪)
+[名] 小吉
+[sound:21-08.mp3]
+---
+FRONT: 出会い
+BACK: (であい⓪)
+[名] 相遇，遇见，相逢
+[sound:21-09.mp3]
+---
+FRONT: 吉
+BACK: (きち①②)
+[名] 吉
+[sound:21-10.mp3]
+---
+FRONT: 大吉
+BACK: (だいきち⓪)
+[名] 大吉
+[sound:21-11.mp3]
+---
+FRONT: 末吉
+BACK: (すえきち⓪)
+[名] 末吉 (指后期才开运)
+[sound:21-12.mp3]
+---
+FRONT: 末
+BACK: (すえ⓪)
+[名] 末，末尾；最小的孩子
+[sound:21-13.mp3]
+---
+FRONT: 共通
+BACK: (きょうつう⓪)
+[名/な形/自动3] 共通，共同
+[sound:21-14.mp3]
+---
+FRONT: 順
+BACK: (じゅん⓪)
+[名] 顺序，次序
+[sound:21-15.mp3]
+---
+FRONT: 神社
+BACK: (じんじゃ①)
+[名] 神社
+[sound:21-16.mp3]
+---
+FRONT: 好奇心
+BACK: (こうきしん③)
+[名] 好奇心
+[sound:21-17.mp3]
+---
+FRONT: 出版
+BACK: (しゅっぱん⓪)
+[名/他动3] 出版
+[sound:21-18.mp3]
+---
+FRONT: 叶う
+BACK: (かなう②)
+[自动1] 实现，如愿以偿
+[sound:21-19.mp3]
+---
+FRONT: 同情
+BACK: (どうじょう⓪)
+[名/自动3] 同情
+[sound:21-20.mp3]
+---
+FRONT: 打ち明ける
+BACK: (うちあける④⓪)
+[他动2] 倾诉，吐露，坦诚说出
+[sound:21-21.mp3]
+---
+FRONT: 要る
+BACK: (いる⓪)
+[自动1] 要，需要
+[sound:21-22.mp3]
+---
+FRONT: 頂戴
+BACK: (ちょうだい⓪③)
+[名/他动3] 请给（我）；收到，得到
+[sound:21-23.mp3]
+---
+FRONT: 様々
+BACK: (さまざま②③)
+[な形] 种种，各种各样
+[sound:21-24.mp3]
+---
+FRONT: 値段
+BACK: (ねだん⓪)
+[名] 价格，价钱
+[sound:21-25.mp3]
+---
+FRONT: 込む/混む
+BACK: (こむ①)
+[自动1] 混杂，拥挤；精巧，费功夫
+[sound:21-26.mp3]
+---
+FRONT: 社会人
+BACK: (しゃかいじん②)
+[名] 社会人士，社会成员
+[sound:21-27.mp3]
+---
+FRONT: 夜
+BACK: (よ①)
+[名] 夜，夜里，深夜
+[sound:21-28.mp3]
+---
+FRONT: 年・歳
+BACK: (とし②)
+[名] 年，岁；光阴，年龄
+[sound:21-29.mp3]
+---
+FRONT: 梅雨
+BACK: (つゆ⓪)
+[名] 梅雨；梅雨期
+[sound:21-30.mp3]
+---
+FRONT: 没頭
+BACK: (ぼっとう⓪)
+[名/自动3] 埋头，专心致志
+[sound:21-31.mp3]
+---
+FRONT: 運
+BACK: (うん①)
+[名] 运气，幸运
+[sound:21-32.mp3]
+---
+FRONT: 飾り物
+BACK: (かざりもの⓪)
+[名] 装饰品，摆设
+[sound:21-33.mp3]
+---
+FRONT: アップ
+BACK: (アップ①)
+[名/自他动3] 提高，上升，完成 (up)
+[sound:21-34.mp3]
+---
+FRONT: 希望
+BACK: (きぼう⓪)
+[名/他动3] 希望；期待，要求
+[sound:21-35.mp3]
+---
+FRONT: 重要
+BACK: (じゅうよう⓪)
+[名/な形] 重要，要紧
+[sound:21-36.mp3]
+---
+FRONT: 監督
+BACK: (かんとく⓪)
+[名/他动3] 监督，导演，教练
+[sound:21-37.mp3]
+---
+FRONT: 選手
+BACK: (せんしゅ①)
+[名] 选手
+[sound:21-38.mp3]
+---
+FRONT: 大体
+BACK: (だいたい)
+[副] ⓪大致，大概；本来，总之；[名] ③概略；大体
+[sound:21-39.mp3]
+---
+FRONT: 早起き
+BACK: (はやおき②)
+[名/自动3] 早起
+[sound:21-40.mp3]
+---
+FRONT: 更に
+BACK: (さらに①)
+[副] 更，更加；再，还
+[sound:21-41.mp3]
+---
+FRONT: 罰金
+BACK: (ばっきん⓪)
+[名] 罚款，赔偿
+[sound:21-42.mp3]
+---
+FRONT: マフラー
+BACK: (マフラー①)
+[名] 围巾 (muffler)
+[sound:21-43.mp3]
+---
+FRONT: クリーニング
+BACK: (クリーニング②④)
+[名] 洗衣，洗净；干洗 (cleaning)
+[sound:21-44.mp3]
+---
+FRONT: 静香
+BACK: （しずか①）
+[專] 靜香
+[sound:21-45.mp3]
+---
+FRONT: 夜明け
+BACK: (よあけ③)
+黎明，拂曉
+[sound:21-46.mp3]
+---
+SUBDECK:第22课
+---
+FRONT: ～先
+BACK: (～さき⓪)
+[后缀] 去处，目的地
+[sound:22-01.mp3]
+---
+FRONT: 店内
+BACK: (てんない①)
+[名] 店内，店里
+[sound:22-02.mp3]
+---
+FRONT: 召し上がる
+BACK: (めしあがる⓪④)
+[他动1] 吃，喝 (敬语)
+[sound:22-03.mp3]
+---
+FRONT: 欠席
+BACK: (けっせき⓪)
+[名／自动3] 缺席，缺课
+[sound:22-04.mp3]
+---
+FRONT: 購入
+BACK: (こうにゅう⓪)
+[名／他动3] 购入，购买，购物
+[sound:22-05.mp3]
+---
+FRONT: ～行き
+BACK: (～ゆき⓪)
+[后缀] 开往～
+[sound:22-06.mp3]
+---
+FRONT: ～発
+BACK: (～はつ)
+[后缀] 发，开出，出发；发出
+[sound:22-07.mp3]
+---
+FRONT: 宛先
+BACK: (あてさき⓪)
+[名] 收信人的姓名、地址
+[sound:22-08.mp3]
+---
+FRONT: 行き
+BACK: (いき⓪)
+[名] 去，去程
+[sound:22-09.mp3]
+---
+FRONT: ある
+BACK: (或る)①
+[连体] 某，有
+[sound:22-10.mp3]
+---
+FRONT: トースト
+BACK: (トースト⓪①)
+[名] 烤面包，吐司 (toast)
+[sound:22-11.mp3]
+---
+FRONT: 麦
+BACK: (むぎ①)
+[名] 麦，麦子
+[sound:22-12.mp3]
+---
+FRONT: 嗅ぐ
+BACK: (かぐ⓪)
+[他动1] 闻，嗅；嗅出，探查
+[sound:22-13.mp3]
+---
+FRONT: しかも
+BACK: (しかも②)
+[连] 而且，并且，进而
+[sound:22-14.mp3]
+---
+FRONT: オーストラリア
+BACK: (オーストラリア⑤)
+[专] 澳大利亚 (Australia)
+[sound:22-15.mp3]
+---
+FRONT: 干し
+BACK: (ほし)
+[名] 干，晒干
+[sound:22-16.mp3]
+---
+FRONT: ブドウ
+BACK: (ブドウ⓪)
+[名] 葡萄
+[sound:22-17.mp3]
+---
+FRONT: 宝石
+BACK: (ほうせき⓪)
+[名] 宝石
+[sound:22-18.mp3]
+---
+FRONT: まじめ
+BACK: (まじめ⓪)
+[名／な形] 认真，诚实，正经
+[sound:22-19.mp3]
+---
+FRONT: 抹茶
+BACK: (まっちゃ⓪)
+[名] 抹茶
+[sound:22-20.mp3]
+---
+FRONT: 小豆
+BACK: (あずき③⓪)
+[名] 红小豆，赤豆
+[sound:22-21.mp3]
+---
+FRONT: ～感
+BACK: (～かん)
+[后缀] ……感，感觉
+[sound:22-22.mp3]
+---
+FRONT: 試す
+BACK: (ためす②)
+[他动1] 试，尝试，试验
+[sound:22-23.mp3]
+---
+FRONT: 試し
+BACK: (ためし③)
+[名] 试，尝试，试验
+[sound:22-24.mp3]
+---
+FRONT: お辞儀
+BACK: (おじぎ⓪)
+[名] 行礼，敬礼，鞠躬
+[sound:22-25.mp3]
+---
+FRONT: 約
+BACK: (やく①)
+[名] 约定；[副] 约，大约
+[sound:22-26.mp3]
+---
+FRONT: きらきら
+BACK: (きらきら①)
+[副／自动3] 闪耀，闪烁，耀眼
+[sound:22-27.mp3]
+---
+FRONT: 出来事
+BACK: (できごと②)
+[名] 事情，事件
+[sound:22-28.mp3]
+---
+FRONT: 運命
+BACK: (うんめい①)
+[名] 命运
+[sound:22-29.mp3]
+---
+FRONT: 納豆
+BACK: (なっとう③)
+[名] 纳豆
+[sound:22-30.mp3]
+---
+FRONT: 大豆
+BACK: (だいず⓪)
+[名] 大豆，黄豆
+[sound:22-31.mp3]
+---
+FRONT: 米
+BACK: (こめ②)
+[名] 米，大米
+[sound:22-32.mp3]
+---
+FRONT: メンバー
+BACK: (メンバー①)
+[名] 成员，分子 (member)
+[sound:22-33.mp3]
+---
+FRONT: 初級
+BACK: (しょきゅう⓪)
+[名] 初级
+[sound:22-34.mp3]
+---
+FRONT: 中級
+BACK: (ちゅうきゅう⓪)
+[名] 中级
+[sound:22-35.mp3]
+---
+FRONT: 上級
+BACK: (じょうきゅう⓪)
+[名] 上一级，高一级，高级
+[sound:22-36.mp3]
+---
+FRONT: 優柔不断
+BACK: (ゆうじゅうふだん⓪)
+[名／な形] 优柔寡断
+[sound:22-37.mp3]
+---
+FRONT: 体験
+BACK: (たいけん⓪)
+[名／他动3] 体验，亲身经验
+[sound:22-38.mp3]
+---
+SUBDECK:第23课
+---
+FRONT: 命
+BACK: (いのち①)
+[名] 命，生命；最宝贵的东西
+[sound:23-01.mp3]
+---
+FRONT: 道のり
+BACK: (みちのり⓪)
+[名] 路程，距离
+[sound:23-02.mp3]
+---
+FRONT: 太陽
+BACK: (たいよう①)
+[名] 太阳
+[sound:23-03.mp3]
+---
+FRONT: 輝く
+BACK: (かがやく③)
+[自动1] 照耀，闪耀；洋溢；荣耀
+[sound:23-04.mp3]
+---
+FRONT: 一周
+BACK: (いっしゅう⓪)
+[名/自动3] 一周，绕一圈，周游一周
+[sound:23-05.mp3]
+---
+FRONT: 説明書
+BACK: (せつめいしょ⓪⑤)
+[名] 说明书
+[sound:23-06.mp3]
+---
+FRONT: 無事
+BACK: (ぶじ⓪)
+[名/な形] 无事，平安，健康，圆满
+[sound:23-07.mp3]
+---
+FRONT: 帰国
+BACK: (きこく⓪)
+[名/自动3] 回国
+[sound:23-08.mp3]
+---
+FRONT: アドバイス
+BACK: (アドバイス①③)
+[名/他动3] 忠告，劝告 (advice)
+[sound:23-09.mp3]
+---
+FRONT: 願う
+BACK: (ねがう②)
+[他动1] 请求；盼望，许愿
+[sound:23-10.mp3]
+---
+FRONT: 返信
+BACK: (へんしん⓪)
+[名/自动3] 回信，回电
+[sound:23-11.mp3]
+---
+FRONT: 帰り道
+BACK: (かえりみち③)
+[名] 归途，归路
+[sound:23-12.mp3]
+---
+FRONT: 停電
+BACK: (ていてん⓪)
+[名/自动3] 停电
+[sound:23-13.mp3]
+---
+FRONT: 真っ暗
+BACK: (まっくら③)
+[名/な形] 黑暗，漆黑
+[sound:23-14.mp3]
+---
+FRONT: ～目に遭う
+BACK: (～め①にあう①)
+[词组] 遭遇……
+[sound:23-15.mp3]
+---
+FRONT: 殺す
+BACK: (ころす⓪)
+[他动1] 杀死，致死；抑制，扼杀
+[sound:23-16.mp3]
+---
+FRONT: 脅かす
+BACK: (おびやかす④)
+[他动1] 威胁，威逼，吓唬；危及
+[sound:23-17.mp3]
+---
+FRONT: 殴る
+BACK: (なぐる②)
+[他动1] 打，揍，殴打
+[sound:23-18.mp3]
+---
+FRONT: 狙う
+BACK: (ねらう⓪)
+[他动1] 瞄准，对准；把……作为目标
+[sound:23-19.mp3]
+---
+FRONT: パンチ
+BACK: (パンチ①)
+[名/他动3] 出拳，攻击，有力 (punch)
+[sound:23-20.mp3]
+---
+FRONT: 緊急
+BACK: (きんきゅう⓪)
+[名/な形] 紧急，急迫
+[sound:23-21.mp3]
+---
+FRONT: 設定
+BACK: (せってい⓪)
+[名/他动3] 设定，设立
+[sound:23-22.mp3]
+---
+FRONT: いざ①となったら①
+BACK: 一旦有情况；一旦遇到急事……
+[sound:23-23.mp3]
+---
+FRONT: 間違い
+BACK: (まちがい③)
+[名] 错，错误，差错
+[sound:23-24.mp3]
+---
+FRONT: 犯罪
+BACK: (はんざい⓪)
+[名] 犯罪
+[sound:23-25.mp3]
+---
+FRONT: 110番
+BACK: (ひゃくとおばん③)
+[名] 110 (报警电话)
+[sound:23-26.mp3]
+---
+FRONT: 通報
+BACK: (つうほう⓪)
+[名／他动3] 通报，通知；报警
+[sound:23-27.mp3]
+---
+FRONT: 捕まえる
+BACK: (つかまえる⓪)
+[他动2] 抓住，捉住；掌握
+[sound:23-28.mp3]
+---
+FRONT: 捕まる
+BACK: (つかまる⓪)
+[自动1] 被抓住，被捉住；揪住
+[sound:23-29.mp3]
+---
+FRONT: 犯人
+BACK: (はんにん①)
+[名] 犯人
+[sound:23-30.mp3]
+---
+FRONT: 満点
+BACK: (まんてん③)
+[名] 满分；完美无缺，好到家
+[sound:23-31.mp3]
+---
+FRONT: 遠慮
+BACK: (えんりょ⓪)
+[名／自他动3] 客气；婉辞
+[sound:23-32.mp3]
+---
+FRONT: キャンセル
+BACK: (キャンセル①)
+[名／他动3] 取消；解约 (cancel)
+[sound:23-33.mp3]
+---
+FRONT: 上がる
+BACK: (あがる⓪)
+[自动1] 上，升，抬；长进；完，尽 (雨停、工作完成等)
+[sound:23-34.mp3]
+---
+FRONT: 通話
+BACK: (つうわ⓪)
+[名／自动3] 通话
+[sound:23-35.mp3]
+---
+SUBDECK:第24课
+---
+FRONT: 暗証（番号）
+BACK: (あんしょう⓪／あんしょうばんごう⑤)
+[名] 密码
+[sound:24-01.mp3]
+---
+FRONT: 頃
+BACK: (ころ①)
+[名] 时候，时期，时分
+[sound:24-02.mp3]
+---
+FRONT: わがまま
+BACK: (わがまま③④)
+[名/な形] 任性，放肆
+[sound:24-03.mp3]
+---
+FRONT: 朝晩
+BACK: (あさばん①)
+[名] 早晚，日夜
+[sound:24-04.mp3]
+---
+FRONT: 退院
+BACK: (たいいん⓪)
+[名/自动3] 出院
+[sound:24-05.mp3]
+---
+FRONT: 骨
+BACK: (ほね②)
+[名] 骨头；骨架；骨干
+[sound:24-06.mp3]
+---
+FRONT: 折れる
+BACK: (おれる②)
+[自动2] 折，断；屈服，迁就
+[sound:24-07.mp3]
+---
+FRONT: マナー
+BACK: (マナー①)
+[名] 礼貌，礼仪，礼节 (manner)
+[sound:24-08.mp3]
+---
+FRONT: （お）碗
+BACK: (＜お＞わん⓪)
+[名] 碗
+[sound:24-09.mp3]
+---
+FRONT: トントン
+BACK: (トントン①)
+[副] (硬物敲击声)咚咚；进展顺利
+[sound:24-10.mp3]
+---
+FRONT: 叩く
+BACK: (たたく②)
+[他动1] 打，敲，叩，拍；揍；攻击，抨击
+[sound:24-11.mp3]
+---
+FRONT: 叱る
+BACK: (しかる⓪)
+[他动1] 责备，训斥，批评
+[sound:24-12.mp3]
+---
+FRONT: 行儀
+BACK: (ぎょうぎ⓪)
+[名] 举止，礼貌，规矩
+[sound:24-13.mp3]
+---
+FRONT: 例
+BACK: (れい①)
+[名] 例子，惯例，先例，事例；往常
+[sound:24-14.mp3]
+---
+FRONT: 突き刺す
+BACK: (つきさす③)
+[他动1] 扎，插，刺透；刺痛
+[sound:24-15.mp3]
+---
+FRONT: 刺す
+BACK: (さす①)
+[他动1] 刺，扎，蜇；刺激
+[sound:24-16.mp3]
+---
+FRONT: 印象
+BACK: (いんしょう⓪)
+[名] 印象
+[sound:24-17.mp3]
+---
+FRONT: 与える
+BACK: (あたえる⓪)
+[他动2] 给，给予，提供；使蒙受，导致
+[sound:24-18.mp3]
+---
+FRONT: 縦
+BACK: (たて①)
+[名] 竖，纵
+[sound:24-19.mp3]
+---
+FRONT: 供養
+BACK: (くよう①)
+[名／他动3] 供养，上供，祭祀，祭奠
+[sound:24-20.mp3]
+---
+FRONT: 日常
+BACK: (にちじょう⓪)
+[名] 日常，平时
+[sound:24-21.mp3]
+---
+FRONT: 食卓
+BACK: (しょくたく⓪)
+[名] 餐桌，饭桌
+[sound:24-22.mp3]
+---
+FRONT: 縁起
+BACK: (えんぎ⓪)
+[名] 缫起，起源；兆头
+[sound:24-23.mp3]
+---
+FRONT: 思いやり
+BACK: (おもいやり⓪)
+[名] 关心，关怀，体贴
+[sound:24-24.mp3]
+---
+FRONT: 含む
+BACK: (ふくむ②)
+[他动1] 含，含有，包括
+[sound:24-25.mp3]
+---
+FRONT: （お）正月
+BACK: (しょうがつ④⓪／おしょうがつ⑤⓪)
+[名] 正月，新年
+[sound:24-26.mp3]
+---
+FRONT: 込める
+BACK: (こめる②)
+[他动2] 装入，填入；倾注，贯注
+[sound:24-27.mp3]
+---
+FRONT: 花束
+BACK: (はなたば②③)
+[名] 花束
+[sound:24-28.mp3]
+---
+FRONT: 鮮やか
+BACK: (あざやか②)
+[な形] 鲜艳，鲜明；漂亮，出色
+[sound:24-29.mp3]
+---
+FRONT: 制服
+BACK: (せいふく⓪)
+[名] 制服
+[sound:24-30.mp3]
+---
+FRONT: おしゃれ
+BACK: (おしゃれ②)
+[名／な形／自动3] 好打扮，爱漂亮，穿戴讲究
+[sound:24-31.mp3]
+---
+FRONT: 奥さん
+BACK: (おくさん①)
+[名] (他人的)夫人、太太
+[sound:24-32.mp3]
+---
+FRONT: 実家
+BACK: (じっか⓪)
+[名] 父母家，老家，娘家，婆家
+[sound:24-33.mp3]
+---
+FRONT: 機嫌
+BACK: (きげん⓪)
+[名] 情绪，心情；[な形]高兴，快活
+[sound:24-34.mp3]
+---
+SUBDECK:第25课
+---
+FRONT: 踏む
+BACK: (ふむ⓪)
+[他动1] 踩，踏；踏上；估计
+[sound:25-01.mp3]
+---
+FRONT: 騙す
+BACK: (だます②)
+[他动1] 骗，欺骗；骗取
+[sound:25-02.mp3]
+---
+FRONT: 敵
+BACK: (てき⓪)
+[名] 敌人，仇敌；对手；障碍
+[sound:25-03.mp3]
+---
+FRONT: 襲う
+BACK: (おそう⓪)
+[他动1] 袭击，侵袭；因袭，承袭
+[sound:25-04.mp3]
+---
+FRONT: 無視
+BACK: (むし①)
+[名／他动3] 无视，不理，不顾，忽视
+[sound:25-05.mp3]
+---
+FRONT: 巻き込む
+BACK: (まきこむ③)
+[他动1] 卷入，牵连
+[sound:25-06.mp3]
+---
+FRONT: いじめる
+BACK: (いじめる⓪)
+[他动2] 欺负，折磨，戏弄
+[sound:25-07.mp3]
+---
+FRONT: ワイシャツ
+BACK: (ワイシャツ⓪)
+[名] 衬衫 (white shirt)
+[sound:25-08.mp3]
+---
+FRONT: すり
+BACK: (すり①)
+[名] 扒手，小偷
+[sound:25-09.mp3]
+---
+FRONT: 盗む
+BACK: (ぬすむ②)
+[他动1] 偷，盗窃，窃取；偷闲
+[sound:25-10.mp3]
+---
+FRONT: 噛む／咬む
+BACK: (かむ①)
+[他动1] 咬，嚼，叮
+[sound:25-11.mp3]
+---
+FRONT: 背中
+BACK: (せなか⓪)
+[名] 背，后背，脊背
+[sound:25-12.mp3]
+---
+FRONT: 肩
+BACK: (かた①)
+[名] 肩膀
+[sound:25-13.mp3]
+---
+FRONT: 提出
+BACK: (ていしゅつ⓪)
+[名/他动3] 提出，提交
+[sound:25-14.mp3]
+---
+FRONT: ネズミ
+BACK: (ネズミ⓪)
+[名] 老鼠
+[sound:25-15.mp3]
+---
+FRONT: 泥棒
+BACK: (どろぼう⓪)
+[名] 小偷，贼
+[sound:25-16.mp3]
+---
+FRONT: 言い返す
+BACK: (いいかえす③)
+[自他动1] 回答说，顶嘴；反复说
+[sound:25-17.mp3]
+---
+FRONT: そしたら③／そうしたら④
+BACK: [连] 于是，然后，接着；若是那样
+[sound:25-18.mp3]
+---
+FRONT: チクる
+BACK: (チクる②)
+[他动1] 告密，打小报告
+[sound:25-19.mp3]
+---
+FRONT: 結局
+BACK: (けっきょく)
+[名] ④结局，结尾；[副] ⓪最终，结果
+[sound:25-20.mp3]
+---
+FRONT: ～とも
+BACK: [后缀] 都，全都
+[sound:25-21.mp3]
+---
+FRONT: め（っ）ちゃ
+BACK: (め＜っ＞ちゃ⓪)
+[副] 很，相当，非常
+[sound:25-22.mp3]
+---
+FRONT: 腹
+BACK: (はら②)
+[名] 肚子，腹部；内心，心思，器量
+[sound:25-23.mp3]
+---
+FRONT: 振る
+BACK: (ふる⓪)
+[他动1] 挥，摇，扔，甩；分派；标注
+[sound:25-24.mp3]
+---
+FRONT: 損
+BACK: (そん①)
+[名/自动3] 亏，吃亏，亏损
+[sound:25-25.mp3]
+---
+FRONT: トムヤムクン
+BACK: (トムヤムクン③)
+[名] 冬阴功汤 (Tom Yam Kung【泰】)
+[sound:25-26.mp3]
+---
+FRONT: 甘えん坊
+BACK: (あまえんぼう⓪)
+[名] 爱撒娇的孩子
+[sound:25-27.mp3]
+---
+FRONT: 甘える
+BACK: (あまえる⓪)
+[自动2] 撒娇；承蒙好意，趁……
+[sound:25-28.mp3]
+---
+FRONT: 得
+BACK: (とく⓪)
+[名/な形] 利益，有利；划算，便宜
+[sound:25-29.mp3]
+---
+FRONT: 交換
+BACK: (こうかん⓪)
+[名/他动3] 交换
+[sound:25-30.mp3]
+---
+FRONT: ゲット
+BACK: (ゲット①)
+[名/他动3] 获得，得到；得分 (get)
+[sound:25-31.mp3]
+---
+FRONT: 株
+BACK: (かぶ⓪)
+[名] 树桩，树墩；股份，股票
+[sound:25-32.mp3]
+---
+FRONT: 日にち
+BACK: (ひにち⓪)
+[名] 天数；日期
+[sound:25-33.mp3]
+---
+FRONT: 暗記
+BACK: (あんき⓪)
+[名/他动3] 背，记住
+[sound:25-34.mp3]
+---
+FRONT: 正直
+BACK: (しょうじき③④)
+[名/な形] 正直，诚实，老实
+[sound:25-35.mp3]
+---
+FRONT: インフルエンザ
+BACK: (インフルエンザ⑤)
+[名] 流行性感冒，流感 (influenza)
+[sound:25-36.mp3]
+---
+FRONT: 移る
+BACK: (うつる②)
+[自动1] 转移，迁移；变化；传染，感染，蔓延
+[sound:25-37.mp3]
+---
+FRONT: 移す
+BACK: (うつす②)
+[他动1] 移动，迁移；改变；传染，熏染；着手
+[sound:25-38.mp3]
+---
+FRONT: 汚れる
+BACK: (よごれる⓪)
+[自动2] 变脏，污染，弄脏
+[sound:25-39.mp3]
+---
+FRONT: 秘密
+BACK: (ひみつ⓪)
+[名/な形] 秘密，机密
+[sound:25-40.mp3]
+---
+FRONT: ばらす
+BACK: (ばらす②)
+[他动1] 揭穿，泄露，告密；拆卸
+[sound:25-41.mp3]
+---
+FRONT: 隆
+BACK: (たかし①)
+[专] 隆 （人名）
+[sound:25-42.mp3]
+---
+SUBDECK:第26课
+---
+FRONT: ダイヤモンド
+BACK: (ダイヤモンド④)
+[名] 钻石 (diamond)
+[sound:26-01.mp3]
+---
+FRONT: 台無し
+BACK: (だいなし⓪)
+[名／な形] 糟蹋，落空，断送
+[sound:26-02.mp3]
+---
+FRONT: 患者
+BACK: (かんじゃ⓪)
+[名] 患者，病人
+[sound:26-03.mp3]
+---
+FRONT: 行う
+BACK: (おこなう⓪)
+[他动1] 举行，办；执行，实施
+[sound:26-04.mp3]
+---
+FRONT: オリンピック
+BACK: (オリンピック④)
+[名] 奥运会 (Olympic)
+[sound:26-05.mp3]
+---
+FRONT: 活躍
+BACK: (かつやく⓪)
+[名／自动3] 活跃，活动
+[sound:26-06.mp3]
+---
+FRONT: 周辺
+BACK: (しゅうへん⓪)
+[名] 周围，四周
+[sound:26-07.mp3]
+---
+FRONT: 新鮮
+BACK: (しんせん⓪)
+[な形] 清新，新鲜
+[sound:26-08.mp3]
+---
+FRONT: 癒す
+BACK: (いやす②)
+[他动1] 治疗，抚慰
+[sound:26-09.mp3]
+---
+FRONT: ビタミン
+BACK: (ビタミン②)
+[名] 维生素 (Vitamin)
+[sound:26-10.mp3]
+---
+FRONT: 豊富
+BACK: (ほうふ⓪)
+[名／な形] 丰富，丰足
+[sound:26-11.mp3]
+---
+FRONT: 議論
+BACK: (ぎろん①)
+[名／他动3] 议论，争论，谈论
+[sound:26-12.mp3]
+---
+FRONT: 発明
+BACK: (はつめい⓪)
+[名／他动3] 发明
+[sound:26-13.mp3]
+---
+FRONT: 下着
+BACK: (したぎ⓪)
+[名] 内衣，贴身衣服
+[sound:26-14.mp3]
+---
+FRONT: ファン
+BACK: (ファン①)
+[名] 风扇，鼓风机；粉丝，发烧友，狂慕者 (fan)
+[sound:26-15.mp3]
+---
+FRONT: 通学
+BACK: (つうがく⓪)
+[名／自动3] 上学，走读
+[sound:26-16.mp3]
+---
+FRONT: 通学路
+BACK: (つうがくろ④)
+[名] 上学的路
+[sound:26-17.mp3]
+---
+FRONT: 囲む
+BACK: (かこむ⓪)
+[他动1] 围绕，环；包围
+[sound:26-18.mp3]
+---
+FRONT: 創立
+BACK: (そうりつ⓪)
+[名／他动3] 创建，创立
+[sound:26-19.mp3]
+---
+FRONT: 歴史
+BACK: (れきし⓪)
+[名] 历史
+[sound:26-20.mp3]
+---
+FRONT: 割と／割りに
+BACK: (わりと⓪／わりに⓪)
+[副] 比较；格外，没想到
+[sound:26-21.mp3]
+---
+FRONT: 向こう
+BACK: (むこう②⓪)
+[名] 对面，那边；对方
+[sound:26-22.mp3]
+---
+FRONT: 岸
+BACK: (きし②)
+[名] 岸
+[sound:26-23.mp3]
+---
+FRONT: 向こう岸
+BACK: (むこうぎし⓪)
+[名] 对岸
+[sound:26-24.mp3]
+---
+FRONT: 見渡す
+BACK: (みわたす⓪③)
+[他动1] 远望，瞭望；放眼望去
+[sound:26-25.mp3]
+---
+FRONT: 方
+BACK: (ほう①)
+[名] 方，方向；方面，领域
+[sound:26-26.mp3]
+---
+FRONT: 基本
+BACK: (きほん⓪)
+[名] 基本，基础
+[sound:26-27.mp3]
+---
+FRONT: だが／ですが
+BACK: (だが①／ですが①)
+[连] 但是，然而，可是
+[sound:26-28.mp3]
+---
+FRONT: ターミナル
+BACK: (ターミナル①)
+[名] 终点站，始发站，总站；终端 (terminal)
+[sound:26-29.mp3]
+---
+FRONT: 下校
+BACK: (げこう⓪)
+[名／自动3] 放学，下学
+[sound:26-30.mp3]
+---
+FRONT: 山頂
+BACK: (さんちょう⓪)
+[名] 山顶，山巅
+[sound:26-31.mp3]
+---
+FRONT: 国際
+BACK: (こくさい⓪)
+[名] 国际
+[sound:26-32.mp3]
+---
+FRONT: 鈍感
+BACK: (どんかん⓪)
+[名／な形] 迟钝，不敏感
+[sound:26-33.mp3]
+---
+FRONT: 気
+BACK: (き⓪)
+[名] 空气；气息，呼吸；气质，性情，脾气；心情，精神
+[sound:26-34.mp3]
+---
+FRONT: 入る
+BACK: (いる①)
+[自动1] 入，进入；(日)落，没
+[sound:26-35.mp3]
+---
+FRONT: 気に入る
+BACK: (きにいる⓪)
+[词组] 中意，喜欢，称心，满意
+[sound:26-36.mp3]
+---
+FRONT: 好み
+BACK: (このみ①③)
+[名] 爱好，喜好；口味
+[sound:26-37.mp3]
+---
+FRONT: 作者
+BACK: (さくしゃ①)
+[名] 作者；创作者
+[sound:26-38.mp3]
+---
+FRONT: 集中
+BACK: (しゅうちゅう⓪)
+[名/自他动3] 集中，聚集
+[sound:26-39.mp3]
+---
+FRONT: 化粧品
+BACK: (けしょうひん⓪)
+[名] 化妆品
+[sound:26-40.mp3]
+---
+FRONT: 紅楼夢
+BACK: (こうろうむ③)
+[专] 红楼梦
+[sound:26-41.mp3]
+---
+FRONT: 杜甫
+BACK: (とほ①)
+[专] 杜甫
+[sound:26-42.mp3]
+---
+FRONT: 蔡倫
+BACK: (さいりん①)
+[专] 蔡伦
+[sound:26-43.mp3]
+---
+FRONT: 西遊記
+BACK: (さいゆうき③)
+[专] 西游记
+[sound:26-44.mp3]
+---
+FRONT: 呉承恩
+BACK: (ご①しょうおん①)
+[专] 吴承恩
+[sound:26-45.mp3]
+---
+SUBDECK:第27课
+---
+FRONT: 就職活動（就活）
+BACK: (しゅうしょくかつどう⑤＜しゅうかつ⓪＞)
+[名] 求职，找工作
+[sound:27-01.mp3]
+---
+FRONT: 実行
+BACK: (じっこう⓪)
+[名／他动3] 实行，执行
+[sound:27-02.mp3]
+---
+FRONT: 対策
+BACK: (たいさく⓪)
+[名] 对策
+[sound:27-03.mp3]
+---
+FRONT: 宅配
+BACK: (たくはい⓪)
+[名] 送货到家；外卖
+[sound:27-04.mp3]
+---
+FRONT: 課題
+BACK: (かだい⓪)
+[名] 题目；课题，任务
+[sound:27-05.mp3]
+---
+FRONT: 進める
+BACK: (すすめる⓪)
+[他动2] 使前进；推进，进行，促进
+[sound:27-06.mp3]
+---
+FRONT: アンケート
+BACK: (アンケート①③)
+[名] 问卷调查，征询意见 (enquête〔法〕)
+[sound:27-07.mp3]
+---
+FRONT: 全員
+BACK: (ぜんいん⓪)
+[名] 全体人员
+[sound:27-08.mp3]
+---
+FRONT: 配る
+BACK: (くばる②)
+[他动1] 分配，分发；分派；多方注意，多方留神
+[sound:27-09.mp3]
+---
+FRONT: 決心
+BACK: (けっしん①)
+[名／他动3] 决心，决意
+[sound:27-10.mp3]
+---
+FRONT: 入社
+BACK: (にゅうしゃ⓪)
+[名／自动3] 进公司 (工作)
+[sound:27-11.mp3]
+---
+FRONT: 苦労
+BACK: (くろう①)
+[名／な形／自动3] 辛苦，劳苦，操劳，劳累
+[sound:27-12.mp3]
+---
+FRONT: 開業
+BACK: (かいぎょう⓪)
+[名／自他动3] 开业，开张
+[sound:27-13.mp3]
+---
+FRONT: 事務所
+BACK: (じむしょ②)
+[名] 事务所，办事处
+[sound:27-14.mp3]
+---
+FRONT: 採用
+BACK: (さいよう⓪)
+[名／他动3] 采用，采取；任用，录用，录取
+[sound:27-15.mp3]
+---
+FRONT: 発売
+BACK: (はつばい⓪)
+[名／他动3] 发售，出售，卖出
+[sound:27-16.mp3]
+---
+FRONT: 巡り
+BACK: (めぐり⓪)
+[名] 循环；巡游，遍历，周游；周围
+[sound:27-17.mp3]
+---
+FRONT: そう言えば
+BACK: (そういえば④)
+[词组] 那么说来，那么一说
+[sound:27-18.mp3]
+---
+FRONT: 順調
+BACK: (じゅんちょう⓪)
+[名/な形] 顺利，良好；如意
+[sound:27-19.mp3]
+---
+FRONT: なんて
+BACK: (なんて①)
+[副助] 之类的；什么样的
+[sound:27-20.mp3]
+---
+FRONT: 焼き肉
+BACK: (やきにく⓪)
+[名] 烤肉
+[sound:27-21.mp3]
+---
+FRONT: バレンタインデー
+BACK: (バレンタインデー⑤)
+[名] 情人节 (Valentine’s Day)
+[sound:27-22.mp3]
+---
+FRONT: 宝
+BACK: (たから③)
+[名] 宝，财宝；宝物，宝贝；金钱
+[sound:27-23.mp3]
+---
+FRONT: 志望
+BACK: (しぼう⓪)
+[名/他动3] 志愿，愿望
+[sound:27-24.mp3]
+---
+FRONT: タイヤ
+BACK: (タイヤ⓪)
+[名] 轮胎 (tire)
+[sound:27-25.mp3]
+---
+FRONT: パンク
+BACK: (パンク⓪)
+[名/自动3] 破裂，爆胎 (puncture)
+[sound:27-26.mp3]
+---
+FRONT: ボール
+BACK: (ボール⓪①)
+[名] 球，球状物 (ball)
+[sound:27-27.mp3]
+---
+FRONT: 全く
+BACK: (まったく⓪)
+[副] 全然，完全；真，实在，简直
+[sound:27-28.mp3]
+---
+FRONT: Tシャツ
+BACK: (ティーシャツ⓪)
+[名] T恤衫，汗衫 (T-shirt)
+[sound:27-29.mp3]
+---
+FRONT: 例文
+BACK: (れいぶん⓪)
+[名] 例句
+[sound:27-30.mp3]
+---
+FRONT: めちゃくちゃ
+BACK: (めちゃくちゃ⓪)
+[名/な形] 乱七八糟，一塌糊涂
+[sound:27-31.mp3]
+---
+FRONT: 拓也
+BACK: (たくや①)
+[专] 拓也
+[sound:27-32.mp3]
+---
+FRONT: ベートーベン③
+BACK: [专] 贝多芬(Ludwig van Beethoven [德])
+[sound:27-33.mp3]
+---
+FRONT: 月光
+BACK: げっこう⓪
+[名] 月光
+[sound:27-34.mp3]
+---
+SUBDECK:第27课后第三单元小测
+---
+FRONT: ホット
+BACK: (ホット①)
+[名 / な形] 热；热烈，激烈，强烈；热门
+[sound:test-03-01.mp3]
+---
+FRONT: グラス
+BACK: (グラス⓪①)
+[名] 玻璃制品，玻璃（酒）杯 (glass)
+[sound:test-03-02.mp3]
+---
+FRONT: 雲
+BACK: (くも①)
+[名] 云
+[sound:test-03-03.mp3]
+---
+FRONT: 何とか
+BACK: (なんとか①)
+[副] 想办法，设法，勉强，好歹
+[sound:test-03-04.mp3]
+---
+FRONT: 遠足
+BACK: (えんそく⓪)
+[名 / 自动 3] 郊游，远足，徒步旅行
+[sound:test-03-05.mp3]
+---
+FRONT: 染み
+BACK: (しみ⓪)
+[名] 污垢，污渍；色斑，斑点
+[sound:test-03-06.mp3]
+---
+FRONT: 裾
+BACK: (すそ⓪)
+[名] 下摆，裤脚；山脚，山麓
+[sound:test-03-07.mp3]
+---
+FRONT: 汚れ
+BACK: (よごれ⓪)
+[名] 污垢；肮脏，丑恶
+[sound:test-03-08.mp3]
+---
+FRONT: 川・河
+BACK: (かわ②)
+[名] 河，河川
+[sound:test-03-09.mp3]
+---
+FRONT: 周り・回り
+BACK: (まわり⓪)
+[名] 转，转动；巡视，走访；周围，附近
+[sound:test-03-10.mp3]
+---
+FRONT: 鴨
+BACK: (かも①)
+[名] 野鸭
+[sound:test-03-11.mp3]
+---
+FRONT: 数える
+BACK: (かぞえる③)
+[他动 2] 数，计算；列举，枚举
+[sound:test-03-12.mp3]
+---
+FRONT: 感覚
+BACK: (かんかく⓪)
+[名 / 他动 3] 感觉
+[sound:test-03-13.mp3]
+---
+FRONT: 既に
+BACK: (すでに①)
+[副] 已经，业已
+[sound:test-03-14.mp3]
+---
+FRONT: 広告
+BACK: (こうこく⓪)
+[名 / 他动 3] 广告
+[sound:test-03-15.mp3]
+---
+FRONT: 転職
+BACK: (てんしょく⓪)
+[名 / 自动 3] 改行，换工作，跳槽
+[sound:test-03-16.mp3]
+---
+FRONT: 耐える
+BACK: (たえる②)
+[自动 2] 忍耐，承受，经得住；胜任，担得起；值得，堪
+[sound:test-03-17.mp3]
+---
+SUBDECK:第28课
+---
+FRONT: 閉店  
+BACK: へいてん⓪
+[名/自他动3] 关门，打烊；倒闭，歇业  
+[sound:28-01.mp3]  
+---  
+FRONT: 枕元
+BACK: まくらもと③  
+[名] 枕边  
+[sound:28-02.mp3]  
+---  
+FRONT: 同期  
+BACK: どうき①  
+[名/自他动3] 同期；同年级，同届；同步  
+[sound:28-03.mp3]  
+---  
+FRONT: 真ん中  
+BACK: まんなか⓪
+[名] 正当中，中间，正中  
+[sound:28-04.mp3]  
+---  
+FRONT: 絆創膏  
+BACK: ばんそうこう⓪
+[名] 胶布，创可贴  
+[sound:28-05.mp3]  
+---  
+FRONT: 赠る  
+BACK: おくる⓪
+[他动1] 赠送，馈赠；授予  
+[sound:28-06.mp3]  
+---  
+FRONT: さっさと  
+BACK: さっさと①  
+[副] 迅速地，赶紧地，痛快地  
+[sound:28-07.mp3]  
+---  
+FRONT: ぐずぐず  
+BACK: ぐずぐず①  
+[副] 拖沓，磨蹭；嘟，唠叨  
+[sound:28-08.mp3]  
+---  
+FRONT: がっかり  
+BACK: がっかり③  
+[副/自动3] 失望，灰心，丧气  
+[sound:28-09.mp3]  
+---  
+FRONT: 慰める  
+BACK: なぐさめる④
+[他动2] 安慰，抚慰，慰问  
+[sound:28-10.mp3]  
+---  
+FRONT: 看病  
+BACK: かんびょう①  
+[名/他动3] 看护病人，护理，照顾  
+[sound:28-11.mp3]  
+---  
+FRONT: 支える  
+BACK: ささえる⓪③  
+[他动2] 支，支撑；支持，维持  
+[sound:28-12.mp3]  
+---  
+FRONT: 欲しがる
+BACK: ほしがる③  
+[他动1] 想要；贪图  
+[sound:28-13.mp3]  
+---  
+FRONT: ゲーム機  
+BACK: ゲームき③  
+[名] 游戏机(game~)  
+[sound:28-14.mp3]  
+---  
+FRONT: 世の中  
+BACK: よのなか②  
+[名] 世上，世间，社会；时代  
+[sound:28-15.mp3]  
+---  
+FRONT: ファッション  
+BACK: ファッション①  
+[名] 流行，时尚  
+[sound:28-16.mp3]  
+---  
+FRONT: 布  
+BACK: ぬの⓪
+[名] 布，布匹  
+[sound:28-17.mp3]  
+---  
+FRONT: たんす  
+BACK: たんす⓪
+[名] 衣柜，衣橱  
+[sound:28-18.mp3]  
+---  
+FRONT: まとめる  
+BACK: まとめる⓪
+[他动2] 归纳，整理，概括；汇集；解决  
+[sound:28-19.mp3]  
+---  
+FRONT: 水着  
+BACK: みずぎ⓪ 
+[名] 泳装，泳衣  
+[sound:28-20.mp3]  
+---  
+FRONT: 日焼け止め  
+BACK: ひやけどめ⓪
+[他动2] 防晒霜  
+[sound:28-21.mp3]  
+---  
+FRONT: 歯ブラシ  
+BACK: はぶらし② 
+[名] 牙刷 (~brush)
+[sound:28-22.mp3]  
+---  
+FRONT: 巻く  
+BACK: まく⓪
+[他动1] 卷，缠绕；拧；打旋，打转
+[sound:28-23.mp3]  
+---  
+FRONT: ドレス
+BACK: ドレス①  
+[名] 裙装，女士礼服(dress)
+[sound:28-24.mp3]  
+---  
+FRONT: 真珠  
+BACK: しんじゅ⓪
+[名] 珍珠  
+[sound:28-25.mp3]  
+---  
+FRONT: 絹  
+BACK: きぬ①  
+[名] 丝绸，绸子，丝织品  
+[sound:28-26.mp3]  
+---  
+FRONT: イヤリング  
+BACK: イヤリング①  
+[名] 耳饰，耳环 (earring)
+[sound:28-27.mp3]
+---
+FRONT: 聡美
+BACK: さとみ⓪
+[专] 聪美 
+[sound:28-28.mp3]
+---
+FRONT: 健 （人名）
+BACK: たける⓪
+[专] 健
+[sound:28-29.mp3]
+---
+SUBDECK:第29课
+---
+FRONT: 進路
+BACK: しんろ①
+[名]（升学就业等）发展方向；前进道路
+[sound:29-01.mp3]
+---
+FRONT: 読書
+BACK: どくしょ①
+[名/自动3]读书
+[sound:29-02.mp3]
+---
+FRONT: 気にする
+BACK: き⓪にする⓪
+[他动3]关心，留心；介意；在乎
+[sound:29-03.mp3]
+---
+FRONT: 発表
+BACK: はっぴょう⓪
+[名/他动3]发表，发布，宣布，揭晓；演讲
+[sound:29-04.mp3]
+---
+FRONT: 大雪
+BACK: おおゆき⓪
+[名]大雪
+[sound:29-05.mp3]
+---
+FRONT: じゃんけん
+BACK: じゃんけん③①
+[名/自动3]猜拳，石头剪刀布
+[sound:29-06.mp3]
+---
+FRONT: 接客
+BACK: せっきゃく⓪
+[名/自动3]会客，接待客人
+[sound:29-07.mp3]
+---
+FRONT: 引き受ける
+BACK: ひきうける④
+[他动2]承担，负责；答应，接受；保证，担保
+[sound:29-08.mp3]
+---
+FRONT: 持ち主
+BACK: もちぬし②
+[名]物主，所有者，持有人
+[sound:29-09.mp3]
+---
+FRONT: 処分
+BACK: しょぶん①
+[名/他动3]处理，卖掉；处分，处罚
+[sound:29-10.mp3]
+---
+FRONT: 信赖
+BACK: しんらい⓪
+[名/他动3]信赖，信任，相信
+[sound:29-11.mp3]
+---
+FRONT: ペットボトル
+BACK: ペットボトル④
+[名]塑料瓶 (PET bottle)
+[sound:29-12.mp3]
+---
+FRONT: かえって
+BACK: かえって①
+[副]反倒，反而
+[sound:29-13.mp3]
+---
+FRONT: 一流
+BACK: いちりゅう⓪
+[名]一流，头等；一个流派
+[sound:29-14.mp3]
+---
+FRONT: 履歷書
+BACK: りれきしょ⓪④
+[名]履历书，简历
+[sound:29-15.mp3]
+---
+FRONT: 済ませる
+BACK: すませる③
+[他动2]做完；应付，解决
+[sound:29-16.mp3]
+---
+FRONT: ～周年
+BACK: ～しゅうねん<img src="-4.png">
+[量]……周年
+[sound:29-17.mp3]
+---
+FRONT: 愛情
+BACK: あいじょう⓪
+[名]爱；爱情
+[sound:29-18.mp3]
+---
+FRONT: ～泊
+BACK: ～はく
+[量]……晚，……宿（前接1、3、6、8、10时读“ぱく”）
+[sound:29-19.mp3]
+---
+FRONT: ドライブ
+BACK: ドライブ②
+[名/自动3]开车兜风(drive)
+[sound:29-20.mp3]
+---
+FRONT: プレゼン⓪（テーション⑤）
+BACK: [名]提案，方案；企划，说明，展示 (presentation)
+[sound:29-21.mp3]
+---
+FRONT: 訳
+BACK: やく②①
+[名]译，翻译
+[sound:29-22.mp3]
+---
+FRONT: 増える
+BACK: ふえる②
+[自动2]增加，增多
+[sound:29-23.mp3]
+---
+FRONT: 体重
+BACK: たいじゅう⓪
+[名]体重
+[sound:29-24.mp3]
+---
+FRONT: 郊外
+BACK: こうがい①
+[名]郊外，郊区
+[sound:29-25.mp3]
+---
+SUBDECK:第30课
+---
+FRONT: ありのまま
+BACK: ありのまま⑤
+[名]真实，如实；实事求是；
+[副]如实地，真实地
+[sound:30-01.mp3]
+---
+FRONT: 疑問
+BACK: ぎもん⓪
+[名]疑问
+[sound:30-02.mp3]
+---
+FRONT: 待ち合わせ
+BACK: まちあわせ⓪
+[名]等候，约会，碰头
+[sound:30-03.mp3]
+---
+FRONT: テレワーク
+BACK: テレワーク③
+[名]远程办公(telework)
+[sound:30-04.mp3]
+---
+FRONT: 優等生
+BACK: ゆうとうせい③
+[名]优等生，高才生
+[sound:30-05.mp3]
+---
+FRONT: たまたま
+BACK: たまたま⓪
+[副]偶然，碰巧；偶尔，有时
+[sound:30-06.mp3]
+---
+FRONT: 待ち合わせる
+BACK: まちあわせる⑤⓪
+[他动2]等候，约会，碰头
+[sound:30-07.mp3]
+---
+FRONT: 飲食店
+BACK: いんしょくてん④③
+[名]餐厅，饭馆
+[sound:30-08.mp3]
+---
+FRONT: 偶然
+BACK: ぐうぜん⓪
+[名/な形/副]偶然，碰巧
+[sound:30-09.mp3]
+---
+FRONT: 必然
+BACK: ひつぜん⓪
+[名/な形/副]必然
+[sound:30-10.mp3]
+---
+FRONT: ～用
+BACK: ～よう⓪
+[后缀]用于……，……专用
+[sound:30-11.mp3]
+---
+FRONT: 受話器
+BACK: じゅわき②
+[名]听筒，话筒
+[sound:30-12.mp3]
+---
+FRONT: ポケット
+BACK: ポケット②①
+[名]衣兜，口袋
+[sound:30-13.mp3]
+---
+FRONT: 契約書
+BACK: けいやくしょ⓪
+[名]契约，合同
+[sound:30-14.mp3]
+---
+FRONT: 契約
+BACK: けいやく⓪
+[名/他动3]契约，合同
+[sound:30-15.mp3]
+---
+FRONT: 皮
+BACK: かわ②
+[名]表皮，外皮，外表
+[sound:30-16.mp3]
+---
+FRONT: 玉ねぎ
+BACK: たまねぎ③
+[名]洋葱
+[sound:30-17.mp3]
+---
+FRONT: 生
+BACK: なま①
+[名]生；天然，原生；直接，现场直播
+[sound:30-18.mp3]
+---
+FRONT: パジャマ
+BACK: パジャマ①
+[名]睡衣(pajamas)
+[sound:30-19.mp3]
+---
+FRONT: 喧嘩別れ
+BACK: けんかわかれ④
+[名]不欢而散
+[sound:30-20.mp3]
+---
+FRONT: 風景
+BACK: ふうけい①
+[名]风景，景色；情景，状况
+[sound:30-21.mp3]
+---
+FRONT: この頃
+BACK: このごろ⓪
+[名]近来，最近，这些日子
+[sound:30-22.mp3]
+---
+FRONT: 管理職
+BACK: かんりしょく③
+[名]管理职，管理者
+[sound:30-23.mp3]
+---
+FRONT: 芝生
+BACK: しばふ⓪
+[名]草坪，草地
+[sound:30-24.mp3]
+---
+FRONT: より
+BACK: より⓪
+[副]更，更加
+[sound:30-25.mp3]
+---
+FRONT: 比べる
+BACK: くらべる⓪
+[他动2]比较，对比；比赛
+[sound:30-26.mp3]
+---
+FRONT: 他人
+BACK: たにん⓪
+[名]他人，别人
+[sound:30-27.mp3]
+---
+FRONT: 感情
+BACK: かんじょう⓪
+[名]感情，情绪
+[sound:30-28.mp3]
+---
+FRONT: 繋がる
+BACK: つながる⓪
+[自动1]连接；牵连，牵涉；心连心
+[sound:30-29.mp3]
+---
+FRONT: 何事
+BACK: なにごと⓪
+[名]什么事情，何事；怎么回事
+[sound:30-30.mp3]
+---
+FRONT: 程
+BACK: ほど⓪
+[名]（程）度；分寸；一会儿，不久
+[sound:30-31.mp3]
+---
+FRONT: 嫉妬
+BACK: しっと⓪③①
+[名/自他动3]嫉妒，妒忌；吃醋
+[sound:30-32.mp3]
+---
+FRONT: 嫌う
+BACK: きらう⓪
+[他动1]厌恶，讨厌，憎恨
+[sound:30-33.mp3]
+---
+FRONT: コントロール
+BACK: コントロール④
+[名/他动3]支配，控制，管理(control)
+[sound:30-34.mp3]
+---
+FRONT: それぞれ
+BACK: それぞれ②③
+[名/副]分别，各自，每个
+[sound:30-35.mp3]
+---
+FRONT: 長所
+BACK: ちょうしょ①
+[名]长处，优点
+[sound:30-36.mp3]
+---
+FRONT: 短所
+BACK: たんしょ①
+[名]短处，缺点
+[sound:30-37.mp3]
+---
+FRONT: 自動
+BACK: じどう⓪
+[名]自动
+[sound:30-38.mp3]
+---
+FRONT: 大人しい
+BACK: おとなしい④
+[い形]老实，温顺；素雅，淡雅
+[sound:30-39.mp3]
+---
+FRONT: 会話
+BACK: かいわ⓪
+[名/自动3]会话，对话，谈话
+[sound:30-40.mp3]
+---
+FRONT: びっくり
+BACK: びっくり③
+[副/自动3]吃惊，吓一跳
+[sound:30-41.mp3]
+---
+FRONT: 脱ぐ
+BACK: ぬぐ①
+[他动1]脱，摘掉
+[sound:30-42.mp3]
+---
+FRONT: ネットカフェ
+BACK: ネットカフェ④
+[名]网吧
+[sound:30-43.mp3]
+---
+SUBDECK:第31课
+---
+FRONT: 流行
+BACK: はやり③
+[名]流行，时髦，时兴
+[sound:31-01.mp3]
+---
+FRONT: 若者
+BACK: わかもの⓪
+[名]年轻人，青年
+[sound:31-02.mp3]
+---
+FRONT: 平気
+BACK: へいき⓪
+[名/な形]冷静，镇静；不在乎，不介意
+[sound:31-03.mp3]
+---
+FRONT: いかにも
+BACK: いかにも②
+[副]实在，真的；果然，的确
+[sound:31-04.mp3]
+---
+FRONT: ドキュメンタリー
+BACK: ドキュメンタリー③
+[名]纪录片；实录，纪实(documentary)
+[sound:31-05.mp3]
+---
+FRONT: 子育て
+BACK: こそだて②
+[名/自动3]育儿，抚养孩子
+[sound:31-06.mp3]
+---
+FRONT: 申請書
+BACK: しんせいしょ⓪⑤
+[名]申请书
+[sound:31-07.mp3]
+---
+FRONT: 申し込む
+BACK: もうしこむ④⓪
+[他动1]提议，提出；申请，报名
+[sound:31-08.mp3]
+---
+FRONT: 演奏
+BACK: えんそう⓪
+[名/他动3]演奏
+[sound:31-09.mp3]
+---
+FRONT: 持ち歩く
+BACK: もちあるく④⓪
+[他动1]携带，带着走
+[sound:31-10.mp3]
+---
+FRONT: 生む・産む
+BACK: うむ⓪
+[他动1]生产，分娩；产生，产出
+[sound:31-11.mp3]
+---
+FRONT: 食器
+BACK: しょっき⓪
+[名]餐具
+[sound:31-12.mp3]
+---
+FRONT: 個人
+BACK: こじん①
+[名]个人；个体，私人
+[sound:31-13.mp3]
+---
+FRONT: 感じ
+BACK: かんじ⓪
+[名]感觉，知觉；情感；印象
+[sound:31-14.mp3]
+---
+FRONT: アピール
+BACK: アピール②
+[名/自他动3]呼吁；展现，吸引(appeal)
+[sound:31-15.mp3]
+---
+FRONT: ぼさぼさ
+BACK: ぼさぼさ
+[副/自动3]①头发蓬乱；发呆；
+[な形]⓪头发蓬乱
+[sound:31-16.mp3]
+---
+FRONT: 挫ける
+BACK: くじける③
+[自动2]挫，受挫；沮丧，气馁
+[sound:31-17.mp3]
+---
+FRONT: 一言
+BACK: ひとこと②
+[名]一句话，三言两语
+[sound:31-18.mp3]
+---
+FRONT: 髪型
+BACK: かみがた⓪
+[名]发型
+[sound:31-19.mp3]
+---
+FRONT: 早速
+BACK: さっそく⓪
+[副/名词/な形]立刻，马上，赶紧
+[sound:31-20.mp3]
+---
+FRONT: 面接官
+BACK: めんせつかん④③
+[名]面试官
+[sound:31-21.mp3]
+---
+FRONT: 繰り返す
+BACK: くりかえす③④⓪
+[他动1]反复，重复，重演
+[sound:31-22.mp3]
+---
+FRONT: 集合
+BACK: しゅうごう⓪
+[名/自他动3]集合
+[sound:31-23.mp3]
+---
+FRONT: タオル
+BACK: タオル①
+[名]毛巾(towel)
+[sound:31-24.mp3]
+---
+FRONT: 拭く
+BACK: ふく⓪
+[他动1]擦，拭，抹
+[sound:31-25.mp3]
+---
+FRONT: 英会話
+BACK: えいかいわ③
+[名]英语会话
+[sound:31-26.mp3]
+---
+FRONT: 図書室
+BACK: としょしつ②
+[名]图书室
+[sound:31-27.mp3]
+---
+FRONT: 利用証
+BACK: りようしょう⓪
+[名]使用证
+[sound:31-28.mp3]
+---
+FRONT: 申込書
+BACK: もうしこみしょ⑥⓪
+[名]申请书
+[sound:31-29.mp3]
+---
+FRONT: アクセサリー
+BACK: アクセサリー①③
+[名]首饰，饰品(accessory)
+[sound:31-30.mp3]
+---
+FRONT: レポート
+BACK: レポート②⓪
+[名/他动3]报告，报道；学术研究报告(report)
+[sound:31-31.mp3]
+---
+FRONT: 例えば
+BACK: たとえば②
+[副]例如，比如；比方说
+[sound:31-32.mp3]
+---
+FRONT: ゼミ／ゼミナール／セミナー
+BACK: ゼミ①／ゼミナール③／セミナー①
+[名]研究班，研讨会，专家会，课堂讨论(seminar)
+[sound:31-33.mp3]
+---
+FRONT: ビデオ
+BACK: ビデオ①
+[名]录像，视频；录像机
+[sound:31-34.mp3]
+---
+SUBDECK:第32课
+---
+FRONT: 少々
+BACK: しょうしょう①
+[名/副]少许，稍微；些许
+[sound:32-01.mp3]
+---
+FRONT: 先ほど
+BACK: さきほど⓪
+[副]刚才，方才
+[sound:32-02.mp3]
+---
+FRONT: 指摘
+BACK: してき⓪
+[名/他动3]指出，指摘
+[sound:32-03.mp3]
+---
+FRONT: 経験
+BACK: けいけん⓪
+[名/他动3]经验，经历
+[sound:32-04.mp3]
+---
+FRONT: 件
+BACK: けん①
+[名]事情，事件；[量]件
+[sound:32-05.mp3]
+---
+FRONT: 自宅
+BACK: じたく⓪
+[名]自己的住宅
+[sound:32-06.mp3]
+---
+FRONT: 気軽
+BACK: きがる⓪
+[な形]轻松愉快，随便，随意；爽快
+[sound:32-07.mp3]
+---
+FRONT: 問い合わせる
+BACK: といあわせる⑤⓪
+[他动2]询问，打听；查询
+[sound:32-08.mp3]
+---
+FRONT: パスワード
+BACK: パスワード③
+[名]密码(password)
+[sound:32-09.mp3]
+---
+FRONT: 入力
+BACK: にゅうりょく⓪
+[名/他动3]输入
+[sound:32-10.mp3]
+---
+FRONT: 記入
+BACK: きにゅう⓪
+[名/他动3]记上，写上；填写
+[sound:32-11.mp3]
+---
+FRONT: 使用
+BACK: しよう⓪
+[名/他动3]用，使用
+[sound:32-12.mp3]
+---
+FRONT: 際
+BACK: さい①
+[名]时候，之际；时机
+[sound:32-13.mp3]
+---
+FRONT: スタッフ
+BACK: スタッフ②
+[名]工作人员，人员(staff)
+[sound:32-14.mp3]
+---
+FRONT: 指導
+BACK: しどう⓪①
+[名/他动3]指导，教导，领导
+[sound:32-15.mp3]
+---
+FRONT: 覚悟
+BACK: かくご①②
+[名/自他动3]思想准备，决心；觉悟
+[sound:32-16.mp3]
+---
+FRONT: 現在
+BACK: げんざい①
+[名]现在；现在时
+[sound:32-17.mp3]
+---
+FRONT: 下
+BACK: もと②
+[名]下，底下；身边，眼前
+[sound:32-18.mp3]
+---
+FRONT: 熱心
+BACK: ねっしん①③
+[名/な形]热心，热情
+[sound:32-19.mp3]
+---
+FRONT: 旦那
+BACK: だんな⓪
+[名]丈夫，老公，先生
+[sound:32-20.mp3]
+---
+FRONT: 充実
+BACK: じゅうじつ⓪
+[名/自动3]充实
+[sound:32-21.mp3]
+---
+FRONT: 何と
+BACK: なんと①
+[感]哎呀，呀；[副]多么；竟，居然；怎样，如何
+[sound:32-22.mp3]
+---
+FRONT: 唐揚げ
+BACK: からあげ⓪
+[名]油炸（食品）；炸鸡
+[sound:32-23.mp3]
+---
+FRONT: レタス
+BACK: レタス①
+[名]生菜，莴苣(lettuce)
+[sound:32-24.mp3]
+---
+FRONT: 夫
+BACK: おっと⓪
+[名]丈夫，夫
+[sound:32-25.mp3]
+---
+FRONT: 両立
+BACK: りょうりつ⓪
+[名/自动3]两立，并存
+[sound:32-26.mp3]
+---
+FRONT: 価値観
+BACK: かちかん②③
+[名]价值观
+[sound:32-27.mp3]
+---
+FRONT: 尊重
+BACK: そんちょう⓪
+[名/他动3]尊重，重视
+[sound:32-28.mp3]
+---
+FRONT: そこで
+BACK: そこで⓪
+[连]于是，因此，所以；那么
+[sound:32-29.mp3]
+---
+FRONT: 思い切って
+BACK: おもいきって④
+[副]坚决，下决心，大胆，断然
+[sound:32-30.mp3]
+---
+FRONT: 秘訣
+BACK: ひけつ⓪
+[名]秘诀，窍门
+[sound:32-31.mp3]
+---
+FRONT: 尋ねる
+BACK: たずねる③
+[他动2]问，打听；找，寻找（表示“探访”时可写作“訪ねる”）
+[sound:32-32.mp3]
+---
+FRONT: 時点
+BACK: じてん①⓪
+[名]时点，时候
+[sound:32-33.mp3]
+---
+FRONT: 主人
+BACK: しゅじん①
+[名]一家之主，丈夫
+[sound:32-34.mp3]
+---
+FRONT: 失業者
+BACK: しつぎょうしゃ③
+[名]失业者，失业人员
+[sound:32-35.mp3]
+---
+FRONT: 首になる
+BACK: くび⓪になる①
+[词组]被解雇，被开除
+[sound:32-36.mp3]
+---
+FRONT: 手元
+BACK: てもと③
+[名]手头，手里；生计
+[sound:32-37.mp3]
+---
+FRONT: 試着
+BACK: しちゃく⓪
+[名/他动3]试衣服，试穿
+[sound:32-38.mp3]
+---
+SUBDECK:第32课补充
+---
+FRONT: する　特殊尊他
+BACK:[他动1] なさる②
+[sound:32-39.mp3]
+特殊ます形：なさいます
+[sound:32-40.mp3]
+---
+FRONT: いる／行く／来る　特殊尊他
+BACK:[自动1] いらっしゃる④／
+[sound:32-41.mp3]
+おいでになる⑤／
+[sound:32-42.mp3]
+お越（こ）しになる⑤
+[sound:32-43.mp3]
+特殊ます形：いらっしゃいます
+[sound:32-44.mp3]
+---
+FRONT: 来る　特殊尊他
+BACK:[自动2]見える②
+[sound:32-45.mp3]
+[自动1]お見えになる⑤
+[sound:32-46.mp3]
+---
+FRONT: くれる　特殊尊他
+BACK:[他动1]くださる③
+[sound:32-47.mp3]
+特殊ます形：くださいます
+[sound:32-48.mp3]
+---
+FRONT: 言う　特殊尊他
+BACK:[他动1]おっしゃる③
+[sound:32-49.mp3]
+特殊ます形：おっしゃいます
+[sound:32-50.mp3]
+---
+FRONT: 死ぬ　特殊尊他
+BACK:[自动1]亡（な）くなる⓪
+[sound:32-51.mp3]
+---
+FRONT: 食べる／飲む　特殊尊他
+BACK:[他动1]召（め）し上（あ）がる⓪④
+[sound:32-52.mp3]
+---
+FRONT: 見る　特殊尊他
+BACK:[他动1]ご覧（らん）になる⑤
+[sound:32-53.mp3]
+---
+FRONT: 座る　特殊尊他
+BACK:[自动1]お掛（か）けになる⑤
+[sound:32-54.mp3]
+---
+FRONT: 知っている　特殊尊他
+BACK:[名]ご存（ぞん）じだ／ご存（ぞん）知（じ）だ②
+[sound:32-55.mp3]
+---
+SUBDECK:第33课
+---
+FRONT: 我々
+BACK: われわれ⓪
+[代]我们，咱们
+[sound:33-01.mp3]
+---
+FRONT: 訪れる
+BACK: おとずれる④
+[自动2]拜访，访问；来到，来临
+[sound:33-02.mp3]
+---
+FRONT: 貴重
+BACK: きちょう⓪
+[な形]贵重，宝贵，珍贵
+[sound:33-03.mp3]
+---
+FRONT: 光栄
+BACK: こうえい⓪
+[名/な形]光荣，荣誉；荣幸
+[sound:33-04.mp3]
+---
+FRONT: スポンサー
+BACK: スポンサー②⓪
+[名]赞助商，广告主；资助者(sponsor)
+[sound:33-05.mp3]
+---
+FRONT: 提供
+BACK: ていきょう⓪
+[名/他动3]提供，供给；赞助播出
+[sound:33-06.mp3]
+---
+FRONT: 預かる
+BACK: あずかる③
+[他动1]代人保管，收存；管理，负责
+[sound:33-07.mp3]
+---
+FRONT: 以前
+BACK: いぜん①
+[名]以前，之前，从前
+[sound:33-08.mp3]
+---
+FRONT: 来店
+BACK: らいてん⓪
+[名/自动3]光顾商店
+[sound:33-09.mp3]
+---
+FRONT: 在庫
+BACK: ざいこ⓪
+[名]库存，贮存；存货
+[sound:33-10.mp3]
+---
+FRONT: 申し訳
+BACK: もうしわけ⓪
+[名]申辩，辩解
+[sound:33-11.mp3]
+---
+FRONT: 間も無く
+BACK: まもなく②
+[副]不久，立刻，一会儿
+[sound:33-12.mp3]
+---
+FRONT: 線
+BACK: せん①／〜せん⓪
+[名]线，路线；站台，航线；界限
+[sound:33-13.mp3]
+---
+FRONT: 本日
+BACK: ほんじつ①
+[名]今日，本日
+[sound:33-14.mp3]
+---
+FRONT: 担当
+BACK: たんとう⓪
+[名/他动3]担任，负责
+[sound:33-15.mp3]
+---
+FRONT: カット
+BACK: カット①
+[名/他动3]切，剪，切割(cut)
+[sound:33-16.mp3]
+---
+FRONT: 長さ
+BACK: ながさ①
+[名]长度
+[sound:33-17.mp3]
+---
+FRONT: さっぱり
+BACK: さっぱり③
+[副/自动3]爽快；清淡；清爽；根本；完全（不）
+[sound:33-18.mp3]
+---
+FRONT: 真〜
+BACK: ま〜⓪
+[前缀]真实，正派；正；纯
+[sound:33-19.mp3]
+---
+FRONT: 逆
+BACK: ぎゃく⓪
+[名/な形]逆，倒，反
+[sound:33-20.mp3]
+---
+FRONT: 参考
+BACK: さんこう⓪
+[名]参考，借鉴
+[sound:33-21.mp3]
+---
+FRONT: イメージ
+BACK: イメージ②①
+[名]形象，印象(image)
+[sound:33-22.mp3]
+---
+FRONT: 森山
+BACK: [专]もりやま⓪
+[sound:33-23.mp3]
+---
+SUBDECK:第33课补充
+---
+FRONT: 言う 特殊自谦动词
+BACK: [他动1] 申（もう）す①
+[他动2]申（もう）し上（あ）げる⑤⓪
+[sound:33-24.mp3]
+[sound:33-25.mp3]
+---
+FRONT: いる 特殊自谦动词 
+BACK: [自动1]おる①
+[sound:33-26.mp3]
+---
+FRONT: 行く／来る 特殊自谦动词
+BACK: [自动1]参（まい）る①
+[sound:33-27.mp3]
+---
+FRONT: あげる 特殊自谦动词
+BACK: [他动2]差（さ）し上（あ）げる⓪④
+[sound:33-28.mp3]
+---
+FRONT: もらう／食べる／飲む 特殊自谦动词
+BACK: [他动1]頂（いただ）く⓪
+[sound:33-29.mp3]
+---
+FRONT: 知る／思う 特殊自谦动词
+BACK: [他动2]存（ぞん）じる⓪③
+[sound:33-30.mp3]
+---
+FRONT: 知る 特殊自谦动词
+BACK: [他动2]存（ぞん）じ上（あ）げる⑤⓪
+[sound:33-31.mp3]
+---
+FRONT: する 特殊自谦动词
+BACK: [他动1]いたす（致す）②⓪
+[sound:33-32.mp3]
+---
+FRONT: 見る 特殊自谦动词
+BACK: [他动3] 拝見（はいけん）する⓪
+[sound:33-33.mp3]
+---
+FRONT: 聞（き）く／尋（たず）ねる／訪（おとず）れる 特殊自谦动词
+BACK: [他动1]伺（うかが）う⓪
+[sound:33-34.mp3]
+---
+FRONT: 会う（あう）特殊自谦动词
+BACK: [自动1]お目（め）にかかる⑤
+[sound:33-35.mp3]
+---
+SUBDECK:第34课
+---
+FRONT: シルク
+BACK: シルク①
+[名]丝，丝绸(silk)
+[sound:34-01.mp3]
+---
+FRONT: 了解
+BACK: りょうかい⓪
+[名/他动3]了解，理解，明白；体谅
+[sound:34-02.mp3]
+---
+FRONT: 承知
+BACK: しょうち⓪
+[名/他动3]知道；同意，答应；允许，原谅
+[sound:34-03.mp3]
+---
+FRONT: 温める
+BACK: あたためる④
+[他动2]温，热；酝酿，保留；恢复
+[sound:34-04.mp3]
+---
+FRONT: ストロー
+BACK: ストロー②
+[名]吸管(straw)
+[sound:34-05.mp3]
+---
+FRONT: 会計
+BACK: かいけい⓪
+[名/他动3]结账，付款；会计
+[sound:34-06.mp3]
+---
+FRONT: ジャケット
+BACK: ジャケット①②⓪
+[名]短外套，夹克；唱片封套，书皮(jacket)
+[sound:34-07.mp3]
+---
+FRONT: 新〜
+BACK: しん〜
+[前缀]新
+[sound:34-08.mp3]
+---
+FRONT: 腰
+BACK: こし⓪
+[名]腰，腰身；弹力，韧劲
+[sound:34-09.mp3]
+---
+FRONT: 件名
+BACK: けんめい⓪
+[名]项目名；分类目录；邮件标题
+[sound:34-10.mp3]
+---
+FRONT: （ご）無沙汰
+BACK: （ご）ぶさた⓪
+[名/自动3]久疏问候
+[sound:34-11.mp3]
+---
+FRONT: おかげさまで
+BACK: おかげさまで⓪
+[句]谢谢，多谢；托（您的）福；幸亏，多亏
+[sound:34-12.mp3]
+---
+FRONT: タイ
+BACK: タイ①
+[专]泰国(Thailand)
+[sound:34-13.mp3]
+---
+FRONT: 通じる
+BACK: つうじる⓪
+[自他动2]通，通往；通过，经过；通晓，精通；领会，理解；在……期间/范围内
+[sound:34-14.mp3]
+---
+FRONT: 思い
+BACK: おもい②
+[名]思考，思维，思慕，思念；愿望，心愿
+[sound:34-15.mp3]
+---
+FRONT: タイ語
+BACK: タイご⓪
+[名]泰语
+[sound:34-16.mp3]
+---
+FRONT: （お）寺
+BACK: てら②／おてら⓪
+[名]寺，寺庙，寺院
+[sound:34-17.mp3]
+---
+FRONT: クラブ
+BACK: クラブ①
+[名]俱乐部，夜总会(club)
+[sound:34-18.mp3]
+---
+FRONT: 海岸
+BACK: かいがん⓪
+[名]海岸，海滨，海边
+[sound:34-19.mp3]
+---
+FRONT: できるだけ
+BACK: できるだけ⓪
+[副]尽量，尽可能
+[sound:34-20.mp3]
+---
+FRONT: 専念
+BACK: せんねん③⓪
+[名/自动3]一心一意，专心致志
+[sound:34-21.mp3]
+---
+FRONT: 文字
+BACK: もじ①
+[名]文字
+[sound:34-22.mp3]
+---
+FRONT: 困難
+BACK: こんなん①
+[名/な形]困难
+[sound:34-23.mp3]
+---
+FRONT: 乗り越える
+BACK: のりこえる④③
+[自动2]跨过，越过；克服，渡过；超越
+[sound:34-24.mp3]
+---
+FRONT: 陰
+BACK: かげ①
+[名]日阴，背光处；背后，后面；暗地，暗中
+[sound:34-25.mp3]
+---
+FRONT: 心当たり
+BACK: こころあたり④
+[名]想象/猜想得到，头绪，线索
+[sound:34-26.mp3]
+---
+FRONT: ～表
+BACK: ～ひょう⓪
+[后缀]……表，……图表
+[sound:34-27.mp3]
+---
+FRONT: 人数
+BACK: にんずう①
+[名]人数
+[sound:34-28.mp3]
+---
+FRONT: 管理費
+BACK: かんりひ③
+[名]管理费
+[sound:34-29.mp3]
+---
+FRONT: 包む
+BACK: つつむ②
+[他动1]包，裹；笼罩，覆盖；隐瞒，隐藏
+[sound:34-30.mp3]
+---
+FRONT: プラン
+BACK: プラン①
+[名]计划，方案(plan)
+[sound:34-31.mp3]
+---
+SUBDECK:第35课
+---
+FRONT: 歩道
+BACK: ほどう⓪
+[名]人行道
+[sound:35-01.mp3]
+---
+FRONT: 内側
+BACK: うちがわ⓪
+[名]内侧，里面
+[sound:35-02.mp3]
+---
+FRONT: プロジェクト
+BACK: プロジェクト②③
+[名]项目，工程；计划，企划(project)
+[sound:35-03.mp3]
+---
+FRONT: 驚く
+BACK: おどろく③
+[自动1]吃惊，害怕，吓了一跳；惊讶，惊叹，难以置信
+[sound:35-04.mp3]
+---
+FRONT: 悲しむ
+BACK: かなしむ③
+[他动1]悲伤，悲痛
+[sound:35-05.mp3]
+---
+FRONT: 原稿
+BACK: げんこう⓪
+[名]原稿，草稿
+[sound:35-06.mp3]
+---
+FRONT: 今後
+BACK: こんご⓪
+[名/副]今后，从此以后
+[sound:35-07.mp3]
+---
+FRONT: サギ
+BACK: サギ⓪
+[名]鹭鸶
+[sound:35-08.mp3]
+---
+FRONT: 大〜
+BACK: おお〜
+[前缀]大，多；（程度）很甚；重要；最后
+[sound:35-09.mp3]
+---
+FRONT: 救急車
+BACK: きゅうきゅうしゃ③
+[名]救护车
+[sound:35-10.mp3]
+---
+FRONT: 手術
+BACK: しゅじゅつ①
+[名]手术
+[sound:35-11.mp3]
+---
+FRONT: 代
+BACK: だい⓪
+[名]钱，费；[量]……时代，时期；年龄范围
+[sound:35-12.mp3]
+---
+FRONT: 振り込む
+BACK: ふりこむ③
+[他动1]撒入；拨入，转入（账户）
+[sound:35-13.mp3]
+---
+FRONT: 口座
+BACK: こうざ⓪
+[名]户头，账户；账目
+[sound:35-14.mp3]
+---
+FRONT: ほっとく
+BACK: ほっとく⓪
+[他动1]置之不理，丢开不管
+[sound:35-15.mp3]
+---
+FRONT: 意識
+BACK: いしき①
+[名/他动3]意识；知觉；自觉
+[sound:35-16.mp3]
+---
+FRONT: 叫ぶ
+BACK: さけぶ②
+[自他动1]叫喊，喊叫；呼喊，呼吁
+[sound:35-17.mp3]
+---
+FRONT: 詐欺
+BACK: さぎ①
+[名]诈骗，欺诈，欺骗
+[sound:35-18.mp3]
+---
+FRONT: 直前
+BACK: ちょくぜん⓪
+[名]即将……前，眼看就要；正前方
+[sound:35-19.mp3]
+---
+FRONT: どうか
+BACK: どうか①
+[副]请，务请，设法；总算；不正常
+[sound:35-20.mp3]
+---
+FRONT: 借金
+BACK: しゃっきん③
+[名/自他动3]借款，借钱
+[sound:35-21.mp3]
+---
+FRONT: 工場
+BACK: こうじょう③
+[名]工厂
+[sound:35-22.mp3]
+---
+FRONT: 見学
+BACK: けんがく⓪
+[名/他动3]参观学习
+[sound:35-23.mp3]
+---
+FRONT: 決して
+BACK: けっして⓪
+[副]决（不），绝对（不）
+[sound:35-24.mp3]
+---
+FRONT: うつ病
+BACK: うつびょう⓪
+[名]抑郁症
+[sound:35-25.mp3]
+---
+FRONT: 現代人
+BACK: げんだいじん③
+[名]现代人
+[sound:35-26.mp3]
+---
+FRONT: 現代
+BACK: げんだい①
+[名]现代，现今，当代
+[sound:35-27.mp3]
+---
+FRONT: 裏
+BACK: うら②
+[名]里面，背面；内里，隐情，内幕；暗地
+[sound:35-28.mp3]
+---
+FRONT: それでは
+BACK: それでは③
+[连]那么，那就；要是那样的话
+[sound:35-29.mp3]
+---
+FRONT: プロ
+BACK: プロ①
+[名]专业，职业(professional)
+[sound:35-30.mp3]
+---
+FRONT: カメラマン
+BACK: カメラマン③
+[名]摄影师(camera man)
+[sound:35-31.mp3]
+---
+FRONT: モデル
+BACK: モデル①⓪
+[名]模型；榜样；原型；模特儿(model)
+[sound:35-32.mp3]
+---
+SUBDECK:第36课
+---
+FRONT: 小論文
+BACK: しょうろんぶん③
+[名]短论文，学术研究小报告
+[sound:36-01.mp3]
+---
+FRONT: 小〜
+BACK: しょう〜
+[前缀]小……，小的……
+[sound:36-02.mp3]
+---
+FRONT: 無理やり
+BACK: むりやり⓪
+[副]硬，强行，逼迫
+[sound:36-03.mp3]
+---
+FRONT: 衣装
+BACK: いしょう①
+[名]衣裳，服装
+[sound:36-04.mp3]
+---
+FRONT: 光
+BACK: ひかり③
+[名]光，光亮，光鲜；光明，希望
+[sound:36-05.mp3]
+---
+FRONT: 深夜
+BACK: しんや①
+[名]深夜，深更半夜
+[sound:36-06.mp3]
+---
+FRONT: 元々
+BACK: もともと⓪
+[副]根本，本来，原来，从一开始就
+[sound:36-07.mp3]
+---
+FRONT: 微笑み
+BACK: ほほえみ⓪④
+[名]微笑
+[sound:36-08.mp3]
+---
+FRONT: 浮かべる
+BACK: うかべる⓪
+[他动2]浮，泛；出现；浮现，想起
+[sound:36-09.mp3]
+---
+FRONT: 見え見え
+BACK: みえみえ⓪
+[名/な形]明里看穿，一眼看透
+[sound:36-10.mp3]
+---
+FRONT: 運行
+BACK: うんこう⓪
+[名/自他动3]运行，行驶
+[sound:36-11.mp3]
+---
+FRONT: 高価
+BACK: こうか①
+[名/な形]高价，大价钱
+[sound:36-12.mp3]
+---
+FRONT: 長時間
+BACK: ちょうじかん③
+[名]长时间
+[sound:36-13.mp3]
+---
+FRONT: クレーム
+BACK: クレーム⓪②
+[名]索赔，要求；投诉，不满(claim)
+[sound:36-14.mp3]
+---
+FRONT: 企画
+BACK: きかく⓪
+[名/他动3]企划，策划，规划
+[sound:36-15.mp3]
+---
+SUBDECK:第36课后第四单元小测
+---
+FRONT: ～会
+BACK: ～かい
+[后缀]……会
+[sound:test-4-01.mp3]
+---
+FRONT: ストラップ
+BACK: ストラップ③
+[名]吊带，细带，（手机）链(strap)
+[sound:test-4-02.mp3]
+---
+FRONT: 女優
+BACK: じょゆう⓪
+[名]女演员
+[sound:test-4-03.mp3]
+---
+FRONT: ペーパー
+BACK: ペーパー⓪①
+[名]纸；报纸；论文，原稿(paper)
+[sound:test-4-04.mp3]
+---
+FRONT: 小遣い
+BACK: こづかい①／おこづかい②③
+[名]零用钱，零花钱
+[sound:test-4-05.mp3]
+---
+FRONT: メニュー
+BACK: メニュー①
+[名]菜单，菜谱(menu[法])
+[sound:test-4-06.mp3]
+---
+FRONT: 出勤
+BACK: しゅっきん⓪
+[名/自动3]出勤，上班
+[sound:test-4-07.mp3]
+---
+FRONT: 当日
+BACK: とうじつ⓪
+[名]当日，当天，那一天
+[sound:test-4-08.mp3]
+---
+FRONT: 焼く
+BACK: やく⓪
+[他动1]焙，焚；烤；晒黑；棘手
+[sound:test-4-09.mp3]
+---
+FRONT: 収入
+BACK: しゅうにゅう⓪
+[名]收入，所得
+[sound:test-4-10.mp3]
+---
+FRONT: ～町
+BACK: ～ちょう
+[后缀]……镇，……町
+[sound:test-4-11.mp3]
+---
+FRONT: 団体
+BACK: だんたい⓪
+[名]团体，集体
+[sound:test-4-12.mp3]
+---
+FRONT: 望み
+BACK: のぞみ⓪③
+[名]希望，愿望；期望；抱负，志向
+[sound:test-4-13.mp3]
+---
+FRONT: 洗剤
+BACK: せんざい⓪
+[名]洗涤剂，洗衣剂
+[sound:test-4-14.mp3]
+---
+FRONT: 减る
+BACK: へる⓪
+[自动1]减，减少；磨损；饿
+[sound:test-4-15.mp3]
+---
+FRONT: 不景気
+BACK: ふけいき②
+[名/な形]不景气，萧条
+[sound:test-4-16.mp3]
+---
+FRONT: 景気
+BACK: けいき⓪
+[名]景气，繁荣
+[sound:test-4-17.mp3]
+---
+FRONT: 物価
+BACK: ぶっか⓪
+[名]物价
+[sound:test-4-18.mp3]
+---
+FRONT: 中日
+BACK: ちゅうにち①
+[名]中国与日本
+[sound:test-4-19.mp3]
+---
+FRONT: 交流
+BACK: こうりゅう⓪
+[名/自动3]交流
+[sound:test-4-20.mp3]
+---
+FRONT: 活発
+BACK: かっぱつ⓪
+[名/な形]活泼，活跃
+[sound:test-4-21.mp3]
+---
+FRONT: 促進
+BACK: そくしん⓪
+[名/他动3]促进
+[sound:test-4-22.mp3]
+---
+FRONT: 開催
+BACK: かいさい⓪
+[名/他动3]召开，举办，举行
+[sound:test-4-23.mp3]
+---
+FRONT: 日程
+BACK: にってい⓪
+[名]日程，每日的计划安排
+[sound:test-4-24.mp3]
+---
+FRONT: テーマ
+BACK: テーマ①
+[名]主题，题目；主旋律(Thema[德])
+[sound:test-4-25.mp3]
+---
+FRONT: 日時
+BACK: にちじ①
+[名]日期与时间
+[sound:test-4-26.mp3]
+---
+FRONT: 自身
+BACK: じしん①
+[名]自身，自己
+[sound:test-4-27.mp3]
+---
+FRONT: 友人
+BACK: ゆうじん⓪
+[名]友人，朋友
+[sound:test-4-28.mp3]
+---
+FRONT: 教員
+BACK: きょういん⓪
+[名]教员，教师
+[sound:test-4-29.mp3]
+---
+FRONT: 職業
+BACK: しょくぎょう②
+[名]职业
+[sound:test-4-30.mp3]
+---
+FRONT: 就く
+BACK: つく①②
+[自动1]就（坐）；从事
+[sound:test-4-31.mp3]
+---
+FRONT: 販売
+BACK: はんばい⓪
+[名/他动3]销售，出售
+[sound:test-4-32.mp3]
+---
+FRONT: 孫
+BACK: まご②
+[名]孙子，孙女；外孙子，外孙女
+[sound:test-4-33.mp3]
+---
+FRONT: 先日
+BACK: せんじつ⓪
+[名]前几天，前些时候
+[sound:test-4-34.mp3]
+---
+FRONT: 香水
+BACK: こうすい⓪
+[名]香水
+[sound:test-4-35.mp3]
+---
+FRONT: シャンプー
+BACK: シャンプー①
+[名]洗发水；[自他动3]洗头 (shampoo)
+[sound:test-4-36.mp3]
+---
+FRONT: 変更
+BACK: へんこう⓪
+[名/他动3]变更，更正，变动
+[sound:test-4-37.mp3]
+---
+FRONT: 外国
+BACK: がいこく⓪
+[名]外国
+[sound:test-4-38.mp3]
+---
+SUBDECK:第37 初级下册期末测验单词表
+---
+FRONT: 送料
+BACK: そうりょう①③
+[名]邮费，运费
+[sound:test-xia-01.mp3]
+---
+FRONT: 直接
+BACK: ちょくせつ⓪
+[名/自动3/副]直接
+[sound:test-xia-02.mp3]
+---
+FRONT: 集中力
+BACK: しゅうちゅうりょく③
+[名]集中注意力的能力
+[sound:test-xia-03.mp3]
+---
+FRONT: 意志
+BACK: いし①
+[名]意志，意向，志向
+[sound:test-xia-04.mp3]
+---
+FRONT: （ご）恩
+BACK: おん①／ごおん②
+[名]恩，恩惠，恩情；好处
+[sound:test-xia-05.mp3]
+---
+FRONT: 出前
+BACK: でまえ⓪
+[名/他动3]外卖，外送
+[sound:test-xia-06.mp3]
+---
+FRONT: カップ麵
+BACK: かっぷめん③
+[名]碗装方便面，杯装泡面(cup〜)
+[sound:test-xia-07.mp3]
+---
+FRONT: リラックス
+BACK: リラックス②
+[名/自动3]放松；轻松(relax)
+[sound:test-xia-08.mp3]
+---
+FRONT: 背負う
+BACK: せおう②
+[他动1]背，负；承担，担负
+[sound:test-xia-09.mp3]
+---
+FRONT: 路線図
+BACK: ろせんず②
+[名]交通路线图
+[sound:test-xia-10.mp3]
+---
+FRONT: 方向
+BACK: ほうこう⓪
+[名]方向；方针
+[sound:test-xia-11.mp3]
+---
+FRONT: 都会
+BACK: とかい⓪
+[名]都市，城市
+[sound:test-xia-12.mp3]
+---
+FRONT: 凧
+BACK: たこ①
+[名]风筝
+[sound:test-xia-13.mp3]
+---
+FRONT: ショップ
+BACK: ショップ①⓪
+[名]店铺，商店(shop)
+[sound:test-xia-14.mp3]
+---
+FRONT: 村人
+BACK: むらびと⓪
+[名]村民，村里人
+[sound:test-xia-15.mp3]
+---
+FRONT: 売り上げ
+BACK: うりあげ⓪
+[名]销售额，营业额
+[sound:test-xia-16.mp3]
+---
+FRONT: 文学
+BACK: ぶんがく①
+[名]文学
+[sound:test-xia-17.mp3]
+---
+FRONT: 史
+BACK: し①
+[名]历史
+[sound:test-xia-18.mp3]
+---
+FRONT: 学
+BACK: がく⓪①
+[名]学问，学习
+[sound:test-xia-19.mp3]
+---
+FRONT: 受講
+BACK: じゅこう⓪
+[名/自他动3]听讲，听课，受训
+[sound:test-xia-20.mp3]
+---
+FRONT: 学科
+BACK: がっか⓪
+[名]学科，科目；专业
+[sound:test-xia-21.mp3]
+---
+FRONT: 事前
+BACK: じぜん⓪
+[名]事先，事前
+[sound:test-xia-22.mp3]
+---
+FRONT: 事情
+BACK: じじょう⓪
+[名]缘故，缘由，事由；情形，情况，内情
+[sound:test-xia-23.mp3]
+---
+FRONT: 報告
+BACK: ほうこく⓪
+[名/他动3]报告；汇报
+[sound:test-xia-24.mp3]
+---
+FRONT: 許可
+BACK: きょか①
+[名/他动3]许可，准许，批准
+[sound:test-xia-25.mp3]
+---
+FRONT: （お）祝い
+BACK: （お）いわい⓪
+[名]祝贺，庆祝；贺礼
+[sound:test-xia-26.mp3]
+---
+FRONT: スター
+BACK: スター②
+[名]星星；明星(star)
+[sound:test-xia-27.mp3]
+---
